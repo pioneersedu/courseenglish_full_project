@@ -1,0 +1,5874 @@
+{
+  "_readme": {
+    "purpose": {
+      "en": "Reference file for the translation team only. The website does NOT load this file.",
+      "ar": "ملف مرجعي لفريق الترجمة فقط. الموقع لا يستخدم هذا الملف في التشغيل."
+    },
+    "format": {
+      "en": "Each text key is paired: { \"en\": \"English\", \"ar\": \"Arabic\" }",
+      "ar": "كل مفتاح نصي يجمع اللغتين: { \"en\": \"الإنجليزية\", \"ar\": \"العربية\" }"
+    },
+    "workflow": {
+      "en": "Update strings here, then the dev team syncs changes into en.json and ar.json.",
+      "ar": "حدّث النصوص هنا، ثم يقوم فريق التطوير بمزامنة التغييرات إلى en.json و ar.json."
+    }
+  },
+  "layouts": {
+    "navbar": {
+      "top_nav": {
+        "language_institutes": {
+          "en": "Language Institutes",
+          "ar": "معاهد اللغة"
+        },
+        "summer_programs": {
+          "en": "Summer Programs",
+          "ar": "برامج صيفية"
+        },
+        "online_courses": {
+          "en": "Online Courses",
+          "ar": "دراسة عن بعد"
+        },
+        "university_admissions": {
+          "en": "University Admissions",
+          "ar": "قبولات جامعية"
+        },
+        "travel_tourism": {
+          "en": "Travel & Tourism",
+          "ar": "سياحة وسفر"
+        },
+        "training_professional": {
+          "en": "Training & Professional Courses",
+          "ar": "دورات تدريبية واحترافية"
+        }
+      },
+      "main_nav": {
+        "home": {
+          "en": "Home",
+          "ar": "الرئيسية"
+        },
+        "offers": {
+          "en": "Offers",
+          "ar": "العروض"
+        },
+        "about_us": {
+          "en": "About Us",
+          "ar": "من نحن"
+        },
+        "contact_us": {
+          "en": "Contact Us",
+          "ar": "اتصل بنا"
+        },
+        "articles": {
+          "en": "Articles",
+          "ar": "المقالات"
+        }
+      },
+      "actions": {
+        "my_account": {
+          "en": "My Account",
+          "ar": "حسابي"
+        },
+        "compare": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "wishlist": {
+          "en": "Wishlist",
+          "ar": "المفضلة"
+        },
+        "logout": {
+          "en": "Logout",
+          "ar": "تسجيل الخروج"
+        },
+        "hi": {
+          "en": "Hi, {name}",
+          "ar": "مرحباً، {name}"
+        },
+        "hello": {
+          "en": "Hello, {name}",
+          "ar": "مرحباً، {name}"
+        },
+        "account": {
+          "en": "Account",
+          "ar": "حسابي"
+        }
+      },
+      "dropdowns": {
+        "language": {
+          "en": {
+            "en": "English",
+            "ar": "الإنجليزية"
+          },
+          "ar": {
+            "en": "Arabic",
+            "ar": "العربية"
+          }
+        },
+        "currency": {
+          "sar": {
+            "name": {
+              "en": "Saudi Riyal",
+              "ar": "ريال سعودي"
+            },
+            "symbol": {
+              "en": "SAR",
+              "ar": "ر.س"
+            }
+          },
+          "gbp": {
+            "name": {
+              "en": "British Pound",
+              "ar": "جنيه إسترليني"
+            },
+            "symbol": {
+              "en": "GBP",
+              "ar": "£"
+            }
+          }
+        }
+      },
+      "student_menu": {
+        "dashboard": {
+          "en": "Dashboard",
+          "ar": "لوحة التحكم"
+        },
+        "profile": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "my_bookings": {
+          "en": "My Bookings",
+          "ar": "حجوزاتي"
+        },
+        "wishlist": {
+          "en": "Wishlist",
+          "ar": "المفضلة"
+        },
+        "compare": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "referrals": {
+          "en": "Referrals",
+          "ar": "العمل معنا وكيل أو مسوق"
+        },
+        "signing_out": {
+          "en": "Signing out...",
+          "ar": "جاري الخروج..."
+        },
+        "logout": {
+          "en": "Logout",
+          "ar": "تسجيل الخروج"
+        }
+      },
+      "bottom_nav": {
+        "account": {
+          "en": "My Account",
+          "ar": "حسابي"
+        },
+        "compare": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "wishlist": {
+          "en": "Wishlist",
+          "ar": "المفضلة"
+        },
+        "institutes": {
+          "en": "Institutes",
+          "ar": "المعاهد"
+        },
+        "home": {
+          "en": "Home",
+          "ar": "الرئيسية"
+        }
+      }
+    },
+    "footer": {
+      "blog": {
+        "en": "Blog",
+        "ar": "المدونة"
+      }
+    },
+    "mobile_nav": {
+      "promo": {
+        "en": "Our exclusive offers guarantee the best prices and services. If you find a better price or service, we’ll match it.",
+        "ar": "عروضنا حصرية ونضمن أفضل الأسعار والخدمات. إذا وجدت سعراً أو خدمة أفضل فسوف ندفع الفرق."
+      },
+      "quick_links": {
+        "home": {
+          "en": "Home",
+          "ar": "الرئيسية"
+        },
+        "contact": {
+          "en": "Contact Us",
+          "ar": "اتصل بنا"
+        },
+        "faq": {
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        }
+      },
+      "drawer": {
+        "team": {
+          "en": "Team",
+          "ar": "فريق العمل"
+        },
+        "legal": {
+          "privacy": {
+            "en": "Privacy Policy",
+            "ar": "سياسة الخصوصية"
+          },
+          "terms": {
+            "en": "Terms & Conditions",
+            "ar": "الشروط والأحكام"
+          }
+        }
+      }
+    },
+    "common": {
+      "load_more": {
+        "en": "Load more",
+        "ar": "عرض المزيد"
+      },
+      "sort_by": {
+        "en": "Sort by:",
+        "ar": "ترتيب حسب:"
+      },
+      "search": {
+        "en": "Search",
+        "ar": "بحث"
+      },
+      "select_date": {
+        "en": "Select start date",
+        "ar": "تاريخ البدء"
+      },
+      "select_weeks": {
+        "en": "Select weeks",
+        "ar": "عدد الأسابيع"
+      },
+      "select_course": {
+        "en": "Select course type",
+        "ar": "نوع الدوره"
+      },
+      "back": {
+        "en": "Back",
+        "ar": "رجوع"
+      },
+      "confirm": {
+        "en": "Confirm",
+        "ar": "تأكيد"
+      },
+      "apply": {
+        "en": "Apply",
+        "ar": "تطبيق"
+      },
+      "processing": {
+        "en": "Processing...",
+        "ar": "جاري المعالجة..."
+      },
+      "close": {
+        "en": "Close",
+        "ar": "إغلاق"
+      },
+      "back_home": {
+        "en": "Back to home",
+        "ar": "العودة للرئيسية"
+      },
+      "wishlist_aria": {
+        "en": "Wishlist",
+        "ar": "المفضلة"
+      },
+      "compare_aria": {
+        "en": "Compare",
+        "ar": "مقارنة"
+      }
+    }
+  },
+  "pages": {
+    "institute_details": {
+      "backToList": {
+        "en": "Back to List",
+        "ar": "العودة إلى قائمة المعاهد"
+      },
+      "share": {
+        "en": "Share",
+        "ar": "مشاركة"
+      },
+      "addFavorite": {
+        "en": "Add to Favorites",
+        "ar": "اضافة للمفضلة"
+      },
+      "inFavorite": {
+        "en": "Already in Favorites",
+        "ar": "مضاف للمفضلة"
+      },
+      "addCompare": {
+        "en": "Add to Compare",
+        "ar": "اضافة للمقارنة"
+      },
+      "inCompare": {
+        "en": "Already in Compare",
+        "ar": "مضاف للمقارنة"
+      },
+      "aboutInstitute": {
+        "en": "About the Institute",
+        "ar": "عن المعهد"
+      },
+      "accreditations": {
+        "en": "Accreditations",
+        "ar": "الاعتمادات"
+      },
+      "accreditedBy": {
+        "en": "Accredited by",
+        "ar": "معتمد من"
+      },
+      "mobile": {
+        "chooseCourseTitle": {
+          "en": "Step 1:Choose course",
+          "ar": "الخطوة 1: اختر الدورة"
+        },
+        "accommodationTitle": {
+          "en": "Step 2: Accommodation",
+          "ar": "خطوة 2: اختر السكن"
+        },
+        "pickupTitle": {
+          "en": "Airport pickup",
+          "ar": "الاستقبال من المطار"
+        },
+        "extrasTitle": {
+          "en": "Step 3: Additional options",
+          "ar": "خطوة 3: خيارات إضافية"
+        }
+      },
+      "step1": {
+        "en": "Choose Course",
+        "ar": ": اختر الدورة"
+      },
+      "step1Sub": {
+        "en": "Prices per week",
+        "ar": "الأسعار لكل أسبوع"
+      },
+      "startDate": {
+        "en": "Start Date",
+        "ar": "تاريخ البدء"
+      },
+      "selectStart": {
+        "en": "Select start date",
+        "ar": "اختر تاريخ البدء"
+      },
+      "weeks": {
+        "en": "Weeks",
+        "ar": "الأسابيع"
+      },
+      "numWeeks": {
+        "en": "Number of Weeks",
+        "ar": "عدد الأسابيع"
+      },
+      "selectWeeks": {
+        "en": "Select weeks",
+        "ar": "اختر الأسابيع"
+      },
+      "lessonsWeek": {
+        "en": "Lessons/week",
+        "ar": "دروس/ الأسبوع"
+      },
+      "hoursWeek": {
+        "en": "Hours/week",
+        "ar": "ساعة/ الأسبوع"
+      },
+      "requiredAge": {
+        "en": "Required Age",
+        "ar": "العمر المطلوب"
+      },
+      "requiredLevel": {
+        "en": "Required Level",
+        "ar": "المستوى المطلوب"
+      },
+      "age": {
+        "en": "Age",
+        "ar": "العمر"
+      },
+      "perWeek": {
+        "en": "/ week",
+        "ar": " / للأسبوع"
+      },
+      "step2": {
+        "en": "Choose Accommodation",
+        "ar": "اختر السكن"
+      },
+      "step2Sub": {
+        "en": "You can choose accommodation or continue without",
+        "ar": "يمكنك اختيار السكن أو المتابعة بدون سكن"
+      },
+      "withAcc": {
+        "en": "With Accommodation",
+        "ar": "مع سكن"
+      },
+      "withoutAcc": {
+        "en": "Without Accommodation",
+        "ar": "بدون سكن"
+      },
+      "withoutAccSub": {
+        "en": "You can continue without accommodation",
+        "ar": "يمكنك المتابعة بدون اختيار سكن"
+      },
+      "step3pickups": {
+        "en": "Airport Pickup",
+        "ar": "الاستقبال من المطار"
+      },
+      "noPickup": {
+        "en": "No pickup needed",
+        "ar": "بدون استقبال"
+      },
+      "noPickupSub": {
+        "en": "You can continue without pickup",
+        "ar": "يمكنك المتابعة بدون استقبال"
+      },
+      "seeAllPickups": {
+        "en": "See all",
+        "ar": "عرض الكل"
+      },
+      "hidePickups": {
+        "en": "Hide",
+        "ar": "إخفاء"
+      },
+      "extraOptions": {
+        "en": "Step 3: Additional Options",
+        "ar": "الخطوة 3: خيارات إضافية"
+      },
+      "extraOptionsSub": {
+        "en": "You can add optional services as needed",
+        "ar": "يمكنك إضافة خدمات اختيارية حسب احتياجك"
+      },
+      "optionalServices": {
+        "en": "Optional services",
+        "ar": "خدمات اختيارية"
+      },
+      "optionalServicesSub": {
+        "en": "Add E-visa or IELTS now, or unlock them free with longer bookings",
+        "ar": "أضف التأشيرة الإلكترونية أو الايلتس الآن، أو احصل عليها مجاناً عند الحجز فترة أطول"
+      },
+      "includedFree": {
+        "en": "Included free",
+        "ar": "مشمولة مجاناً"
+      },
+      "freeWithDiscount": {
+        "en": "Free with discount",
+        "ar": "مجاني مع الخصم"
+      },
+      "weeksUntilFree": {
+        "en": "Select {count} more {unit} to get free",
+        "ar": "اختر {count} {unit} إضافية للحصول عليها مجاناً"
+      },
+      "weeksUntilPickupFree": {
+        "en": "Add {count} {unit} to get it fully free",
+        "ar": "أضف {count} {unit} للحصول عليها مجاناً بالكامل"
+      },
+      "selectAgeFirst": {
+        "en": "Select age first",
+        "ar": "اختر العمر أولاً"
+      },
+      "selectAgeFirstSub": {
+        "en": "Please choose the student age before selecting accommodation",
+        "ar": "يرجى اختيار عمر الطالب قبل اختيار السكن"
+      },
+      "cancel": {
+        "en": "Cancel",
+        "ar": "إلغاء"
+      },
+      "step3insurance": {
+        "en": "Insurance",
+        "ar": "التأمين"
+      },
+      "step3supplements": {
+        "en": "Additional Supplements",
+        "ar": "إضافات أخرى"
+      },
+      "couponQ": {
+        "en": "Do you have a discount code?",
+        "ar": "هل لديك كود خصم؟"
+      },
+      "couponCode": {
+        "en": "Discount code",
+        "ar": "كود الخصم"
+      },
+      "apply": {
+        "en": "Apply",
+        "ar": "تطبيق"
+      },
+      "totalIncludes": {
+        "en": "Total includes all fees",
+        "ar": "الاجمالي شامل جميع الرسوم"
+      },
+      "reviewRequest": {
+        "en": "Review Request",
+        "ar": "مراجعة الطلب"
+      },
+      "selected": {
+        "en": "Selected",
+        "ar": "محدد"
+      },
+      "bestOffer": {
+        "en": "Best Offer",
+        "ar": "أفضل عرض"
+      },
+      "mostPopular": {
+        "en": "Most Popular",
+        "ar": "الأكثر طلباً"
+      },
+      "studyDate": {
+        "en": "Study Date",
+        "ar": "تاريخ الدراسة"
+      },
+      "from": {
+        "en": "From",
+        "ar": "من"
+      },
+      "to": {
+        "en": "To",
+        "ar": "إلى"
+      },
+      "registrationFee": {
+        "en": "Registration Fee",
+        "ar": "رسوم التسجيل"
+      },
+      "materialBooksFee": {
+        "en": "Material / Books Fee",
+        "ar": "رسوم الكتب / المواد"
+      },
+      "mandatoryFee": {
+        "en": "Mandatory Fee",
+        "ar": "رسوم إلزامية"
+      },
+      "summerSupplement": {
+        "en": "Summer Supplement",
+        "ar": "إضافة الصيف"
+      },
+      "winterSupplement": {
+        "en": "Winter Supplement",
+        "ar": "إضافة الشتاء"
+      },
+      "otherSupplement": {
+        "en": "Additional Supplement",
+        "ar": "إضافة أخرى"
+      },
+      "under18Supplement": {
+        "en": "Under 18 Supplement",
+        "ar": "إضافة دون 18 سنة"
+      },
+      "insuranceAdminFee": {
+        "en": "Insurance Admin Fee",
+        "ar": "رسوم إدارية للتأمين"
+      },
+      "mandatory": {
+        "en": "Mandatory",
+        "ar": "إلزامي"
+      },
+      "courseDiscount": {
+        "en": "Course Discount",
+        "ar": "خصم الدورة"
+      },
+      "referralDiscount": {
+        "en": "Referral Discount",
+        "ar": "خصم كود الخصم"
+      },
+      "referralApplied": {
+        "en": "Referral applied",
+        "ar": "تم تطبيق كود الخصم"
+      },
+      "applied": {
+        "en": "Applied",
+        "ar": "تم التطبيق"
+      },
+      "pioneersUnlocked": {
+        "en": "You unlocked",
+        "ar": "حصلت على"
+      },
+      "freeWithPioneers": {
+        "en": "Free with discount",
+        "ar": "مجاني مع الخصم"
+      },
+      "pioneersPopup": {
+        "title": {
+          "en": "Your booking rewards",
+          "ar": "مكافآت حجزك"
+        },
+        "subtitle": {
+          "en": "Rewards based on your selected course length",
+          "ar": "مزايا مبنية على مدة الدورة التي اخترتها"
+        },
+        "weeksBadge": {
+          "en": "weeks",
+          "ar": "أسابيع"
+        },
+        "progressLabel": {
+          "en": "Reward progress",
+          "ar": "تقدم المكافآت"
+        },
+        "unlockedTitle": {
+          "en": "Unlocked now",
+          "ar": "متاح الآن"
+        },
+        "unlockedEmpty": {
+          "en": "Increase your course length to start unlocking rewards",
+          "ar": "يمكنك زيداة مدة الدورة لبدء فتح المكافآت"
+        },
+        "upcomingTitle": {
+          "en": "Unlock more",
+          "ar": "افتح المزيد"
+        },
+        "upcomingHint": {
+          "en": "Add {count} {unit} to unlock",
+          "ar": "أضف {count} {unit} لفتح"
+        },
+        "allUnlocked": {
+          "en": "You unlocked all available rewards!",
+          "ar": "لقد فتحت جميع المكافآت المتاحة!"
+        },
+        "cashLabel": {
+          "en": "Cash discount",
+          "ar": "خصم نقدي"
+        },
+        "freeLabel": {
+          "en": "Free service",
+          "ar": "خدمة مجانية"
+        },
+        "freeBadge": {
+          "en": "Free",
+          "ar": "مجاني"
+        },
+        "totalSaved": {
+          "en": "Total cash savings",
+          "ar": "إجمالي التوفير النقدي"
+        },
+        "close": {
+          "en": "Continue",
+          "ar": "متابعة"
+        },
+        "free_pickup": {
+          "en": "Airport Pickup",
+          "ar": "الاستقبال من المطار"
+        },
+        "free_insurance": {
+          "en": "Insurance",
+          "ar": "التأمين"
+        },
+        "free_material_books": {
+          "en": "Material & Books",
+          "ar": "الكتب والمواد"
+        },
+        "free_registration": {
+          "en": "Registration Fee",
+          "ar": "رسوم التسجيل"
+        },
+        "free_accommodation": {
+          "en": "Accommodation",
+          "ar": "الإقامة"
+        }
+      },
+      "referralPopup": {
+        "title": {
+          "en": "Referral discount applied!",
+          "ar": "تم تطبيق كود الخصم!"
+        },
+        "subtitle": {
+          "en": "You will save on your course fee with this referral.",
+          "ar": "ستحصل على خصم على رسوم الدورة عبر هذا الكود."
+        },
+        "referrer": {
+          "en": "Referred by",
+          "ar": "كيف عرفت عنا"
+        },
+        "discountLabel": {
+          "en": "Your discount",
+          "ar": "خصمك"
+        },
+        "offCourseFee": {
+          "en": "off course fee",
+          "ar": "على رسوم الدورة"
+        },
+        "close": {
+          "en": "Got it!",
+          "ar": "حسناً!"
+        }
+      },
+      "totalDiscount": {
+        "en": "Total Discount",
+        "ar": "إجمالي الخصم"
+      },
+      "haveQuestion": {
+        "en": "Have a question?",
+        "ar": "عندك استفسار ؟"
+      },
+      "haveQuestionDesc": {
+        "en": "Do you have questions or need more information to proceed with this booking",
+        "ar": "هل لديك أسئلة أو تحتاج إلى مزيد من المعلومات لمتابعة هذا الحجز"
+      },
+      "contactUsWhatsapp": {
+        "en": "Have a question? Contact us",
+        "ar": "عندك استفسار ؟ تواصل معنا"
+      },
+      "visa": {
+        "en": "Visa",
+        "ar": "التأشيرة"
+      },
+      "booking": {
+        "reviewBooking": {
+          "en": "Review Booking",
+          "ar": "مراجعة الحجز"
+        },
+        "reviewConfirm": {
+          "en": "Review Booking",
+          "ar": "مراجعة و تأكيد الحجز"
+        },
+        "backToEdit": {
+          "en": "Back to edit options",
+          "ar": "العودة إلى تعديل الخيارات"
+        },
+        "backToReview": {
+          "en": "Back to booking review",
+          "ar": "العودة إلى مراجعة الحجز"
+        },
+        "progressSaved": {
+          "en": "Progress saved automatically",
+          "ar": "تم حفظ التقدم تلقائيًا"
+        },
+        "edit": {
+          "en": "Edit",
+          "ar": "تعديل"
+        },
+        "checkoutSubtitle": {
+          "en": "These details will be used to create your account and process your booking",
+          "ar": "سيتم استخدام هذه البيانات لإنشاء حسابك ومتابعة طلبك"
+        },
+        "otpTitle": {
+          "en": "Enter verification code",
+          "ar": "أدخل كود التحقق"
+        },
+        "otpSubtitle": {
+          "en": "A 6-digit code was sent to",
+          "ar": "تم إرسال كود مكون من 6 أرقام إلى رقم"
+        },
+        "otpVerify": {
+          "en": "Verify",
+          "ar": "تحقق"
+        },
+        "otpResend": {
+          "en": "Resend code in",
+          "ar": "إرسال الكود مرة أخرى بعد"
+        },
+        "otpResendNow": {
+          "en": "Resend code",
+          "ar": "إرسال الكود مرة أخرى"
+        },
+        "reviewSubtitle": {
+          "en": "Review booking details and contact information before submitting your request",
+          "ar": "راجع تفاصيل الحجز ومعلومات الاتصال قبل إرسال الطلب"
+        },
+        "contactDetails": {
+          "en": "Contact Details",
+          "ar": "بيانات التواصل"
+        },
+        "contactSubtitle": {
+          "en": "We will contact you via WhatsApp to confirm details and help you choose the best option",
+          "ar": "سيتم التواصل معك عبر واتساب لتأكيد التفاصيل واختيار الأنسب لك"
+        },
+        "fullName": {
+          "en": "Full Name",
+          "ar": "الاسم بالكامل"
+        },
+        "enterFullName": {
+          "en": "Enter full name",
+          "ar": "أدخل الاسم بالكامل"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الالكتروني"
+        },
+        "enterEmail": {
+          "en": "Enter email address",
+          "ar": "أدخل البريد الالكتروني"
+        },
+        "mobile": {
+          "en": "Mobile Number",
+          "ar": "رقم الجوال"
+        },
+        "password": {
+          "en": "Password",
+          "ar": "كلمة المرور"
+        },
+        "placeholder_password": {
+          "en": "••••••••••••",
+          "ar": "••••••••••••"
+        },
+        "sendRequest": {
+          "en": "Send Request",
+          "ar": "ارسال الطلب"
+        },
+        "welcomeUser": {
+          "en": "Welcome",
+          "ar": "مرحباً"
+        },
+        "loggedInBookHint": {
+          "en": "Your account details will be used for this booking.",
+          "ar": "سيتم استخدام بيانات حسابك لإتمام هذا الحجز."
+        },
+        "agentBookHint": {
+          "en": "Select one of your students to assign this booking.",
+          "ar": "اختر أحد طلابك لتعيين هذا الحجز له."
+        },
+        "selectStudent": {
+          "en": "Select student",
+          "ar": "اختر الطالب"
+        },
+        "searchStudents": {
+          "en": "Search by name or email",
+          "ar": "ابحث بالاسم أو البريد الإلكتروني"
+        },
+        "searchOtherStudents": {
+          "en": "Search another student",
+          "ar": "ابحث عن طالب آخر"
+        },
+        "searchOtherStudentsHint": {
+          "en": "Find agent or platform students who are not in your list.",
+          "ar": "ابحث عن طلاب الوكلاء أو المنصة غير الموجودين في قائمتك."
+        },
+        "searchOtherStudentsPlaceholder": {
+          "en": "Type name or email (min 2 characters)",
+          "ar": "اكتب الاسم أو البريد (حرفان على الأقل)"
+        },
+        "searchingStudents": {
+          "en": "Searching…",
+          "ar": "جاري البحث…"
+        },
+        "otherStudentsNoMatch": {
+          "en": "No other students match your search.",
+          "ar": "لا يوجد طلاب آخرون مطابقون لبحثك."
+        },
+        "noStudents": {
+          "en": "You have no students yet.",
+          "ar": "لا يوجد لديك طلاب بعد."
+        },
+        "noStudentsMatch": {
+          "en": "No students match your search.",
+          "ar": "لا يوجد طلاب مطابقون لبحثك."
+        },
+        "addStudentLink": {
+          "en": "Add a student",
+          "ar": "إضافة طالب"
+        },
+        "agentStudentRequired": {
+          "en": "Please select a student for this booking.",
+          "ar": "يرجى اختيار طالب لهذا الحجز."
+        },
+        "bookingFor": {
+          "en": "Booking for",
+          "ar": "الحجز لـ"
+        },
+        "agentStudentsLoadError": {
+          "en": "Unable to load your students.",
+          "ar": "تعذر تحميل قائمة الطلاب."
+        },
+        "loginPrompt": {
+          "en": "Already have an account?",
+          "ar": "لديك حساب بالفعل؟"
+        },
+        "loginLink": {
+          "en": "Log in",
+          "ar": "تسجيل الدخول"
+        },
+        "registerPrompt": {
+          "en": "Don't have an account?",
+          "ar": "ليس لديك حساب؟"
+        },
+        "registerLink": {
+          "en": "Create account",
+          "ar": "إنشاء حساب"
+        },
+        "loginSubtitle": {
+          "en": "Log in to use your saved details for this booking",
+          "ar": "سجّل الدخول لاستخدام بيانات حسابك في هذا الحجز"
+        },
+        "loginButton": {
+          "en": "Log in",
+          "ar": "تسجيل الدخول"
+        },
+        "loggingIn": {
+          "en": "Logging in...",
+          "ar": "جاري تسجيل الدخول..."
+        },
+        "loginFailed": {
+          "en": "Login failed. Please check your credentials.",
+          "ar": "فشل تسجيل الدخول. تحقق من البيانات."
+        },
+        "loginFieldsRequired": {
+          "en": "Please enter email and password",
+          "ar": "يرجى إدخال البريد وكلمة المرور"
+        },
+        "processing": {
+          "en": "Processing...",
+          "ar": "جاري المعالجة..."
+        },
+        "disclaimer": {
+          "en": "After sending, one of our consultants will contact you via WhatsApp shortly",
+          "ar": "بعد الإرسال سيتواصل معك أحد مستشارينا عبر واتساب خلال وقت قصير"
+        },
+        "priceSummary": {
+          "en": "Price Summary",
+          "ar": "ملخص السعر"
+        },
+        "courseDetails": {
+          "en": "Course Details",
+          "ar": "تفاصيل الدورة"
+        },
+        "accDetails": {
+          "en": "Accommodation Details",
+          "ar": "تفاصيل السكن"
+        },
+        "addServices": {
+          "en": "Additional Services",
+          "ar": "الخدمات الاضافية"
+        },
+        "change": {
+          "en": "Change",
+          "ar": "تغيير"
+        },
+        "course": {
+          "en": "Course",
+          "ar": "دورة"
+        },
+        "accommodation": {
+          "en": "Accommodation",
+          "ar": "إقامة"
+        },
+        "registrationFee": {
+          "en": "Registration Fee",
+          "ar": "رسوم التسجيل"
+        },
+        "discount": {
+          "en": "Discount",
+          "ar": "خصم"
+        },
+        "total": {
+          "en": "Total",
+          "ar": "الاجمالي"
+        },
+        "duration": {
+          "en": "Duration",
+          "ar": "مدة الدراسة"
+        },
+        "pickup": {
+          "en": "Airport Pickup",
+          "ar": "الاستقبال من المطار"
+        },
+        "insurance": {
+          "en": "Insurance",
+          "ar": "تأمين"
+        },
+        "supplements": {
+          "en": "Supplements",
+          "ar": "اضافات"
+        },
+        "totalInclude": {
+          "en": "Total includes all fees",
+          "ar": "السعر شامل جميع الرسوم"
+        },
+        "backToCourse": {
+          "en": "Back to course",
+          "ar": "العودة إلى الدورة"
+        },
+        "backToCourses": {
+          "en": "Back to courses",
+          "ar": "العودة إلى الدورات"
+        },
+        "backToInstitutes": {
+          "en": "Back to institutes",
+          "ar": "العودة إلى المعاهد"
+        },
+        "backToList": {
+          "en": "Back to List",
+          "ar": "العودة إلى قائمة المعاهد"
+        },
+        "courseNotFound": {
+          "en": "Course not found",
+          "ar": "الدورة غير موجودة"
+        },
+        "emailAlreadyRegistered": {
+          "en": "This email is already registered. Please log in.",
+          "ar": "هذا البريد مسجل بالفعل. يرجى تسجيل الدخول."
+        },
+        "fillRequiredFields": {
+          "en": "Please fill in all required fields",
+          "ar": "يرجى ملء جميع الحقول المطلوبة"
+        },
+        "instituteNotFound": {
+          "en": "Institute not found",
+          "ar": "المعهد غير موجود"
+        },
+        "insuranceAdminFee": {
+          "en": "Insurance Admin Fee",
+          "ar": "رسوم إدارية للتأمين"
+        },
+        "linkCopied": {
+          "en": "Link copied!",
+          "ar": "تم نسخ الرابط!"
+        },
+        "mandatoryFee": {
+          "en": "Mandatory Fee",
+          "ar": "رسوم إلزامية"
+        },
+        "materialBooksFee": {
+          "en": "Material / Books Fee",
+          "ar": "رسوم الكتب / المواد"
+        },
+        "onlineCourseLabel": {
+          "en": "Online Course",
+          "ar": "دورة أونلاين"
+        },
+        "otherSupplement": {
+          "en": "Additional Supplement",
+          "ar": "إضافة أخرى"
+        },
+        "selectCourse": {
+          "en": "Please select a course",
+          "ar": "يرجى اختيار الدورة"
+        },
+        "selectCourseAndDate": {
+          "en": "Please select a course and start date",
+          "ar": "يرجى اختيار الدورة وتاريخ البدء"
+        },
+        "share": {
+          "en": "Share",
+          "ar": "مشاركة"
+        },
+        "startDate": {
+          "en": "Start Date",
+          "ar": "تاريخ البدء"
+        },
+        "summerSupplement": {
+          "en": "Summer Supplement",
+          "ar": "إضافة الصيف"
+        },
+        "unableToSubmit": {
+          "en": "Unable to submit booking",
+          "ar": "تعذر إرسال الطلب"
+        },
+        "under18Supplement": {
+          "en": "Under 18 Supplement",
+          "ar": "إضافة دون 18 سنة"
+        },
+        "weeks": {
+          "en": "Weeks",
+          "ar": "الأسابيع"
+        },
+        "winterSupplement": {
+          "en": "Winter Supplement",
+          "ar": "إضافة الشتاء"
+        }
+      },
+      "instituteNotFound": {
+        "en": "Institute not found",
+        "ar": "المعهد غير موجود"
+      },
+      "backToInstitutes": {
+        "en": "Back to institutes",
+        "ar": "العودة إلى المعاهد"
+      },
+      "courseNotFound": {
+        "en": "Course not found",
+        "ar": "الدورة غير موجودة"
+      },
+      "backToCourses": {
+        "en": "Back to courses",
+        "ar": "العودة إلى الدورات"
+      },
+      "backToCourse": {
+        "en": "Back to course",
+        "ar": "العودة إلى الدورة"
+      },
+      "addedToWishlist": {
+        "en": "Added to wishlist",
+        "ar": "تمت الإضافة إلى المفضلة"
+      },
+      "removedFromWishlist": {
+        "en": "Removed from wishlist",
+        "ar": "تمت الإزالة من المفضلة"
+      },
+      "addedToCompare": {
+        "en": "Added to compare",
+        "ar": "تمت الإضافة إلى المقارنة"
+      },
+      "removedFromCompare": {
+        "en": "Removed from compare",
+        "ar": "تمت الإزالة من المقارنة"
+      },
+      "perWeekShort": {
+        "en": "week",
+        "ar": "للاسبوع"
+      },
+      "linkCopied": {
+        "en": "Link copied!",
+        "ar": "تم نسخ الرابط!"
+      },
+      "fillRequiredFields": {
+        "en": "Please fill in all required fields",
+        "ar": "يرجى ملء جميع الحقول المطلوبة"
+      },
+      "selectCourseAndDate": {
+        "en": "Please select a course and start date",
+        "ar": "يرجى اختيار الدورة وتاريخ البدء"
+      },
+      "selectCourse": {
+        "en": "Please select a course",
+        "ar": "يرجى اختيار الدورة"
+      },
+      "emailAlreadyRegistered": {
+        "en": "This email is already registered. Please log in.",
+        "ar": "هذا البريد مسجل بالفعل. يرجى تسجيل الدخول."
+      },
+      "unableToSubmit": {
+        "en": "Unable to submit booking",
+        "ar": "تعذر إرسال الطلب"
+      },
+      "onlineCourseLabel": {
+        "en": "Online Course",
+        "ar": "دورة أونلاين"
+      },
+      "priceSummary": {
+        "en": "Price summary",
+        "ar": "ملخص الرسوم"
+      },
+      "enterReferralCode": {
+        "en": "Please enter a referral code.",
+        "ar": "يرجى إدخال كود الإحالة"
+      },
+      "cannotUseOwnReferral": {
+        "en": "You cannot use your own referral code.",
+        "ar": "لا يمكنك استخدام كود الإحالة الخاص بك"
+      },
+      "invalidReferralCode": {
+        "en": "Invalid referral code.",
+        "ar": "كود إحالة غير صالح"
+      },
+      "accommodationDiscount": {
+        "en": "Accommodation Discount",
+        "ar": "خصم السكن"
+      },
+      "airport_pickup": {
+        "en": "Airport pickup",
+        "ar": "Airport pickup"
+      },
+      "summerAccommodationNotice": {
+        "en": "Due to high season, accommodation during summer is subject to final availability checks and we inform you shortly by WhatsApp.",
+        "ar": "بسبب موسم الصيف هناك طلب عالي جدا على السكن. ولكن يمكنك اكمال طلب حجزك وسوف ناكد من توفر السكن مباشرة عبر الواتساب."
+      },
+      "summerAccommodationNoticeOk": {
+        "en": "OK",
+        "ar": "حسناً"
+      },
+      "without_pickup": {
+        "en": "Without pickup",
+        "ar": "Without pickup"
+      },
+      "without_pickup_subtitle": {
+        "en": "Without pickup subtitle",
+        "ar": "Without pickup subtitle"
+      }
+    },
+    "about_us": {
+      "breadcrumb_home": {
+        "en": "Home",
+        "ar": "الرئيسية"
+      },
+      "breadcrumb_current": {
+        "en": "About Us",
+        "ar": "من نحن"
+      },
+      "page_title": {
+        "en": "About Course English",
+        "ar": "عن كورس انجليزي"
+      },
+      "intro_title": {
+        "en": "We Help You Choose the Right Language Institute with Confidence",
+        "ar": "نساعدك في اختيار معهد اللغة الأنسب لك، بثقة ووضوح"
+      },
+      "intro_p1": {
+        "en": "A specialized platform for showcasing and comparing accredited language institutes around the world, helping you make the right decision before booking.",
+        "ar": "منصة متخصصة في عرض ومقارنة معاهد اللغة المعتمدة حول العالم، ومساعدتك في اتخاذ القرار الأنسب قبل الحجز."
+      },
+      "intro_p2": {
+        "en": "We connect students and families with trusted institutes in different countries and help compare by quality, location, and cost.",
+        "ar": "نحن منصة تعليمية متخصصة في ربط الطلاب والأسر بمعاهد اللغة المعتمدة في مختلف الدول. نعمل كحلقة وصل بينك وبين المعهد، ونساعدك في مقارنة الخيارات واختيار الأنسب لك من حيث الجودة، الموقع، والتكلفة."
+      },
+      "vision_title": {
+        "en": "Our Vision",
+        "ar": "رؤيتنا"
+      },
+      "vision_body": {
+        "en": "To lead the market by managing outstanding talent and becoming the best specialized company in our field.",
+        "ar": "الريادة المحلية من خلال استراتيجية إدارة المنشآت وتوفير الكوادر البشرية المتخصصة من داخل وخارج المملكة لتصبح أفضل شركة رائدة ومتخصصة في مجالها"
+      },
+      "mission_title": {
+        "en": "Our Mission",
+        "ar": "رسالتنا"
+      },
+      "mission_body": {
+        "en": "A specialized platform for showing and comparing accredited language institutes globally, and helping you choose with clarity.",
+        "ar": "منصة متخصصة في عرض ومقارنة معاهد اللغة المعتمدة حول العالم، ومساعدتك في اتخاذ القرار الأنسب قبل الحجز."
+      },
+      "why_title": {
+        "en": "Why Us?",
+        "ar": "لماذا نحن؟"
+      },
+      "why_subtitle": {
+        "en": "Because we believe your educational journey starts with confidence.",
+        "ar": "لأننا نؤمن أن رحلتك التعليمية تبدأ بثقة"
+      },
+      "why_1_title": {
+        "en": "Free Services",
+        "ar": "خدمات مجانية"
+      },
+      "why_1_body": {
+        "en": "Our free services include admission support and guidance to find the most suitable schools.",
+        "ar": "تشمل خدماتنا المجانية دعم القبول والتوجيه لمساعدتك في العثور على المدارس التي تناسب احتياجاتك بشكل أفضل."
+      },
+      "why_2_title": {
+        "en": "Official Partnerships",
+        "ar": "الشراكات الرسمية"
+      },
+      "why_2_body": {
+        "en": "We partner with trusted English schools worldwide to secure better choices for your learning journey.",
+        "ar": "نحن نتشارك مع مدارس اللغة الإنجليزية الموثوقة في جميع أنحاء العالم لضمان حصولك على أفضل الخيارات في رحلة التعلم الخاصة بك."
+      },
+      "why_3_title": {
+        "en": "Exclusive Prices",
+        "ar": "الاسعار والعروض الحصرية"
+      },
+      "why_3_body": {
+        "en": "Our prices are exclusive. If you find a better offer, we match it.",
+        "ar": "اسعارنا حصرية. اذا وجدت سعرا افضل فسوف ننافسك."
+      }
+    },
+    "contact_us": {
+      "breadcrumb_home": {
+        "en": "Home",
+        "ar": "الرئيسية"
+      },
+      "breadcrumb_current": {
+        "en": "Contact Us",
+        "ar": "اتصل بنا"
+      },
+      "title": {
+        "en": "Contact Us",
+        "ar": "اتصل بنا"
+      },
+      "form": {
+        "title": {
+          "en": "Or send us a message and we will get back to you quickly",
+          "ar": "أو يمكنك إرسال رسالة وسيتم الرد عليك في أسرع وقت"
+        },
+        "full_name_label": {
+          "en": "Full Name",
+          "ar": "الاسم بالكامل"
+        },
+        "full_name_placeholder": {
+          "en": "Enter full name",
+          "ar": "أدخل الاسم بالكامل"
+        },
+        "email_label": {
+          "en": "Email",
+          "ar": "البريد الالكتروني"
+        },
+        "email_placeholder": {
+          "en": "Enter email",
+          "ar": "أدخل البريد الالكتروني"
+        },
+        "message_label": {
+          "en": "Message",
+          "ar": "رسالتك"
+        },
+        "message_placeholder": {
+          "en": "Write your message",
+          "ar": "اكتب رسالتك"
+        },
+        "submit_text": {
+          "en": "Send",
+          "ar": "إرسال"
+        },
+        "sending_text": {
+          "en": "Sending...",
+          "ar": "جاري الإرسال..."
+        },
+        "success_text": {
+          "en": "Message sent successfully.",
+          "ar": "تم إرسال الرسالة بنجاح."
+        },
+        "fail_text": {
+          "en": "Failed to send message. Please try again.",
+          "ar": "تعذر إرسال الرسالة. حاول مرة أخرى."
+        },
+        "message_optional": {
+          "en": "(optional)",
+          "ar": "(اختياري)"
+        },
+        "whatsapp_label": {
+          "en": "WhatsApp Number",
+          "ar": "رقم الواتساب"
+        },
+        "whatsapp_placeholder": {
+          "en": "Enter WhatsApp number",
+          "ar": "أدخل رقم الواتساب"
+        }
+      },
+      "cards": {
+        "customer_service": {
+          "en": "Customer Service",
+          "ar": "تواصل مع خدمة العملاء"
+        },
+        "whatsapp": {
+          "en": "WhatsApp",
+          "ar": "تواصل بالواتساب"
+        },
+        "email": {
+          "en": "Email Us",
+          "ar": "راسلنا على"
+        }
+      }
+    },
+    "privacy_policy": {
+      "title": {
+        "en": "Privacy Policy",
+        "ar": "سياسة الخصوصية"
+      },
+      "sections": {
+        "en": [
+          {
+            "title": "Introduction",
+            "paragraphs": [
+              "At Course English, we are committed to protecting your privacy. This policy explains how we collect, use, and safeguard your information when you use our platform and services."
+            ]
+          },
+          {
+            "title": "Information We Collect",
+            "paragraphs": [
+              "We may collect the following information when you use the platform or submit a request:"
+            ],
+            "items": [
+              "Full name",
+              "Email address",
+              "Mobile number",
+              "Booking or request information",
+              "Other information you provide when contacting us",
+              "Technical data such as IP address and device type"
+            ]
+          },
+          {
+            "title": "How We Use Information",
+            "paragraphs": [
+              "We use the information we collect for the following purposes:"
+            ],
+            "items": [
+              "Processing booking requests and inquiries",
+              "Communicating with you about your requests",
+              "Providing support and assistance",
+              "Improving our services and user experience",
+              "Sending relevant updates or information"
+            ]
+          },
+          {
+            "title": "Information Sharing",
+            "paragraphs": [
+              "We do not sell or rent your personal information to third parties. We may share information only with parties necessary to process your request or deliver the service, within required limits."
+            ]
+          },
+          {
+            "title": "Data Protection",
+            "paragraphs": [
+              "We take appropriate technical and organizational measures to protect your personal data from unauthorized access, use, or disclosure."
+            ]
+          },
+          {
+            "title": "Cookies",
+            "paragraphs": [
+              "We may use cookies to improve browsing experience and analyze site usage. You can control cookie settings through your browser."
+            ]
+          }
+        ],
+        "ar": [
+          {
+            "title": "المقدمة",
+            "paragraphs": [
+              "نحن في كورس إنجليزي نلتزم بحماية خصوصيتك. توضح هذه السياسة كيفية جمع معلوماتك واستخدامها وحمايتها عند استخدامك لمنصتنا وخدماتنا."
+            ]
+          },
+          {
+            "title": "المعلومات التي نقوم بجمعها",
+            "paragraphs": [
+              "قد نقوم بجمع المعلومات التالية عند استخدامك للمنصة أو تقديم طلب:"
+            ],
+            "items": [
+              "الاسم الكامل",
+              "البريد الإلكتروني",
+              "رقم الجوال",
+              "معلومات الطلب أو الحجز",
+              "أي معلومات أخرى تقدمها أثناء التواصل معنا",
+              "بيانات تقنية مثل عنوان IP ونوع الجهاز"
+            ]
+          },
+          {
+            "title": "كيفية استخدام المعلومات",
+            "paragraphs": [
+              "نستخدم المعلومات التي نجمعها للأغراض التالية:"
+            ],
+            "items": [
+              "معالجة طلبات الحجز والاستفسارات",
+              "التواصل معك بخصوص طلباتك أو استفساراتك",
+              "تقديم الدعم والمساعدة",
+              "تحسين خدماتنا وتجربة المستخدم",
+              "إرسال التحديثات أو المعلومات ذات الصلة"
+            ]
+          },
+          {
+            "title": "مشاركة المعلومات",
+            "paragraphs": [
+              "لا نقوم ببيع أو تأجير معلوماتك الشخصية لأطراف ثالثة. قد نشارك المعلومات فقط مع الجهات الضرورية لمعالجة طلبك أو تقديم الخدمة، وذلك ضمن الحدود المطلوبة."
+            ]
+          },
+          {
+            "title": "حماية البيانات",
+            "paragraphs": [
+              "نتخذ إجراءات تقنية وتنظيمية مناسبة لحماية بياناتك الشخصية من الوصول غير المصرح به أو الاستخدام أو الإفصاح."
+            ]
+          },
+          {
+            "title": "ملفات تعريف الارتباط",
+            "paragraphs": [
+              "قد نستخدم ملفات تعريف الارتباط (Cookies) لتحسين تجربة التصفح وتحليل استخدام الموقع. يمكنك التحكم في إعدادات ملفات تعريف الارتباط من خلال متصفحك."
+            ]
+          }
+        ]
+      }
+    },
+    "terms_and_conditions": {
+      "title": {
+        "en": "Terms & Conditions",
+        "ar": "الشروط والأحكام"
+      },
+      "sections": {
+        "en": [
+          {
+            "title": "Introduction",
+            "paragraphs": [
+              "By using the Course English platform, you agree to comply with these Terms & Conditions. Please read them carefully before using our services."
+            ]
+          },
+          {
+            "title": "Nature of Service",
+            "paragraphs": [
+              "Course English is an intermediary platform that helps you explore and compare language institutes and educational programs. We are not the education provider itself; we facilitate access to suitable options and help you complete your requests."
+            ]
+          },
+          {
+            "title": "User Responsibility",
+            "paragraphs": [
+              "You agree to provide accurate and complete information when registering or submitting requests, keep your account credentials secure, and use the platform lawfully and responsibly."
+            ]
+          },
+          {
+            "title": "Orders and Bookings",
+            "paragraphs": [
+              "Orders and bookings are subject to availability at the institute or service provider. Prices and offers may change without prior notice, and bookings are confirmed according to the relevant institute's policies."
+            ]
+          },
+          {
+            "title": "Intellectual Property",
+            "paragraphs": [
+              "All content displayed on the platform, including text, logos, and designs, is protected by intellectual property laws and may not be copied or reused without permission."
+            ]
+          },
+          {
+            "title": "Limitation of Liability",
+            "paragraphs": [
+              "We strive to provide accurate and up-to-date information, but we do not guarantee the platform is free from errors at all times. We are not liable for losses resulting from use of the platform or decisions made based on displayed information."
+            ]
+          }
+        ],
+        "ar": [
+          {
+            "title": "المقدمة",
+            "paragraphs": [
+              "باستخدامك لمنصة كورس إنجليزي، فإنك توافق على الالتزام بهذه الشروط والأحكام. يرجى قراءتها بعناية قبل استخدام خدماتنا."
+            ]
+          },
+          {
+            "title": "طبيعة الخدمة",
+            "paragraphs": [
+              "كورس إنجليزي منصة وسيطة تساعدك في استكشاف ومقارنة معاهد اللغة والبرامج التعليمية. نحن لسنا مقدم الدراسة بحد ذاتنا، بل نسهل عليك الوصول إلى الخيارات المناسبة وإتمام طلباتك."
+            ]
+          },
+          {
+            "title": "مسؤولية المستخدم",
+            "paragraphs": [
+              "تتعهد بتقديم معلومات صحيحة وكاملة عند التسجيل أو تقديم الطلبات، والحفاظ على سرية بيانات حسابك، واستخدام المنصة بطريقة قانونية ومسؤولة."
+            ]
+          },
+          {
+            "title": "الطلبات والحجوزات",
+            "paragraphs": [
+              "تخضع الطلبات والحجوزات لتوفر الأماكن لدى المعهد أو الجهة المقدمة للخدمة. قد تتغير الأسعار والعروض دون إشعار مسبق، ويتم تأكيد الحجز وفق سياسات المعهد المعني."
+            ]
+          },
+          {
+            "title": "حقوق الملكية",
+            "paragraphs": [
+              "جميع المحتويات المعروضة على المنصة، بما في ذلك النصوص والشعارات والتصاميم، محمية بموجب قوانين حقوق الملكية الفكرية ولا يجوز نسخها أو إعادة استخدامها دون إذن."
+            ]
+          },
+          {
+            "title": "حدود المسؤولية",
+            "paragraphs": [
+              "نسعى لتقديم معلومات دقيقة ومحدثة، لكننا لا نضمن خلو المنصة من الأخطاء في جميع الأوقات. لا نتحمل مسؤولية أي خسائر ناتجة عن استخدام المنصة أو عن قرارات تتخذها بناءً على المعلومات المعروضة."
+            ]
+          }
+        ]
+      }
+    },
+    "articles": {
+      "breadcrumb_home": {
+        "en": "Home",
+        "ar": "الرئيسية"
+      },
+      "breadcrumb_current": {
+        "en": "Articles",
+        "ar": "المقالات"
+      },
+      "title": {
+        "en": "Articles",
+        "ar": "المقالات"
+      },
+      "recent_posts": {
+        "en": "Recent Articles",
+        "ar": "مقالات حديثة"
+      },
+      "all_articles": {
+        "en": "All Articles",
+        "ar": "جميع المقالات"
+      },
+      "showing": {
+        "en": "Showing",
+        "ar": "عرض"
+      },
+      "of": {
+        "en": "of",
+        "ar": "من"
+      },
+      "articles_count": {
+        "en": "articles",
+        "ar": "مقالة"
+      },
+      "load_more": {
+        "en": "Load More",
+        "ar": "تحميل المزيد"
+      },
+      "empty_title": {
+        "en": "Articles",
+        "ar": "المقالات"
+      },
+      "empty_message": {
+        "en": "No articles available.",
+        "ar": "لا توجد مقالات متاحة."
+      },
+      "published_in": {
+        "en": "Published on",
+        "ar": "نشر في"
+      },
+      "share": {
+        "en": "Share",
+        "ar": "شارك"
+      },
+      "other_articles": {
+        "en": "Other articles from Course English",
+        "ar": "مقالات أخرى من كورس انجليزي"
+      },
+      "categories": {
+        "en": "Categories",
+        "ar": "التصنيفات"
+      }
+    },
+    "homepage": {
+      "hero": {
+        "offer": {
+          "en": "Our offers are exclusive. We guarantee the best prices and services and will pay the difference if you find a better price or service.",
+          "ar": "عروضنا حصرية. نضمن أفضل الأسعار والخدمات وسندفع الفرق إذا وجدت سعر او خدمة أفضل"
+        },
+        "headline": {
+          "en": "Start your study journey now",
+          "ar": "ابدأ رحلتك الدراسية الآن"
+        },
+        "mobile_headline": {
+          "en": "Discover the best accredited institutes and courses around the world",
+          "ar": "اكتشف أفضل المعاهد والدورات المعتمدة حول العالم"
+        },
+        "subheadline": {
+          "en": "Discover the best institutes and accredited programs around the world, and choose the destination that fits your goals with ease.",
+          "ar": "اكتشف أفضل المعاهد والدورات المعتمدة حول العالم، واختر الوجهة التي\nتناسب طموحاتك بكل سهولة."
+        },
+        "destination_box": {
+          "placeholder": {
+            "en": "Change Search",
+            "ar": "اضغط هنا لتعديل البحث"
+          },
+          "subtext": {
+            "en": "Enter country, city, or institute",
+            "ar": "ادخل الدولة او المدينة او المعهد"
+          },
+          "dropdowns": {
+            "country": {
+              "en": "Popular Countries",
+              "ar": "الدول الشائعة"
+            },
+            "other_countries": {
+              "en": "Other Countries",
+              "ar": "دول أخرى"
+            },
+            "city": {
+              "en": "Popular Cities",
+              "ar": "المدن الشائعة"
+            },
+            "other_cities": {
+              "en": "Other Cities",
+              "ar": "مدن أخرى"
+            },
+            "institute": {
+              "en": "Popular Institutes",
+              "ar": "المعاهد الشائعة"
+            },
+            "other_institutes": {
+              "en": "Other Institutes",
+              "ar": "معاهد أخرى"
+            },
+            "view_all": {
+              "en": "View All",
+              "ar": "عرض الكل"
+            },
+            "view_all_institutes": {
+              "en": "View All Institutes",
+              "ar": "عرض جميع المعاهد"
+            }
+          }
+        },
+        "course_label": {
+          "en": "Course type",
+          "ar": "نوع الدورة"
+        },
+        "course_placeholder": {
+          "en": "Select course type",
+          "ar": "اختر نوع الدورة"
+        },
+        "weeks_label": {
+          "en": "Number of weeks",
+          "ar": "عدد الأسابيع"
+        },
+        "weeks_placeholder": {
+          "en": "Select weeks",
+          "ar": "اختر عدد الأسابيع"
+        },
+        "start_label": {
+          "en": "Start date",
+          "ar": "تاريخ البداية"
+        },
+        "start_placeholder": {
+          "en": "Select start date",
+          "ar": "اختر تاريخ البداية"
+        },
+        "search_button": {
+          "en": "Search",
+          "ar": "بحث"
+        },
+        "search_button_text": {
+          "en": "Search",
+          "ar": "بحث"
+        },
+        "services": {
+          "accommodation": {
+            "en": "Accommodation",
+            "ar": "السكن"
+          },
+          "pickup": {
+            "en": "Pickup",
+            "ar": "الاستقبال من المطار"
+          },
+          "insurance": {
+            "en": "Insurance",
+            "ar": "التأمين"
+          }
+        }
+      },
+      "stats": {
+        "heading": {
+          "en": "Our achievements in numbers",
+          "ar": "اعتماداتنا وإنجازاتنا في أرقام"
+        },
+        "mobile_heading": {
+          "en": "Our achievements and accreditations because thousands of students chose us",
+          "ar": "إنجازاتنا واعتماداتنا لأن آلاف الطلاب اختارونا"
+        },
+        "body": {
+          "en": "Thanks to our trusted partners and leading educational institutions around the world, we’ve helped thousands of students achieve their dream of learning English in accredited international environments.",
+          "ar": "بفضل شراكاتنا مع أفضل المعاهد والمؤسسات التعليمية حول العالم، ساعدنا آلاف الطلاب على تحقيق حلمهم بتعلم اللغة الإنجليزية في بيئات دولية معتمدة"
+        },
+        "state_details": {
+          "students": {
+            "number": {
+              "en": "+15,000",
+              "ar": "+15,000"
+            },
+            "title": {
+              "en": "Students enrolled in accredited English programs abroad",
+              "ar": "طالب وطالبة التحقوا ببرامج دراسة الإنجليزية المعتمدة بالخارج"
+            },
+            "title_mobile": {
+              "en": "Students",
+              "ar": "طالب وطالبة"
+            }
+          },
+          "partners": {
+            "number": {
+              "en": "+50",
+              "ar": "+50"
+            },
+            "title": {
+              "en": "Partner universities offering accredited English study programs abroad",
+              "ar": "شراكة مع جامعات التحقوا ببرامج دراسة الإنجليزية المعتمدة بالخارج"
+            },
+            "title_mobile": {
+              "en": "Partners",
+              "ar": "شراكة مع جامعات"
+            }
+          }
+        }
+      },
+      "certificates": {
+        "heading": {
+          "en": "We are accredited by many institutions",
+          "ar": "حاصلون على رخصات وكيل معتمد لدى العديد من المؤسسات"
+        },
+        "mobile_heading": {
+          "en": "We hold certified agent licenses from many institutions",
+          "ar": "حاصلون على رخصات وكيل معتمد لدى العديد من المؤسسات"
+        },
+        "subheading": {
+          "en": "We are proud of our partnerships with leading English language institutes and accredited educational organizations around the world.",
+          "ar": "نفخر بشراكاتنا مع أبرز معاهد اللغة الإنجليزية والمؤسسات التعليمية المعتمدة حول العالم"
+        }
+      },
+      "partners_offers": {
+        "heading": {
+          "en": "Accredited partner institutes around the world",
+          "ar": "معاهد شريكة معتمدة حول العالم"
+        },
+        "mobile_heading": {
+          "en": "Discover institutes",
+          "ar": "اكتشف المعاهد"
+        },
+        "view_all": {
+          "en": "All schools",
+          "ar": "جميع المعاهد"
+        },
+        "per_week": {
+          "en": "/ week",
+          "ar": "/ أسبوع"
+        },
+        "tabs": {
+          "all": {
+            "en": "All",
+            "ar": "الكل"
+          },
+          "top-rated": {
+            "en": "Highest rating",
+            "ar": "الأعلى تقييماً"
+          },
+          "most-popular": {
+            "en": "Most requested",
+            "ar": "الأكثر طلباً"
+          },
+          "best-offer": {
+            "en": "Best offer",
+            "ar": "أفضل عرض"
+          },
+          "best-campus": {
+            "en": "Best campus",
+            "ar": "أفضل حرم"
+          },
+          "best-match": {
+            "en": "Best match",
+            "ar": "أفضل تطابق"
+          }
+        },
+        "top_rated_tag": {
+          "en": "Top rated",
+          "ar": "الأعلى تقييماً"
+        },
+        "no_category_institutes": {
+          "en": "No institutes found under this category.",
+          "ar": "لا توجد معاهد متاحة في هذا القسم حالياً."
+        },
+        "no_institutes_available": {
+          "en": "No institutes available.",
+          "ar": "لا توجد معاهد متاحة حالياً."
+        }
+      },
+      "summer_programs": {
+        "heading": {
+          "en": "Summer Programs",
+          "ar": "البرامج الصيفية"
+        },
+        "mobile_heading": {
+          "en": "Summer Camps",
+          "ar": "المخيمات الصيفية"
+        },
+        "subheading": {
+          "en": "Discover the summer programs available this summer",
+          "ar": "اكتشف البرامج الصيفية المتاحة هذا الصيف"
+        },
+        "view_all": {
+          "en": "All programs",
+          "ar": "جميع البرامج"
+        },
+        "mobile_view_all": {
+          "en": "View all",
+          "ar": "عرض الكل"
+        }
+      },
+      "online_courses": {
+        "heading": {
+          "en": "Online Courses",
+          "ar": "الدورات عبر الإنترنت"
+        },
+        "mobile_heading": {
+          "en": "Distance Learning",
+          "ar": "الدراسة عن بعد"
+        },
+        "view_all": {
+          "en": "All courses",
+          "ar": "جميع الدورات"
+        },
+        "mobile_view_all": {
+          "en": "All courses",
+          "ar": "جميع الدورات"
+        },
+        "subheading": {
+          "en": "Subheading",
+          "ar": "تعلم اللغة الإنجليزية أينما كنت، بخيارات مرنة تناسب وقتك وأهدافك"
+        }
+      },
+      "professional_training": {
+        "heading": {
+          "en": "Professional Training",
+          "ar": "التدريب المهني"
+        },
+        "view_all": {
+          "en": "View all training",
+          "ar": "عرض جميع دورات التدريب"
+        }
+      },
+      "reviews": {
+        "heading": {
+          "en": "What our students say about their English courses",
+          "ar": "آراء طلابنا حول دورات اللغة الإنجليزية"
+        },
+        "mobile_heading": {
+          "en": "What students say about Course English",
+          "ar": "ما يقوله الطلاب عن كورس انجليزي"
+        },
+        "mobile_subheading": {
+          "en": "We're proud of our students' trust. Here are some experiences they shared after joining the best institutes.",
+          "ar": "نحن فخورون بثقة طلابنا. إليك بعض من تجاربهم التي شاركونا بها بعد انضمامهم لأفضل المعاهد"
+        },
+        "view_all": {
+          "en": "View all reviews",
+          "ar": "عرض جميع التقييمات"
+        }
+      },
+      "destinations": {
+        "heading": {
+          "en": "Best destinations to study languages",
+          "ar": "أفضل الوجهات لدراسة اللغات"
+        },
+        "mobile_heading": {
+          "en": "Best destinations to study languages",
+          "ar": "أفضل الوجهات لدراسة اللغات"
+        },
+        "mobile_view_all": {
+          "en": "All institutes",
+          "ar": "جميع المعاهد"
+        }
+      },
+      "blogs": {
+        "heading": {
+          "en": "Blogs & Latest News",
+          "ar": "المدونات واخر الاخبار"
+        },
+        "mobile_heading": {
+          "en": "Blogs & Latest News",
+          "ar": "المدونات واخر الاخبار"
+        },
+        "view_all": {
+          "en": "View all blogs",
+          "ar": "عرض جميع المقالات"
+        },
+        "mobile_view_all": {
+          "en": "All articles",
+          "ar": "جميع المقالات"
+        },
+        "subheading": {
+          "en": "",
+          "ar": "ابق علي اطلاع: موجز يومي للقضايا الحاسمة"
+        },
+        "read_more": {
+          "en": "Read more",
+          "ar": "Read more"
+        }
+      },
+      "faq": {
+        "heading": {
+          "en": "Questions & Answers",
+          "ar": "أسئلة واجوبة"
+        },
+        "subheading": {
+          "en": "We help you decide with confidence. These are the most common questions prospective students ask us.",
+          "ar": "نساعدك على اتخاذ القرار بثقة، هذه أبرز الأسئلة التي يطرحها طلابنا"
+        },
+        "cta": {
+          "en": "Still have a question?",
+          "ar": "هل لا زال لديك سؤال ؟"
+        },
+        "help": {
+          "en": "We're here to help you.",
+          "ar": "نحن موجودين لمساعدتك"
+        },
+        "see_more": {
+          "en": "See more",
+          "ar": "اظهار المزيد"
+        }
+      }
+    },
+    "login": {
+      "title": {
+        "en": "Welcome Back",
+        "ar": "مرحباً بعودتك"
+      },
+      "subtitle": {
+        "en": "Log in to track your applications and view your booking details.",
+        "ar": "سجل دخولك لمتابعة طلباتك والاطلاع على تفاصيل حجوزاتك."
+      },
+      "back_to_home": {
+        "en": "Back to Home",
+        "ar": "العودة الى الموقع"
+      },
+      "side_title": {
+        "en": "We help you choose the best language institute for you, with confidence and clarity.",
+        "ar": "نساعدك في اختيار معهد اللغة الأنسب لك، بثقة ووضوح"
+      },
+      "side_text": {
+        "en": "A specialized platform for displaying and comparing accredited language institutes around the world, helping you make the most appropriate decision before booking.",
+        "ar": "منصة متخصصة في عرض ومقارنة معاهد اللغة المعتمدة حول العالم، ومساعدتك في اتخاذ القرار الأنسب قبل الحجز."
+      },
+      "already_logged_in": {
+        "en": "You are already logged in",
+        "ar": "أنت مسجل دخولك بالفعل"
+      },
+      "dashboard_desc": {
+        "en": "You can go directly to your dashboard.",
+        "ar": "يمكنك الانتقال مباشر إلى لوحة التحكم الخاصة بك"
+      },
+      "go_to_dashboard": {
+        "en": "Go to Dashboard",
+        "ar": "الذهاب للوحة التحكم"
+      },
+      "tab_phone": {
+        "en": "Mobile Number",
+        "ar": "رقم الجوال"
+      },
+      "tab_email": {
+        "en": "Email Address",
+        "ar": "البريد الالكتروني"
+      },
+      "label_email": {
+        "en": "Email Address",
+        "ar": "البريد الالكتروني"
+      },
+      "placeholder_email": {
+        "en": "Enter email address",
+        "ar": "أدخل البريد الالكتروني"
+      },
+      "label_password": {
+        "en": "Password",
+        "ar": "كلمة المرور"
+      },
+      "placeholder_password": {
+        "en": "••••••••••••",
+        "ar": "••••••••••••"
+      },
+      "forgot_password": {
+        "en": "Forgot Password?",
+        "ar": "هل نسيت كلمة المرور ؟"
+      },
+      "remember_me": {
+        "en": "Remember Me",
+        "ar": "تذكرني"
+      },
+      "login_button": {
+        "en": "Log In",
+        "ar": "تسجيل الدخول"
+      },
+      "logging_in": {
+        "en": "Logging in...",
+        "ar": "جاري تسجيل الدخول..."
+      },
+      "no_account": {
+        "en": "Don't have an account?",
+        "ar": "ليس لديك حساب؟"
+      },
+      "create_account": {
+        "en": "Create New Account",
+        "ar": "إنشاء حساب جديد"
+      },
+      "label_phone": {
+        "en": "Mobile Number",
+        "ar": "رقم الجوال"
+      },
+      "placeholder_phone": {
+        "en": "5xxxxxxxx",
+        "ar": "5xxxxxxxx"
+      },
+      "send_button": {
+        "en": "Log In",
+        "ar": "تسجيل الدخول"
+      },
+      "sending": {
+        "en": "Sending...",
+        "ar": "جاري الإرسال..."
+      },
+      "verify_title": {
+        "en": "Verify Mobile Number",
+        "ar": "تأكيد رقم الجوال"
+      },
+      "verify_desc": {
+        "en": "Verification code sent to number",
+        "ar": "تم إرسال رمز التحقق إلى الرقم"
+      },
+      "change_number": {
+        "en": "Change Number",
+        "ar": "تغيير الرقم"
+      },
+      "verify_button": {
+        "en": "Verify Login",
+        "ar": "تأكيد الدخول"
+      },
+      "verifying": {
+        "en": "Verifying...",
+        "ar": "جاري التحقق..."
+      },
+      "resend": {
+        "en": "Resend",
+        "ar": "إعادة إرسال"
+      },
+      "did_not_receive": {
+        "en": "Didn't receive the code?",
+        "ar": "لم يصلك الرمز؟"
+      },
+      "error_email_pass": {
+        "en": "Enter email and password.",
+        "ar": "أدخل البريد الإلكتروني وكلمة المرور."
+      },
+      "error_login_failed": {
+        "en": "Login failed.",
+        "ar": "فشل تسجيل الدخول."
+      },
+      "otp_later": {
+        "en": "WhatsApp OTP login will be added later.",
+        "ar": "سيتم إضافة تسجيل الدخول عبر واتساب لاحقاً."
+      },
+      "welcome_title": {
+        "en": "Welcome",
+        "ar": "مرحباً بك"
+      },
+      "welcome_subtitle": {
+        "en": "Log in to access your account and manage your favorite courses.",
+        "ar": "سجل الدخول للوصول إلى حسابك وإدارة الدورات المفضلة."
+      },
+      "welcome_sign_in": {
+        "en": "Log In",
+        "ar": "تسجيل الدخول"
+      },
+      "welcome_sign_up": {
+        "en": "Create New Account",
+        "ar": "انشاء حساب جديد"
+      },
+      "sign_in_title": {
+        "en": "Log In",
+        "ar": "سجل دخولك"
+      },
+      "sign_in_subtitle": {
+        "en": "Log in to track your applications and view your booking details.",
+        "ar": "سجل دخولك لمتابعة طلباتك والاطلاع على تفاصيل حجوزاتك."
+      }
+    },
+    "signup": {
+      "title": {
+        "en": "Create Your Account",
+        "ar": "أنشئ حسابك"
+      },
+      "subtitle": {
+        "en": "Create your account to send applications and track your bookings easily.",
+        "ar": "أنشئ حسابك لتتمكن من إرسال الطلبات ومتابعة حجوزاتك بسهولة."
+      },
+      "full_name": {
+        "en": "Full Name",
+        "ar": "الاسم بالكامل"
+      },
+      "placeholder_name": {
+        "en": "Enter full name",
+        "ar": "أدخل الاسم بالكامل"
+      },
+      "email": {
+        "en": "Email Address",
+        "ar": "البريد الالكتروني"
+      },
+      "placeholder_email": {
+        "en": "Enter email address",
+        "ar": "أدخل البريد الالكتروني"
+      },
+      "mobile": {
+        "en": "Mobile Number",
+        "ar": "رقم الجوال"
+      },
+      "placeholder_phone": {
+        "en": "5xxxxxxxx",
+        "ar": "5xxxxxxxx"
+      },
+      "password": {
+        "en": "Password",
+        "ar": "كلمة المرور"
+      },
+      "placeholder_password": {
+        "en": "••••••••••••",
+        "ar": "••••••••••••"
+      },
+      "agree_prefix": {
+        "en": "I agree to",
+        "ar": "أوافق على"
+      },
+      "terms": {
+        "en": "Terms & Conditions",
+        "ar": "الشروط والأحكام"
+      },
+      "and": {
+        "en": "and",
+        "ar": "و"
+      },
+      "privacy": {
+        "en": "Privacy Policy",
+        "ar": "سياسة الاستخدام"
+      },
+      "suffix": {
+        "en": "of Course English",
+        "ar": "بكورس إنجليزي"
+      },
+      "create_button": {
+        "en": "Create New Account",
+        "ar": "انشاء حساب جديد"
+      },
+      "creating": {
+        "en": "Creating Account...",
+        "ar": "جاري إنشاء الحساب..."
+      },
+      "already_have_account": {
+        "en": "Already have an account?",
+        "ar": "لديك حساب بالفعل؟"
+      },
+      "login": {
+        "en": "Log In",
+        "ar": "تسجيل الدخول"
+      },
+      "error_required": {
+        "en": "Name, email, and password are required.",
+        "ar": "الاسم والبريد الالكتروني وكلمة المرور مطلوبة."
+      },
+      "error_terms": {
+        "en": "You must agree to the Terms and Conditions.",
+        "ar": "يجب الموافقة على الشروط والأحكام."
+      },
+      "error_failed": {
+        "en": "Failed to create account.",
+        "ar": "فشل إنشاء الحساب."
+      }
+    },
+    "forget": {
+      "title": {
+        "en": "Reset Password",
+        "ar": "استعادة كلمة المرور"
+      },
+      "subtitle": {
+        "en": "Enter your registered email address to receive a password reset link.",
+        "ar": "أدخل بريدك الإلكتروني المُسجّل ليصلك رابط إعادة تعيين كلمة المرور."
+      },
+      "email": {
+        "en": "Email Address",
+        "ar": "البريد الالكتروني"
+      },
+      "placeholder_email": {
+        "en": "Enter email address",
+        "ar": "أدخل البريد الالكتروني"
+      },
+      "reset_button": {
+        "en": "Reset Password",
+        "ar": "استعادة كلمة المرور"
+      },
+      "sending": {
+        "en": "Sending...",
+        "ar": "جاري الإرسال..."
+      },
+      "remembered": {
+        "en": "Remembered your password?",
+        "ar": "تذكرت كلمة المرور؟"
+      },
+      "back_to_login": {
+        "en": "Back to Login",
+        "ar": "العودة لتسجيل الدخول"
+      },
+      "error_email": {
+        "en": "Email is required.",
+        "ar": "البريد الالكتروني مطلوب."
+      },
+      "error_failed": {
+        "en": "Failed to send reset link.",
+        "ar": "فشل إرسال الرابط."
+      },
+      "success": {
+        "en": "If an account exists for this email, a reset link has been sent.",
+        "ar": "إذا كان هناك حساب مرتبط بهذا البريد، فسيتم إرسال رابط إعادة التعيين."
+      },
+      "email_sent_title": {
+        "en": "Check your email",
+        "ar": "تحقق من بريدك الإلكتروني"
+      },
+      "email_sent_subtitle": {
+        "en": "We sent a password reset link to your email",
+        "ar": "أرسلنا لك رابط إعادة تعيين كلمة المرور على بريدك الإلكتروني"
+      }
+    },
+    "reset_password": {
+      "title": {
+        "en": "New Password",
+        "ar": "كلمة المرور الجديدة"
+      },
+      "subtitle": {
+        "en": "Enter the new password you will use to log in to your account.",
+        "ar": "أدخل كلمة المرور الجديدة التي ستستخدمها للدخول إلى حسابك."
+      },
+      "new_password": {
+        "en": "New Password",
+        "ar": "كلمة المرور الجديدة"
+      },
+      "confirm_password": {
+        "en": "Confirm New Password",
+        "ar": "تأكيد كلمة المرور الجديدة"
+      },
+      "placeholder_password": {
+        "en": "••••••••••••",
+        "ar": "••••••••••••"
+      },
+      "placeholder_confirm": {
+        "en": "••••••••••••",
+        "ar": "••••••••••••"
+      },
+      "reset_button": {
+        "en": "Confirm",
+        "ar": "تأكيد"
+      },
+      "resetting": {
+        "en": "Confirming...",
+        "ar": "جاري التأكيد..."
+      },
+      "back_to_login": {
+        "en": "Back to Login",
+        "ar": "العودة لتسجيل الدخول"
+      },
+      "error_invalid_link": {
+        "en": "This reset link is invalid or has expired.",
+        "ar": "رابط إعادة التعيين غير صالح أو منتهي الصلاحية."
+      },
+      "error_min_length": {
+        "en": "Password must be at least 8 characters.",
+        "ar": "يجب أن تكون كلمة المرور 8 أحرف على الأقل."
+      },
+      "error_mismatch": {
+        "en": "Passwords do not match.",
+        "ar": "كلمات المرور غير متطابقة."
+      },
+      "error_failed": {
+        "en": "Failed to reset password.",
+        "ar": "فشل إعادة تعيين كلمة المرور."
+      },
+      "success": {
+        "en": "Your password has been reset successfully.",
+        "ar": "تم إعادة تعيين كلمة المرور بنجاح."
+      }
+    },
+    "set_password": {
+      "title": {
+        "en": "Set Your Password",
+        "ar": "تعيين كلمة المرور"
+      },
+      "subtitle": {
+        "en": "To complete your account setup, please set a new password.",
+        "ar": "لإكمال إعداد حسابك، يرجى تعيين كلمة مرور جديدة."
+      },
+      "new_password": {
+        "en": "New Password",
+        "ar": "كلمة المرور الجديدة"
+      },
+      "confirm_password": {
+        "en": "Confirm Password",
+        "ar": "تأكيد كلمة المرور"
+      },
+      "placeholder_password": {
+        "en": "••••••••••••",
+        "ar": "••••••••••••"
+      },
+      "placeholder_confirm": {
+        "en": "••••••••••••",
+        "ar": "••••••••••••"
+      },
+      "save_button": {
+        "en": "Save & Continue",
+        "ar": "حفظ ومتابعة"
+      },
+      "saving": {
+        "en": "Saving...",
+        "ar": "جاري الحفظ..."
+      },
+      "skip": {
+        "en": "Skip (I'll do this later)",
+        "ar": "تخطي (سأقوم بذلك لاحقاً)"
+      },
+      "back_to_login": {
+        "en": "Back to Login",
+        "ar": "العودة لتسجيل الدخول"
+      },
+      "error_min_length": {
+        "en": "Password must be at least 8 characters.",
+        "ar": "يجب أن تكون كلمة المرور 8 أحرف على الأقل."
+      },
+      "error_mismatch": {
+        "en": "Passwords do not match.",
+        "ar": "كلمات المرور غير متطابقة."
+      },
+      "error_failed": {
+        "en": "Failed to set password.",
+        "ar": "فشل تعيين كلمة المرور."
+      }
+    },
+    "verify": {
+      "title": {
+        "en": "Enter verification code",
+        "ar": "أدخل كود التحقق"
+      },
+      "subtitle": {
+        "en": "Enter the code sent to",
+        "ar": "أدخل الكود المرسل إلى رقم"
+      },
+      "label_code": {
+        "en": "Verification code",
+        "ar": "رمز التحقق"
+      },
+      "verify_button": {
+        "en": "Verify",
+        "ar": "تحقق"
+      },
+      "verifying": {
+        "en": "Verifying...",
+        "ar": "جاري التحقق..."
+      },
+      "did_not_receive": {
+        "en": "Didn't receive the code?",
+        "ar": "لم يصلك الرمز؟"
+      },
+      "resend": {
+        "en": "Resend",
+        "ar": "إعادة إرسال"
+      },
+      "resend_after": {
+        "en": "Resend code again after",
+        "ar": "إرسال الكود مرة أخرى بعد"
+      },
+      "back_to_login": {
+        "en": "Back to login",
+        "ar": "العودة لتسجيل الدخول"
+      },
+      "error_code": {
+        "en": "Enter the 6-digit verification code.",
+        "ar": "أدخل رمز التحقق المكون من 6 أرقام."
+      },
+      "coming_soon": {
+        "en": "Verification will be added when the backend endpoint is ready.",
+        "ar": "سيتم إضافة التحقق عند جاهزية واجهة البرمجة."
+      }
+    },
+    "student": {
+      "account": {
+        "welcome": {
+          "en": "Welcome, {name}",
+          "ar": "مرحباً، {name}"
+        },
+        "default_user_name": {
+          "en": "User",
+          "ar": "أحمد"
+        }
+      },
+      "nav": {
+        "dashboard": {
+          "en": "Dashboard",
+          "ar": "لوحة التحكم"
+        },
+        "profile": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "bookings": {
+          "en": "My Bookings",
+          "ar": "حجوزاتي"
+        },
+        "wishlist": {
+          "en": "Wishlist",
+          "ar": "المفضلة"
+        },
+        "compare": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "referrals": {
+          "en": "Referrals",
+          "ar": "برنامج الإحالة"
+        },
+        "referral_section": {
+          "en": "Referral program",
+          "ar": "برنامج الإحالة"
+        },
+        "logout": {
+          "en": "Logout",
+          "ar": "تسجيل الخروج"
+        },
+        "back_to_site": {
+          "en": "Back to site",
+          "ar": "العودة الى الموقع"
+        },
+        "footer_rights": {
+          "en": "All rights reserved © 2026 Course English",
+          "ar": "الحقوق محفوظة © 2026 كورس إنجليزي"
+        }
+      },
+      "dashboard": {
+        "title": {
+          "en": "Hello, {name} 👋",
+          "ar": "مرحباً، {name} 👋"
+        },
+        "subtitle": {
+          "en": "Quick view of your activity, wishlist, compare list and booking status.",
+          "ar": "نظرة سريعة على نشاطك، المفضلة، المقارنات وحالة طلباتك."
+        },
+        "confirmed": {
+          "en": "Confirmed Bookings",
+          "ar": "الحجوزات المؤكدة"
+        },
+        "pending": {
+          "en": "Pending Bookings",
+          "ar": "الحجوزات قيد المتابعة"
+        },
+        "compare": {
+          "en": "Compare List",
+          "ar": "قائمة المقارنة"
+        },
+        "wishlist": {
+          "en": "Saved Institutes",
+          "ar": "المعاهد التي قمت بحفظها"
+        },
+        "recent_title": {
+          "en": "Recent Activity",
+          "ar": "آخر نشاط"
+        },
+        "recent_sub": {
+          "en": "Quick view of the schools and courses you recently viewed.",
+          "ar": "عرض سريع لآخر المعاهد والدورات التي تفاعلت معها."
+        },
+        "top_rated": {
+          "en": "Top Rated",
+          "ar": "أعلى تقييم"
+        },
+        "discount": {
+          "en": "20% OFF",
+          "ar": "خصم %20"
+        },
+        "per_week": {
+          "en": "/ week",
+          "ar": "/ الأسبوع"
+        },
+        "no_activity": {
+          "en": "No activity yet",
+          "ar": "لا يوجد نشاط بعد"
+        },
+        "no_activity_desc": {
+          "en": "Start by saving schools or placing your first booking.",
+          "ar": "ابدأ بإضافة المعاهد للمفضلة أو إتمام أول حجز."
+        }
+      },
+      "bookings": {
+        "title": {
+          "en": "My Bookings",
+          "ar": "حجوزاتي"
+        },
+        "subtitle": {
+          "en": "All your requests in one place.",
+          "ar": "جميع طلباتك في مكان واحد لسهولة المتابعة."
+        },
+        "booking_no": {
+          "en": "Booking #",
+          "ar": "رقم الحجز"
+        },
+        "start_date": {
+          "en": "Start Date",
+          "ar": "تاريخ البدء"
+        },
+        "total": {
+          "en": "Total",
+          "ar": "المبلغ الإجمالي"
+        },
+        "weeks": {
+          "en": "Weeks",
+          "ar": "عدد الأسابيع"
+        },
+        "course_name": {
+          "en": "Course",
+          "ar": "اسم الدورة"
+        },
+        "view_invoice": {
+          "en": "View invoice",
+          "ar": "عرض الفاتورة"
+        },
+        "view_invoice_short": {
+          "en": "View",
+          "ar": "عرض"
+        },
+        "download_invoice": {
+          "en": "Download",
+          "ar": "تحميل"
+        },
+        "empty": {
+          "en": "No bookings yet",
+          "ar": "لا توجد حجوزات حالياً"
+        },
+        "empty_sub": {
+          "en": "Start by booking from institutes page.",
+          "ar": "ابدأ بالحجز من صفحة المعاهد."
+        },
+        "explore": {
+          "en": "Explore institutes",
+          "ar": "تصفح المعاهد"
+        },
+        "details_title": {
+          "en": "Booking details",
+          "ar": "تفاصيل الحجز"
+        },
+        "download_pdf": {
+          "en": "Download PDF",
+          "ar": "تحميل PDF"
+        },
+        "view_details": {
+          "en": "View details",
+          "ar": "عرض التفاصيل"
+        },
+        "load_error": {
+          "en": "Failed to load booking",
+          "ar": "تعذر تحميل الحجز"
+        },
+        "not_found": {
+          "en": "Booking not found",
+          "ar": "الحجز غير موجود"
+        }
+      },
+      "confirmation": {
+        "title": {
+          "en": "Your request was sent successfully",
+          "ar": "تم إرسال طلبك بنجاح"
+        },
+        "subtitle": {
+          "en": "Our team will review your request and contact you via WhatsApp to confirm the details and help you choose the best option before final confirmation.",
+          "ar": "سيقوم فريق المنصة بمراجعة طلبك، وسيتم التواصل معك عبر واتساب لتأكيد التفاصيل ومساعدتك في اختيار أنسب خيار قبل التأكيد."
+        },
+        "whatsapp_message": {
+          "en": "Hello,\nI just submitted a booking request on your platform.\n\nReference: #{reference}\n\nI'd love to follow up with you. Thank you! 🙏",
+          "ar": "مرحباً،\nأرسلتُ للتو طلب حجز عبر المنصة.\n\nرقم الطلب: #{reference}\n\nيسعدني متابعته معكم. شكراً جزيلاً 🙏"
+        },
+        "booking_no": {
+          "en": "Booking #",
+          "ar": "رقم الحجز"
+        },
+        "copy_booking": {
+          "en": "Copy booking number",
+          "ar": "نسخ رقم الحجز"
+        },
+        "copy": {
+          "en": "Copy",
+          "ar": "نسخ"
+        },
+        "price_summary": {
+          "en": "Price Summary",
+          "ar": "ملخص السعر"
+        },
+        "total_discount": {
+          "en": "Total Discount",
+          "ar": "اجمالي الخصم"
+        },
+        "grand_total": {
+          "en": "Total (includes all fees)",
+          "ar": "الاجمالي ( السعر شامل جميع الرسوم )"
+        },
+        "grand_total_hint": {
+          "en": "( Total includes all fees )",
+          "ar": "( السعر شامل جميع الرسوم )"
+        },
+        "total_label": {
+          "en": "Total",
+          "ar": "الاجمالي"
+        },
+        "start_date_label": {
+          "en": "Start Date",
+          "ar": "تاريخ البدء"
+        },
+        "back_home": {
+          "en": "Back to Home",
+          "ar": "العودة للرئيسية"
+        },
+        "booking_summary": {
+          "en": "Booking Summary",
+          "ar": "ملخص الحجز"
+        },
+        "course_details": {
+          "en": "Course Details",
+          "ar": "تفاصيل الدورة"
+        },
+        "course_start": {
+          "en": "Course start",
+          "ar": "بداية الدورة"
+        },
+        "duration": {
+          "en": "Duration",
+          "ar": "مدة الدراسة"
+        },
+        "weeks": {
+          "en": "weeks",
+          "ar": "أسبوع"
+        },
+        "acc_details": {
+          "en": "Accommodation Details",
+          "ar": "تفاصيل السكن"
+        },
+        "add_services": {
+          "en": "Additional Services",
+          "ar": "الخدمات الاضافية"
+        },
+        "payment_methods": {
+          "en": "Payment Methods",
+          "ar": "طرق الدفع"
+        },
+        "payment_hint": {
+          "en": "You can pay via bank transfer to any of the following banks",
+          "ar": "يمكنك الدفع عن طريق الحوالة البنكية إلى أي من البنوك التالية"
+        },
+        "beneficiary": {
+          "en": "Beneficiary",
+          "ar": "اسم المستفيد"
+        },
+        "account": {
+          "en": "Account",
+          "ar": "رقم الحساب"
+        },
+        "view_invoice": {
+          "en": "View invoice",
+          "ar": "عرض الفاتورة"
+        },
+        "download_invoice": {
+          "en": "Download invoice",
+          "ar": "تحميل الفاتورة"
+        },
+        "go_bookings": {
+          "en": "My Bookings",
+          "ar": "حجوزاتي"
+        },
+        "student_copy": {
+          "en": "Student Copy",
+          "ar": "نسخة الطالب"
+        },
+        "start_date": {
+          "en": "Start Date",
+          "ar": "تاريخ البدء"
+        },
+        "total": {
+          "en": "Total",
+          "ar": "المبلغ الإجمالي"
+        },
+        "course_name": {
+          "en": "Course",
+          "ar": "اسم الدورة"
+        },
+        "student_name": {
+          "en": "Student Name",
+          "ar": "Student Name"
+        }
+      },
+      "wishlist": {
+        "title": {
+          "en": "Wishlist",
+          "ar": "المفضلة"
+        },
+        "subtitle": {
+          "en": "Save institutes to revisit and compare later.",
+          "ar": "احفظ المعاهد التي تهمك للرجوع إليها لاحقاً ومقارنتها بسهولة."
+        },
+        "loading": {
+          "en": "Loading...",
+          "ar": "جاري التحميل..."
+        },
+        "error": {
+          "en": "Failed to load wishlist",
+          "ar": "تعذر تحميل المفضلة"
+        },
+        "empty": {
+          "en": "No wishlist items",
+          "ar": "لا توجد عناصر في المفضلة"
+        },
+        "empty_sub": {
+          "en": "Start adding schools from listing pages.",
+          "ar": "ابدأ بإضافة المعاهد من صفحات النتائج."
+        },
+        "explore": {
+          "en": "Explore",
+          "ar": "تصفح المعاهد"
+        }
+      },
+      "profile": {
+        "title": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "subtitle": {
+          "en": "Manage your account information.",
+          "ar": "قم بإدارة معلوماتك الشخصية وإعدادات الحساب."
+        },
+        "save": {
+          "en": "Save changes",
+          "ar": "حفظ التعديلات"
+        },
+        "name": {
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "phone": {
+          "en": "Phone",
+          "ar": "رقم الجوال"
+        },
+        "password": {
+          "en": "Password",
+          "ar": "كلمة المرور"
+        },
+        "birth_date": {
+          "en": "Birth date",
+          "ar": "تاريخ الميلاد"
+        },
+        "birth_date_placeholder": {
+          "en": "Select date of birth",
+          "ar": "اختر تاريخ الميلاد"
+        },
+        "gender": {
+          "en": "Gender",
+          "ar": "النوع"
+        },
+        "nationality": {
+          "en": "Nationality",
+          "ar": "الجنسية"
+        },
+        "nationality_placeholder": {
+          "en": "Select nationality",
+          "ar": "اختر الجنسية"
+        },
+        "country": {
+          "en": "Country",
+          "ar": "الدولة"
+        },
+        "city": {
+          "en": "City",
+          "ar": "المدينة"
+        },
+        "address": {
+          "en": "Address",
+          "ar": "العنوان"
+        },
+        "postal_code": {
+          "en": "Postal code",
+          "ar": "الرمز البريدي"
+        },
+        "national_id": {
+          "en": "National ID",
+          "ar": "رقم الهوية"
+        },
+        "alt_phone": {
+          "en": "Alternative phone",
+          "ar": "رقم جوال بديل"
+        },
+        "country_placeholder": {
+          "en": "Enter your country",
+          "ar": "أدخل دولتك"
+        },
+        "city_placeholder": {
+          "en": "Enter your city",
+          "ar": "أدخل مدينتك"
+        },
+        "address_placeholder": {
+          "en": "Enter your address",
+          "ar": "أدخل عنوانك"
+        },
+        "postal_code_placeholder": {
+          "en": "Enter postal code",
+          "ar": "أدخل الرمز البريدي"
+        },
+        "national_id_placeholder": {
+          "en": "Enter your ID number",
+          "ar": "أدخل رقم هويتك"
+        },
+        "change_phone_title": {
+          "en": "Change mobile number",
+          "ar": "تغيير رقم الجوال"
+        },
+        "change_phone_submit": {
+          "en": "Update mobile number",
+          "ar": "تعديل رقم الجوال"
+        },
+        "phone_placeholder": {
+          "en": "5xxxxxxxx",
+          "ar": "5xxxxxxxx"
+        },
+        "otp_title": {
+          "en": "Enter verification code",
+          "ar": "أدخل كود التحقق"
+        },
+        "otp_subtitle": {
+          "en": "Please enter the 6-digit code sent to {phone}",
+          "ar": "من فضلك قم بإدخال الكود المكون من 6 أرقام المرسلة إلى رقم جوالك {phone}"
+        },
+        "otp_resend": {
+          "en": "Resend code in",
+          "ar": "إرسال الكود مرة أخرى بعد"
+        },
+        "otp_verify": {
+          "en": "Verify",
+          "ar": "تحقق"
+        },
+        "otp_disabled_hint": {
+          "en": "OTP verification is coming soon. You can continue without a code for now.",
+          "ar": "التحقق برمز OTP قريباً. يمكنك المتابعة بدون كود حالياً."
+        },
+        "change_password_title": {
+          "en": "Change password",
+          "ar": "تغيير كلمة المرور"
+        },
+        "current_password": {
+          "en": "Current password",
+          "ar": "كلمة المرور الحالية"
+        },
+        "new_password": {
+          "en": "New password",
+          "ar": "كلمة المرور الجديدة"
+        },
+        "confirm_password": {
+          "en": "Confirm new password",
+          "ar": "تأكيد كلمة المرور الجديدة"
+        },
+        "current_password_placeholder": {
+          "en": "Enter current password",
+          "ar": "اكتب كلمة المرور الحالية"
+        },
+        "new_password_placeholder": {
+          "en": "Enter new password",
+          "ar": "اكتب كلمة المرور الجديدة"
+        },
+        "confirm_password_placeholder": {
+          "en": "Confirm new password",
+          "ar": "تأكيد كلمة المرور الجديدة"
+        },
+        "change_password_submit": {
+          "en": "Update password",
+          "ar": "تعديل كلمة المرور"
+        },
+        "password_mismatch": {
+          "en": "Passwords do not match",
+          "ar": "كلمتا المرور غير متطابقتين"
+        },
+        "password_min": {
+          "en": "Password must be at least 8 characters",
+          "ar": "كلمة المرور يجب أن تكون 8 أحرف على الأقل"
+        },
+        "current_password_invalid": {
+          "en": "Current password is incorrect",
+          "ar": "كلمة المرور الحالية غير صحيحة"
+        },
+        "current_password_required": {
+          "en": "Please enter your current password",
+          "ar": "يرجى إدخال كلمة المرور الحالية"
+        },
+        "password_same_as_current": {
+          "en": "New password must be different from the current password",
+          "ar": "كلمة المرور الجديدة يجب أن تكون مختلفة عن الحالية"
+        },
+        "phone_updated": {
+          "en": "Mobile number updated successfully",
+          "ar": "تم تحديث رقم الجوال بنجاح"
+        },
+        "password_updated": {
+          "en": "Password updated successfully",
+          "ar": "تم تحديث كلمة المرور بنجاح"
+        },
+        "success": {
+          "en": "Profile updated successfully",
+          "ar": "تم تحديث البيانات بنجاح"
+        },
+        "error": {
+          "en": "Something went wrong",
+          "ar": "حدث خطأ، حاول مرة أخرى"
+        },
+        "gender_placeholder": {
+          "en": "Select gender",
+          "ar": "اختر النوع"
+        },
+        "male": {
+          "en": "Male",
+          "ar": "ذكر"
+        },
+        "female": {
+          "en": "Female",
+          "ar": "أنثى"
+        },
+        "bank_details": {
+          "en": "Bank details for payouts",
+          "ar": "بيانات الحساب البنكي للمدفوعات"
+        },
+        "bank_account_name": {
+          "en": "Account holder name",
+          "ar": "اسم صاحب الحساب"
+        },
+        "bank_name": {
+          "en": "Bank name",
+          "ar": "اسم البنك"
+        },
+        "bank_account_number": {
+          "en": "Account number",
+          "ar": "رقم الحساب"
+        },
+        "bank_iban": {
+          "en": "IBAN",
+          "ar": "رقم الآيبان"
+        },
+        "bank_swift_code": {
+          "en": "SWIFT / BIC",
+          "ar": "رمز SWIFT"
+        },
+        "commission_balance": {
+          "en": "Commission balance",
+          "ar": "رصيد العمولة"
+        },
+        "request_payout": {
+          "en": "Request payout",
+          "ar": "طلب سحب"
+        },
+        "payout_hint": {
+          "en": "Add your bank details below before requesting a payout.",
+          "ar": "أضف بيانات حسابك البنكي قبل طلب السحب."
+        },
+        "payout_success": {
+          "en": "Payout request submitted successfully.",
+          "ar": "تم إرسال طلب السحب بنجاح."
+        },
+        "payout_error": {
+          "en": "Unable to submit payout request",
+          "ar": "تعذر إرسال طلب السحب"
+        },
+        "agent_details": {
+          "en": "Agent details",
+          "ar": "بيانات الوكيل"
+        },
+        "commission": {
+          "en": "Commission",
+          "ar": "نسبة العمولة"
+        },
+        "company": {
+          "en": "Company",
+          "ar": "الشركة"
+        },
+        "manage_students": {
+          "en": "Manage students",
+          "ar": "إدارة الطلاب"
+        },
+        "referral_code": {
+          "en": "Referral code",
+          "ar": "كود الإحالة"
+        },
+        "referral_link": {
+          "en": "Referral link",
+          "ar": "رابط الإحالة"
+        },
+        "referrals": {
+          "en": "Referrals",
+          "ar": "الإحالات"
+        }
+      },
+      "compare": {
+        "title": {
+          "en": "Compare Courses",
+          "ar": "مقارنة الدورات"
+        },
+        "subtitle": {
+          "en": "Compare your selected courses side by side.",
+          "ar": "قارن دوراتك المختارة جنبًا إلى جنب."
+        },
+        "loading": {
+          "en": "Loading...",
+          "ar": "جاري التحميل..."
+        },
+        "error": {
+          "en": "Failed to load compare list",
+          "ar": "تعذر تحميل قائمة المقارنة"
+        },
+        "empty": {
+          "en": "No courses in compare list",
+          "ar": "لا توجد عناصر للمقارنة"
+        },
+        "empty_sub": {
+          "en": "Add courses from cards using the compare icon.",
+          "ar": "أضف الدورات من البطاقات باستخدام زر المقارنة."
+        },
+        "explore": {
+          "en": "Explore Courses",
+          "ar": "استكشاف الدورات"
+        },
+        "view": {
+          "en": "View",
+          "ar": "عرض"
+        },
+        "remove": {
+          "en": "Remove",
+          "ar": "إزالة"
+        },
+        "swipe": {
+          "en": "Swipe sideways to see the rest",
+          "ar": "اسحب أفقيًا لرؤية بقية العناصر"
+        },
+        "criteria": {
+          "en": "Criteria",
+          "ar": "المعيار"
+        },
+        "row_type": {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "row_course": {
+          "en": "Course",
+          "ar": "الدورة"
+        },
+        "row_weeks": {
+          "en": "Weeks",
+          "ar": "الأسابيع"
+        },
+        "row_school": {
+          "en": "School",
+          "ar": "المدرسة"
+        },
+        "row_price": {
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "row_lessons": {
+          "en": "Lessons / Week",
+          "ar": "الدروس/الأسبوع"
+        },
+        "row_study_time": {
+          "en": "Study Time",
+          "ar": "وقت الدراسة"
+        },
+        "row_level": {
+          "en": "Required Level",
+          "ar": "المستوى المطلوب"
+        },
+        "row_start_date": {
+          "en": "Start Date",
+          "ar": "تاريخ البدء"
+        },
+        "row_city": {
+          "en": "City",
+          "ar": "المدينة"
+        },
+        "row_country": {
+          "en": "Country",
+          "ar": "الدولة"
+        },
+        "clear_all": {
+          "en": "Clear all",
+          "ar": "مسح الكل"
+        },
+        "book_this_offer": {
+          "en": "Book this offer",
+          "ar": "حجز هذا العرض"
+        },
+        "total_label": {
+          "en": "Total",
+          "ar": "الإجمالي"
+        },
+        "row_location": {
+          "en": "Location",
+          "ar": "الموقع"
+        },
+        "row_study_duration": {
+          "en": "Study Duration",
+          "ar": "مدة الدراسة"
+        },
+        "row_registration_fee": {
+          "en": "Course Registration Fee",
+          "ar": "رسوم تسجيل الدورة"
+        },
+        "row_total_cost": {
+          "en": "Total",
+          "ar": "الإجمالي"
+        },
+        "row_price_per_week": {
+          "en": "Price / week",
+          "ar": "السعر / الأسبوع"
+        },
+        "breadcrumb_home": {
+          "en": "Home",
+          "ar": "الرئيسية"
+        },
+        "breadcrumb_current": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "page_heading": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "institutes_section": {
+          "en": "Compare institutes",
+          "ar": "مقارنة المعاهد"
+        },
+        "add_institute": {
+          "en": "Add another institute",
+          "ar": "اضافة معهد اخر"
+        },
+        "export_pdf": {
+          "en": "Export PDF",
+          "ar": "تصدير PDF"
+        },
+        "exporting_pdf": {
+          "en": "Exporting...",
+          "ar": "جاري التصدير..."
+        },
+        "export_pdf_error": {
+          "en": "Failed to export PDF.",
+          "ar": "تعذر تصدير PDF."
+        }
+      },
+      "referrals": {
+        "eyebrow": {
+          "en": "Referrals",
+          "ar": "الإحالات"
+        },
+        "title": {
+          "en": "Refer friends, earn rewards",
+          "ar": "ادعُ أصدقاءك واكسب مكافآت"
+        },
+        "subtitle": {
+          "en": "Share your link and track signups from your dashboard.",
+          "ar": "شارك رابطك وتابع التسجيلات من لوحة التحكم."
+        },
+        "dashboard_eyebrow": {
+          "en": "Referral program",
+          "ar": "برنامج الإحالة"
+        },
+        "dashboard_title": {
+          "en": "Refer friends, earn rewards",
+          "ar": "ادعُ أصدقاءك واكسب مكافآت"
+        },
+        "dashboard_desc": {
+          "en": "{signups} signups · {balance} balance",
+          "ar": "{signups} تسجيل · رصيد {balance}"
+        },
+        "dashboard_cta": {
+          "en": "Open referrals",
+          "ar": "فتح الإحالات"
+        },
+        "how_it_works": {
+          "en": "How it works",
+          "ar": "كيف يعمل البرنامج"
+        },
+        "step_share": {
+          "en": "Share your referral link or code with friends.",
+          "ar": "شارك رابط الإحالة أو الكود مع أصدقائك."
+        },
+        "step_discount": {
+          "en": "They get {percent}% off course fees when they book.",
+          "ar": "يحصلون على خصم {percent}% على رسوم الدورة عند الحجز."
+        },
+        "step_earn": {
+          "en": "You earn {percent}% commission when they complete a booking.",
+          "ar": "تكسب عمولة {percent}% عند إتمامهم للحجز."
+        },
+        "program_inactive": {
+          "en": "The referral program is temporarily unavailable. Your link will work again once it is re-enabled.",
+          "ar": "برنامج الإحالة غير متاح مؤقتاً. سيعود رابطك للعمل عند إعادة تفعيل البرنامج."
+        },
+        "copy_code": {
+          "en": "Copy code",
+          "ar": "نسخ الكود"
+        },
+        "copy_link": {
+          "en": "Copy link",
+          "ar": "نسخ الرابط"
+        },
+        "copied": {
+          "en": "Copied!",
+          "ar": "تم النسخ!"
+        },
+        "share": {
+          "en": "Share",
+          "ar": "مشاركة"
+        },
+        "share_text": {
+          "en": "Join via my referral link",
+          "ar": "سجل عبر رابط الإحالة الخاص بي"
+        },
+        "error": {
+          "en": "Failed to load referrals.",
+          "ar": "تعذر تحميل الإحالات."
+        },
+        "total_clicks": {
+          "en": "Total clicks",
+          "ar": "إجمالي النقرات"
+        },
+        "signups": {
+          "en": "Signups",
+          "ar": "التسجيلات"
+        },
+        "bookings": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "conversion": {
+          "en": "Conversion",
+          "ar": "التحويل"
+        },
+        "reward_balance": {
+          "en": "Reward balance",
+          "ar": "رصيد المكافآت"
+        },
+        "lifetime_earned": {
+          "en": "Lifetime earned",
+          "ar": "إجمالي الأرباح"
+        },
+        "commission_rate": {
+          "en": "Commission rate",
+          "ar": "نسبة العمولة"
+        },
+        "your_code": {
+          "en": "Your referral code",
+          "ar": "كود الإحالة الخاص بك"
+        },
+        "your_link": {
+          "en": "Your referral link:",
+          "ar": "رابط الإحالة الخاص بك:"
+        },
+        "hint": {
+          "en": "Friends who sign up through your link count toward your referral stats.",
+          "ar": "الأصدقاء الذين يسجلون عبر رابطك يُحتسبون ضمن إحصائيات الإحالة."
+        },
+        "earnings_title": {
+          "en": "Your earnings",
+          "ar": "أرباحك"
+        },
+        "request_payout": {
+          "en": "Request payout",
+          "ar": "طلب سحب"
+        },
+        "payout_submitting": {
+          "en": "Submitting...",
+          "ar": "جاري الإرسال..."
+        },
+        "payout_success": {
+          "en": "Payout request submitted successfully.",
+          "ar": "تم إرسال طلب السحب بنجاح."
+        },
+        "payout_error": {
+          "en": "Unable to submit payout request.",
+          "ar": "تعذر إرسال طلب السحب."
+        },
+        "payout_hint": {
+          "en": "Add your bank details in Profile before requesting a payout.",
+          "ar": "أضف بياناتك البنكية في الملف الشخصي قبل طلب السحب."
+        },
+        "bank_details": {
+          "en": "Bank details",
+          "ar": "البيانات البنكية"
+        },
+        "friends_title": {
+          "en": "Friends you referred",
+          "ar": "الأصدقاء الذين أحلتهم"
+        },
+        "friends_empty": {
+          "en": "No referred friends yet. Share your link to get started.",
+          "ar": "لا يوجد أصدقاء محالون بعد. شارك رابطك للبدء."
+        },
+        "commissions_title": {
+          "en": "Commission history",
+          "ar": "سجل العمولات"
+        },
+        "commissions_empty": {
+          "en": "No commissions yet. You earn when referred friends complete a booking.",
+          "ar": "لا توجد عمولات بعد. تكسب عندما يكمل الأصدقاء المحالون حجزاً."
+        },
+        "payouts_title": {
+          "en": "Payout requests",
+          "ar": "طلبات السحب"
+        },
+        "col_name": {
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "col_email": {
+          "en": "Email",
+          "ar": "البريد"
+        },
+        "col_status": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "col_joined": {
+          "en": "Joined",
+          "ar": "تاريخ الانضمام"
+        },
+        "col_earned": {
+          "en": "Earned",
+          "ar": "المكسب"
+        },
+        "col_friend": {
+          "en": "Friend",
+          "ar": "الصديق"
+        },
+        "col_booking": {
+          "en": "Booking",
+          "ar": "الحجز"
+        },
+        "col_amount": {
+          "en": "Commission",
+          "ar": "العمولة"
+        },
+        "status_pending": {
+          "en": "Signed up",
+          "ar": "مسجل"
+        },
+        "status_qualified": {
+          "en": "Booked",
+          "ar": "حجز"
+        },
+        "status_unknown": {
+          "en": "In progress",
+          "ar": "قيد المتابعة"
+        },
+        "payout_pending": {
+          "en": "Pending",
+          "ar": "قيد الانتظار"
+        },
+        "payout_approved": {
+          "en": "Approved",
+          "ar": "موافق عليه"
+        },
+        "payout_paid": {
+          "en": "Paid",
+          "ar": "مدفوع"
+        },
+        "payout_rejected": {
+          "en": "Rejected",
+          "ar": "مرفوض"
+        },
+        "payout_cancelled": {
+          "en": "Cancelled",
+          "ar": "ملغى"
+        },
+        "join_eyebrow": {
+          "en": "Referral program",
+          "ar": "برنامج الإحالة"
+        },
+        "join_title": {
+          "en": "Invite friends, earn rewards",
+          "ar": "ادعُ أصدقاءك واكسب مكافآت"
+        },
+        "join_subtitle": {
+          "en": "Join our referral program and earn commission when friends book through your link.",
+          "ar": "انضم لبرنامج الإحالة واكسب عمولة عندما يحجز أصدقاؤك عبر رابطك."
+        },
+        "join_cta": {
+          "en": "Join referral program",
+          "ar": "انضم لبرنامج الإحالة"
+        },
+        "join_submitting": {
+          "en": "Joining...",
+          "ar": "جاري الانضمام..."
+        },
+        "join_error": {
+          "en": "Unable to join the referral program.",
+          "ar": "تعذر الانضمام لبرنامج الإحالة."
+        },
+        "join_hint": {
+          "en": "Free to join. You can share your link right after signing up.",
+          "ar": "الانضمام مجاني. يمكنك مشاركة رابطك مباشرة بعد التسجيل."
+        },
+        "join_unavailable": {
+          "en": "Referral join is not available on the server yet. Please try again later or contact support.",
+          "ar": "الانضمام إلى برنامج الإحالة غير متاح على الخادم حالياً. يرجى المحاولة لاحقاً أو التواصل مع الدعم."
+        }
+      }
+    },
+    "agent": {
+      "nav": {
+        "dashboard": {
+          "en": "Dashboard",
+          "ar": "لوحة التحكم"
+        },
+        "profile": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "students": {
+          "en": "Students",
+          "ar": "الطلاب"
+        },
+        "bookings": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "compare": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "referrals": {
+          "en": "Referrals",
+          "ar": "الإحالات"
+        },
+        "logout": {
+          "en": "Logout",
+          "ar": "تسجيل الخروج"
+        },
+        "back_to_site": {
+          "en": "Back to site",
+          "ar": "العودة إلى الموقع"
+        },
+        "footer_rights": {
+          "en": "All rights reserved © 2026 Course English",
+          "ar": "جميع الحقوق محفوظة © 2026 كورس إنجليزي"
+        },
+        "footer_label": {
+          "en": "Agent Portal",
+          "ar": "بوابة الوكلاء"
+        },
+        "commissions": {
+          "en": "Commissions",
+          "ar": "العمولات"
+        },
+        "payouts": {
+          "en": "Payouts",
+          "ar": "المدفوعات"
+        }
+      },
+      "dashboard": {
+        "eyebrow": {
+          "en": "Agent dashboard",
+          "ar": "لوحة الوكلاء"
+        },
+        "title": {
+          "en": "Welcome back, {name}",
+          "ar": "مرحباً بعودتك، {name}"
+        },
+        "subtitle": {
+          "en": "Manage students, referrals, and commission details from one workspace.",
+          "ar": "إدارة الطلاب والإحالات وتفاصيل العمولات من مكان واحد."
+        },
+        "add_student": {
+          "en": "Add student",
+          "ar": "إضافة طالب"
+        },
+        "share_referral": {
+          "en": "Share referral link",
+          "ar": "مشاركة رابط الإحالة"
+        },
+        "error": {
+          "en": "Failed to load dashboard data.",
+          "ar": "تعذر تحميل بيانات لوحة التحكم."
+        },
+        "students_total": {
+          "en": "Total students",
+          "ar": "إجمالي الطلاب"
+        },
+        "referrals_active": {
+          "en": "Active referrals",
+          "ar": "إحالات نشطة"
+        },
+        "commission": {
+          "en": "Commission",
+          "ar": "العمولة"
+        },
+        "status": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "all_time": {
+          "en": "All time",
+          "ar": "كل الوقت"
+        },
+        "active": {
+          "en": "Active",
+          "ar": "نشط"
+        },
+        "rate": {
+          "en": "Rate",
+          "ar": "النسبة"
+        },
+        "account": {
+          "en": "Account",
+          "ar": "الحساب"
+        },
+        "your_students": {
+          "en": "Your students",
+          "ar": "طلابك"
+        },
+        "latest": {
+          "en": "Latest onboarded",
+          "ar": "أحدث المنضمين"
+        },
+        "total": {
+          "en": "total",
+          "ar": "إجمالي"
+        },
+        "no_email": {
+          "en": "No email",
+          "ar": "بلا بريد"
+        },
+        "unknown_country": {
+          "en": "Unknown country",
+          "ar": "دولة غير معروفة"
+        },
+        "onboarded": {
+          "en": "Onboarded",
+          "ar": "تم الانضمام"
+        },
+        "pending_onboarding": {
+          "en": "Pending onboarding",
+          "ar": "قيد الانضمام"
+        },
+        "no_students": {
+          "en": "No students yet.",
+          "ar": "لا يوجد طلاب بعد."
+        },
+        "profile": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "your_details": {
+          "en": "Your details",
+          "ar": "تفاصيلك"
+        },
+        "name": {
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد"
+        },
+        "referral_code": {
+          "en": "Referral code",
+          "ar": "كود الإحالة"
+        }
+      },
+      "profile": {
+        "title": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "subtitle": {
+          "en": "Manage your account information.",
+          "ar": "قم بإدارة معلومات حسابك."
+        },
+        "error": {
+          "en": "Failed to load profile.",
+          "ar": "تعذر تحميل الملف الشخصي."
+        },
+        "name": {
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "phone": {
+          "en": "Phone",
+          "ar": "رقم الجوال"
+        },
+        "password": {
+          "en": "Password",
+          "ar": "كلمة المرور"
+        },
+        "birth_date": {
+          "en": "Birth date",
+          "ar": "تاريخ الميلاد"
+        },
+        "gender": {
+          "en": "Gender",
+          "ar": "النوع"
+        },
+        "country": {
+          "en": "Country",
+          "ar": "الدولة"
+        },
+        "city": {
+          "en": "City",
+          "ar": "المدينة"
+        },
+        "address": {
+          "en": "Address",
+          "ar": "العنوان"
+        },
+        "postal_code": {
+          "en": "Postal code",
+          "ar": "الرمز البريدي"
+        },
+        "national_id": {
+          "en": "National ID",
+          "ar": "رقم الهوية"
+        },
+        "alt_phone": {
+          "en": "Alternative phone",
+          "ar": "رقم جوال بديل"
+        },
+        "success": {
+          "en": "Profile updated successfully",
+          "ar": "تم تحديث البيانات بنجاح"
+        },
+        "gender_placeholder": {
+          "en": "Select gender",
+          "ar": "اختر النوع"
+        },
+        "male": {
+          "en": "Male",
+          "ar": "ذكر"
+        },
+        "female": {
+          "en": "Female",
+          "ar": "أنثى"
+        },
+        "agent_details": {
+          "en": "Agent details",
+          "ar": "بيانات الوكيل"
+        },
+        "company": {
+          "en": "Company",
+          "ar": "الشركة"
+        },
+        "referral_code": {
+          "en": "Referral code",
+          "ar": "كود الإحالة"
+        },
+        "commission": {
+          "en": "Commission rate",
+          "ar": "نسبة العمولة"
+        },
+        "referral_link": {
+          "en": "Referral link",
+          "ar": "رابط الإحالة"
+        },
+        "manage_students": {
+          "en": "Manage students",
+          "ar": "إدارة الطلاب"
+        },
+        "referrals": {
+          "en": "Referrals",
+          "ar": "الإحالات"
+        },
+        "save": {
+          "en": "Save changes",
+          "ar": "حفظ التغييرات"
+        },
+        "bank_details": {
+          "en": "Bank details for payouts",
+          "ar": "بيانات الحساب البنكي للمدفوعات"
+        },
+        "bank_account_name": {
+          "en": "Account holder name",
+          "ar": "اسم صاحب الحساب"
+        },
+        "bank_name": {
+          "en": "Bank name",
+          "ar": "اسم البنك"
+        },
+        "bank_account_number": {
+          "en": "Account number",
+          "ar": "رقم الحساب"
+        },
+        "bank_iban": {
+          "en": "IBAN",
+          "ar": "رقم الآيبان"
+        },
+        "bank_swift_code": {
+          "en": "SWIFT / BIC",
+          "ar": "رمز SWIFT"
+        },
+        "commission_balance": {
+          "en": "Commission balance",
+          "ar": "رصيد العمولة"
+        },
+        "request_payout": {
+          "en": "Request payout",
+          "ar": "طلب سحب"
+        },
+        "payout_hint": {
+          "en": "Add your bank details below before requesting a payout.",
+          "ar": "أضف بيانات حسابك البنكي قبل طلب السحب."
+        },
+        "payout_success": {
+          "en": "Payout request submitted successfully.",
+          "ar": "تم إرسال طلب السحب بنجاح."
+        },
+        "payout_error": {
+          "en": "Unable to submit payout request",
+          "ar": "تعذر إرسال طلب السحب"
+        },
+        "address_placeholder": {
+          "en": "Enter your address",
+          "ar": "أدخل عنوانك"
+        },
+        "birth_date_placeholder": {
+          "en": "Select date of birth",
+          "ar": "اختر تاريخ الميلاد"
+        },
+        "city_placeholder": {
+          "en": "Enter your city",
+          "ar": "أدخل مدينتك"
+        },
+        "current_password_invalid": {
+          "en": "Current password is incorrect.",
+          "ar": "كلمة المرور الحالية غير صحيحة"
+        },
+        "national_id_placeholder": {
+          "en": "Enter your ID number",
+          "ar": "أدخل رقم هويتك"
+        },
+        "nationality": {
+          "en": "Nationality",
+          "ar": "الجنسية"
+        },
+        "nationality_placeholder": {
+          "en": "Select nationality",
+          "ar": "اختر الجنسية"
+        },
+        "password_updated": {
+          "en": "Password updated successfully",
+          "ar": "تم تحديث كلمة المرور بنجاح"
+        },
+        "phone_updated": {
+          "en": "Mobile number updated successfully",
+          "ar": "تم تحديث رقم الجوال بنجاح"
+        },
+        "postal_code_placeholder": {
+          "en": "Enter postal code",
+          "ar": "أدخل الرمز البريدي"
+        }
+      },
+      "students": {
+        "eyebrow": {
+          "en": "Students",
+          "ar": "الطلاب"
+        },
+        "title": {
+          "en": "Manage your student list",
+          "ar": "إدارة قائمة الطلاب"
+        },
+        "add": {
+          "en": "Add new student",
+          "ar": "إضافة طالب جديد"
+        },
+        "error": {
+          "en": "Failed to load students.",
+          "ar": "تعذر تحميل الطلاب."
+        },
+        "search": {
+          "en": "Search by name or email",
+          "ar": "ابحث بالاسم أو البريد"
+        },
+        "page": {
+          "en": "Page",
+          "ar": "الصفحة"
+        },
+        "prev": {
+          "en": "Prev",
+          "ar": "السابق"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "no_email": {
+          "en": "No email",
+          "ar": "بلا بريد"
+        },
+        "unknown_country": {
+          "en": "Unknown country",
+          "ar": "دولة غير معروفة"
+        },
+        "onboarded": {
+          "en": "Onboarded",
+          "ar": "تم الانضمام"
+        },
+        "pending_onboarding": {
+          "en": "Pending onboarding",
+          "ar": "قيد الانضمام"
+        },
+        "empty": {
+          "en": "No students match your search.",
+          "ar": "لا يوجد طلاب يطابقون البحث."
+        },
+        "modal_title": {
+          "en": "Add new student",
+          "ar": "إضافة طالب جديد"
+        },
+        "close": {
+          "en": "Close",
+          "ar": "إغلاق"
+        },
+        "name": {
+          "en": "Student name",
+          "ar": "اسم الطالب"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "phone": {
+          "en": "Phone",
+          "ar": "رقم الهاتف"
+        },
+        "birth_date": {
+          "en": "Date of birth",
+          "ar": "تاريخ الميلاد"
+        },
+        "birth_date_placeholder": {
+          "en": "Select date of birth",
+          "ar": "اختر تاريخ الميلاد"
+        },
+        "nationality": {
+          "en": "Nationality",
+          "ar": "الجنسية"
+        },
+        "nationality_placeholder": {
+          "en": "Select nationality",
+          "ar": "اختر الجنسية"
+        },
+        "source": {
+          "en": "Student source",
+          "ar": "مصدر الطالب"
+        },
+        "source_agent": {
+          "en": "Agent",
+          "ar": "وكيل"
+        },
+        "country": {
+          "en": "Country",
+          "ar": "الدولة"
+        },
+        "booking_for": {
+          "en": "Booking profile for this student",
+          "ar": "ملف الحجز لهذا الطالب"
+        },
+        "add_booking": {
+          "en": "Add booking for this student",
+          "ar": "إضافة حجز لهذا الطالب"
+        },
+        "bookings_count_label": {
+          "en": "{count} bookings",
+          "ar": "{count} حجوزات"
+        },
+        "no_phone": {
+          "en": "No phone",
+          "ar": "لا يوجد هاتف"
+        },
+        "no_nationality": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "no_dob": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "no_age": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "age": {
+          "en": "Age",
+          "ar": "العمر"
+        },
+        "age_years": {
+          "en": "{age} years",
+          "ar": "{age} سنة"
+        },
+        "missing_dob_hint": {
+          "en": "Add date of birth to auto-select age during booking.",
+          "ar": "أضف تاريخ الميلاد لاختيار العمر تلقائياً أثناء الحجز."
+        },
+        "error_required": {
+          "en": "Name and email are required.",
+          "ar": "الاسم والبريد مطلوبان."
+        },
+        "error_add": {
+          "en": "Failed to add student.",
+          "ar": "تعذر إضافة الطالب."
+        },
+        "saving": {
+          "en": "Saving...",
+          "ar": "جاري الحفظ..."
+        },
+        "save": {
+          "en": "Save student",
+          "ar": "حفظ الطالب"
+        },
+        "view_student": {
+          "en": "View student & bookings",
+          "ar": "عرض الطالب والحجوزات"
+        },
+        "view_booking": {
+          "en": "View booking",
+          "ar": "عرض الحجز"
+        },
+        "student_bookings": {
+          "en": "Student bookings",
+          "ar": "حجوزات الطالب"
+        },
+        "no_bookings": {
+          "en": "No bookings yet for this student.",
+          "ar": "لا توجد حجوزات لهذا الطالب بعد."
+        },
+        "bookings_count": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "back_to_list": {
+          "en": "Back to students",
+          "ar": "العودة إلى الطلاب"
+        },
+        "error_detail": {
+          "en": "Unable to load student.",
+          "ar": "تعذر تحميل الطالب."
+        },
+        "tab_mine": {
+          "en": "My students",
+          "ar": "طلابي"
+        },
+        "tab_referrals": {
+          "en": "My referral students",
+          "ar": "طلاب الإحالة"
+        },
+        "tab_mine_desc": {
+          "en": "Students you created from your agent dashboard.",
+          "ar": "الطلاب الذين أنشأتهم من لوحة الوكيل."
+        },
+        "tab_referrals_desc": {
+          "en": "Students who registered on the platform using your referral link or code.",
+          "ar": "الطلاب الذين سجّلوا على المنصة عبر رابط أو رمز الإحالة الخاص بك."
+        },
+        "empty_mine": {
+          "en": "No students in your list yet. Add a new student to get started.",
+          "ar": "لا يوجد طلاب في قائمتك بعد. أضف طالباً جديداً للبدء."
+        },
+        "empty_referrals": {
+          "en": "No referral students yet. Share your referral link to get signups.",
+          "ar": "لا يوجد طلاب إحالة بعد. شارك رابط الإحالة للحصول على تسجيلات."
+        },
+        "joined_via_referral": {
+          "en": "Joined via your referral link",
+          "ar": "انضم عبر رابط الإحالة"
+        },
+        "referral_summary": {
+          "en": "Referral student — contact details are hidden",
+          "ar": "طالب إحالة — بيانات الاتصال مخفية"
+        },
+        "search_name": {
+          "en": "Search by name",
+          "ar": "ابحث بالاسم"
+        },
+        "view_bookings": {
+          "en": "View bookings",
+          "ar": "عرض الحجوزات"
+        }
+      },
+      "referrals": {
+        "eyebrow": {
+          "en": "Referrals",
+          "ar": "الإحالات"
+        },
+        "title": {
+          "en": "Grow with referrals",
+          "ar": "نمِّ أعمالك بالإحالات"
+        },
+        "subtitle": {
+          "en": "Share your link and track signups from your dashboard.",
+          "ar": "شارك رابطك وتابع التسجيلات من لوحة التحكم."
+        },
+        "copy_code": {
+          "en": "Copy code",
+          "ar": "نسخ الكود"
+        },
+        "copy_link": {
+          "en": "Copy link",
+          "ar": "نسخ الرابط"
+        },
+        "copied": {
+          "en": "Copied!",
+          "ar": "تم النسخ!"
+        },
+        "share": {
+          "en": "Share",
+          "ar": "مشاركة"
+        },
+        "share_text": {
+          "en": "Join via my referral link",
+          "ar": "سجل عبر رابط الإحالة الخاص بي"
+        },
+        "error": {
+          "en": "Failed to load referrals.",
+          "ar": "تعذر تحميل الإحالات."
+        },
+        "total_clicks": {
+          "en": "Total clicks",
+          "ar": "إجمالي النقرات"
+        },
+        "signups": {
+          "en": "Signups",
+          "ar": "التسجيلات"
+        },
+        "conversion": {
+          "en": "Conversion",
+          "ar": "التحويل"
+        },
+        "commission": {
+          "en": "Commission rate",
+          "ar": "نسبة العمولة"
+        },
+        "your_code": {
+          "en": "Your referral code:",
+          "ar": "كود الإحالة الخاص بك:"
+        },
+        "your_link": {
+          "en": "Your referral link:",
+          "ar": "رابط الإحالة الخاص بك:"
+        },
+        "hint": {
+          "en": "Share this code or link with students to track signups.",
+          "ar": "شارك هذا الكود أو الرابط مع الطلاب لتتبع التسجيلات."
+        },
+        "reward_balance": {
+          "en": "Commission balance",
+          "ar": "رصيد العمولة"
+        },
+        "custom_code_title": {
+          "en": "Request a custom referral code",
+          "ar": "طلب كود إحالة مخصص"
+        },
+        "custom_code_hint": {
+          "en": "Submit a request to change your referral code. An admin will review and approve or reject it.",
+          "ar": "قدّم طلباً لتغيير كود الإحالة. سيراجعه المسؤول ويوافق عليه أو يرفضه."
+        },
+        "custom_code_placeholder": {
+          "en": "e.g. MYAGENCY2026",
+          "ar": "مثال: MYAGENCY2026"
+        },
+        "save_code": {
+          "en": "Save code",
+          "ar": "حفظ الكود"
+        },
+        "saving": {
+          "en": "Saving...",
+          "ar": "جاري الإرسال..."
+        },
+        "code_error": {
+          "en": "Failed to update referral code.",
+          "ar": "تعذر إرسال طلب تغيير الكود."
+        },
+        "custom_code_active": {
+          "en": "You are using a custom referral code.",
+          "ar": "أنت تستخدم كود إحالة مخصص."
+        },
+        "request_code": {
+          "en": "Submit request",
+          "ar": "إرسال الطلب"
+        },
+        "pending_request_title": {
+          "en": "Pending request",
+          "ar": "طلب قيد المراجعة"
+        },
+        "pending_request_body": {
+          "en": "You requested {code}. Waiting for admin approval.",
+          "ar": "طلبت {code}. بانتظار موافقة المسؤول."
+        }
+      },
+      "bookings": {
+        "eyebrow": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "title": {
+          "en": "Book for your students",
+          "ar": "احجز لطلابك"
+        },
+        "subtitle": {
+          "en": "Browse courses and complete bookings on behalf of your students. Use your referral link so commissions are tracked.",
+          "ar": "تصفح الدورات وأكمل الحجوزات نيابة عن طلابك. استخدم رابط الإحالة لتتبع العمولات."
+        },
+        "institutes_title": {
+          "en": "Language institutes",
+          "ar": "معاهد اللغات"
+        },
+        "institutes_desc": {
+          "en": "Book in-person language courses at accredited institutes worldwide.",
+          "ar": "احجز دورات لغة حضورية في معاهد معتمدة حول العالم."
+        },
+        "online_title": {
+          "en": "Online courses",
+          "ar": "الدورات الأونلاين"
+        },
+        "online_desc": {
+          "en": "Book flexible online English courses for your students.",
+          "ar": "احجز دورات إنجليزية مرنة أونلاين لطلابك."
+        },
+        "hint": {
+          "en": "Add students from the Students page first, then share your referral link when they register or book.",
+          "ar": "أضف الطلاب من صفحة الطلاب أولاً، ثم شارك رابط الإحالة عند التسجيل أو الحجز."
+        },
+        "go_students": {
+          "en": "Go to students",
+          "ar": "الذهاب إلى الطلاب"
+        },
+        "online_course": {
+          "en": "Online course",
+          "ar": "دورة عبر الإنترنت"
+        },
+        "error_detail": {
+          "en": "Unable to load booking.",
+          "ar": "تعذر تحميل الحجز."
+        },
+        "back": {
+          "en": "Back",
+          "ar": "رجوع"
+        },
+        "back_to_student": {
+          "en": "Back to student",
+          "ar": "العودة إلى الطالب"
+        },
+        "total": {
+          "en": "Total",
+          "ar": "الإجمالي"
+        },
+        "type": {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "school": {
+          "en": "School",
+          "ar": "المعهد"
+        },
+        "weeks": {
+          "en": "Weeks",
+          "ar": "الأسابيع"
+        },
+        "documents": {
+          "en": "Documents & PDFs",
+          "ar": "المستندات وملفات PDF"
+        },
+        "pdf_student_en": {
+          "en": "PDF student EN",
+          "ar": "PDF للطالب EN"
+        },
+        "pdf_student_ar": {
+          "en": "PDF student AR",
+          "ar": "PDF للطالب AR"
+        },
+        "downloading": {
+          "en": "Downloading...",
+          "ar": "جاري التحميل..."
+        },
+        "pdf_error": {
+          "en": "Failed to download PDF.",
+          "ar": "تعذر تحميل PDF."
+        },
+        "pricing_breakdown": {
+          "en": "Pricing breakdown",
+          "ar": "تفاصيل التسعير"
+        },
+        "status_workflow": {
+          "en": "Booking status",
+          "ar": "حالة الحجز"
+        },
+        "status_readonly_hint": {
+          "en": "Booking status is read-only for agents.",
+          "ar": "حالة الحجز للعرض فقط للوكلاء."
+        },
+        "status_history": {
+          "en": "Status history",
+          "ar": "سجل الحالة"
+        },
+        "system": {
+          "en": "System",
+          "ar": "النظام"
+        },
+        "list_title": {
+          "en": "Student bookings",
+          "ar": "حجوزات الطلاب"
+        },
+        "list_subtitle": {
+          "en": "View bookings you made for your students.",
+          "ar": "عرض الحجوزات التي أجريتها لطلابك."
+        },
+        "search": {
+          "en": "Search by reference or email",
+          "ar": "ابحث بالمرجع أو البريد"
+        },
+        "all_statuses": {
+          "en": "All statuses",
+          "ar": "كل الحالات"
+        },
+        "all_types": {
+          "en": "All types",
+          "ar": "كل الأنواع"
+        },
+        "type_language": {
+          "en": "Language course",
+          "ar": "دورة لغة"
+        },
+        "type_online": {
+          "en": "Online course",
+          "ar": "دورة أونلاين"
+        },
+        "empty": {
+          "en": "No bookings found.",
+          "ar": "لا توجد حجوزات."
+        },
+        "view": {
+          "en": "View",
+          "ar": "عرض"
+        },
+        "prev": {
+          "en": "Prev",
+          "ar": "السابق"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "page": {
+          "en": "Page",
+          "ar": "صفحة"
+        },
+        "error": {
+          "en": "Failed to load bookings.",
+          "ar": "تعذر تحميل الحجوزات."
+        }
+      },
+      "commissions": {
+        "all_statuses": {
+          "en": "All statuses",
+          "ar": "كل الحالات"
+        },
+        "available": {
+          "en": "Available",
+          "ar": "المتاح"
+        },
+        "booking_ref": {
+          "en": "Booking",
+          "ar": "الحجز"
+        },
+        "booking_total": {
+          "en": "Total tuition fees",
+          "ar": "إجمالي الرسوم الدراسية"
+        },
+        "commission": {
+          "en": "Commission",
+          "ar": "العمولة"
+        },
+        "earned": {
+          "en": "Total earned",
+          "ar": "إجمالي المكتسب"
+        },
+        "empty": {
+          "en": "No commissions yet.",
+          "ar": "لا توجد عمولات بعد."
+        },
+        "error": {
+          "en": "Failed to load commissions.",
+          "ar": "تعذر تحميل العمولات."
+        },
+        "eyebrow": {
+          "en": "Commissions",
+          "ar": "العمولات"
+        },
+        "filter_status": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "page": {
+          "en": "Page",
+          "ar": "الصفحة"
+        },
+        "payouts_paid": {
+          "en": "Paid out",
+          "ar": "المدفوع"
+        },
+        "prev": {
+          "en": "Prev",
+          "ar": "السابق"
+        },
+        "rate": {
+          "en": "Your rate",
+          "ar": "نسبتك"
+        },
+        "status": {
+          "en": "Status",
+          "ar": "الحالة"
+        },
+        "status_confirmed": {
+          "en": "Confirmed",
+          "ar": "مؤكدة"
+        },
+        "status_paid": {
+          "en": "Paid",
+          "ar": "مدفوعة"
+        },
+        "status_pending": {
+          "en": "Pending",
+          "ar": "قيد الانتظار"
+        },
+        "student": {
+          "en": "Student",
+          "ar": "الطالب"
+        },
+        "subtitle": {
+          "en": "All commissions from your students and referral bookings.",
+          "ar": "جميع العمولات من حجوزات طلابك وطلاب الإحالة."
+        },
+        "title": {
+          "en": "Commission history",
+          "ar": "سجل العمولات"
+        },
+        "tuition_total": {
+          "en": "Total tuition fees",
+          "ar": "إجمالي الرسوم الدراسية"
+        },
+        "status_pending_unconfirmed": {
+          "en": "Student not confirmed yet",
+          "ar": "الطالب لم يؤكد الحجز بعد"
+        }
+      },
+      "payouts": {
+        "amount": {
+          "en": "Amount",
+          "ar": "المبلغ"
+        },
+        "amount_exceeds": {
+          "en": "Amount cannot exceed available balance.",
+          "ar": "لا يمكن أن يتجاوز المبلغ الرصيد المتاح."
+        },
+        "available": {
+          "en": "Available balance",
+          "ar": "الرصيد المتاح"
+        },
+        "available_label": {
+          "en": "Available",
+          "ar": "المتاح"
+        },
+        "bank_link": {
+          "en": "Update bank details",
+          "ar": "تحديث البيانات البنكية"
+        },
+        "cancel": {
+          "en": "Cancel",
+          "ar": "إلغاء"
+        },
+        "close": {
+          "en": "Close",
+          "ar": "إغلاق"
+        },
+        "earned": {
+          "en": "Commission earned",
+          "ar": "العمولة المكتسبة"
+        },
+        "empty": {
+          "en": "No payout requests yet.",
+          "ar": "لا توجد طلبات سحب بعد."
+        },
+        "error": {
+          "en": "Failed to load payouts.",
+          "ar": "تعذر تحميل المدفوعات."
+        },
+        "error_submit": {
+          "en": "Unable to submit payout request.",
+          "ar": "تعذر إرسال طلب السحب."
+        },
+        "eyebrow": {
+          "en": "Payouts",
+          "ar": "المدفوعات"
+        },
+        "hint": {
+          "en": "Add your bank details in Profile before requesting a payout. You can request up to your available balance.",
+          "ar": "أضف بياناتك البنكية في الملف الشخصي قبل طلب السحب. يمكنك طلب ما يصل إلى الرصيد المتاح."
+        },
+        "history_title": {
+          "en": "Payout history",
+          "ar": "سجل طلبات السحب"
+        },
+        "invalid_amount": {
+          "en": "Enter a valid payout amount.",
+          "ar": "أدخل مبلغ سحب صالحاً."
+        },
+        "modal_title": {
+          "en": "Request payout",
+          "ar": "طلب سحب"
+        },
+        "notes": {
+          "en": "Notes (optional)",
+          "ar": "ملاحظات (اختياري)"
+        },
+        "notes_placeholder": {
+          "en": "Add a note for the finance team",
+          "ar": "أضف ملاحظة لفريق المالية"
+        },
+        "payouts_paid": {
+          "en": "Payouts paid",
+          "ar": "مدفوعات مدفوعة"
+        },
+        "payouts_pending": {
+          "en": "Payouts pending",
+          "ar": "مدفوعات قيد الانتظار"
+        },
+        "request_payout": {
+          "en": "Request payout",
+          "ar": "طلب سحب"
+        },
+        "status_approved": {
+          "en": "Approved",
+          "ar": "موافق عليه"
+        },
+        "status_cancelled": {
+          "en": "Cancelled",
+          "ar": "ملغى"
+        },
+        "status_paid": {
+          "en": "Paid",
+          "ar": "مدفوع"
+        },
+        "status_pending": {
+          "en": "Pending",
+          "ar": "قيد الانتظار"
+        },
+        "status_rejected": {
+          "en": "Rejected",
+          "ar": "مرفوض"
+        },
+        "students_paid": {
+          "en": "Students paid total",
+          "ar": "إجمالي مدفوعات الطلاب"
+        },
+        "students_unpaid": {
+          "en": "Students unpaid total",
+          "ar": "إجمالي غير المدفوع للطلاب"
+        },
+        "submit": {
+          "en": "Submit request",
+          "ar": "إرسال الطلب"
+        },
+        "submitting": {
+          "en": "Submitting...",
+          "ar": "جاري الإرسال..."
+        },
+        "subtitle": {
+          "en": "Track your commission wallet and request payouts.",
+          "ar": "تابع محفظة العمولات واطلب السحب."
+        },
+        "success": {
+          "en": "Payout request submitted successfully.",
+          "ar": "تم إرسال طلب السحب بنجاح."
+        },
+        "title": {
+          "en": "Wallet & payouts",
+          "ar": "المحفظة والمدفوعات"
+        }
+      }
+    },
+    "counselor": {
+      "nav": {
+        "dashboard": {
+          "en": "Dashboard",
+          "ar": "لوحة التحكم"
+        },
+        "profile": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "students": {
+          "en": "Students",
+          "ar": "الطلاب"
+        },
+        "bookings": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "quotations": {
+          "en": "Quotations",
+          "ar": "عروض الأسعار"
+        },
+        "compare": {
+          "en": "Compare",
+          "ar": "المقارنة"
+        },
+        "logout": {
+          "en": "Logout",
+          "ar": "تسجيل الخروج"
+        },
+        "back_to_site": {
+          "en": "Back to site",
+          "ar": "العودة للموقع"
+        },
+        "footer_rights": {
+          "en": "All rights reserved © 2026 Course English",
+          "ar": "جميع الحقوق محفوظة © 2026 Course English"
+        },
+        "footer_label": {
+          "en": "Counselor Portal",
+          "ar": "بوابة المستشار"
+        }
+      },
+      "dashboard": {
+        "eyebrow": {
+          "en": "Counselor dashboard",
+          "ar": "لوحة المستشار"
+        },
+        "title": {
+          "en": "Welcome back, {name}",
+          "ar": "مرحباً بعودتك، {name}"
+        },
+        "subtitle": {
+          "en": "Manage students and bookings from one workspace.",
+          "ar": "أدر الطلاب والحجوزات من مكان واحد."
+        },
+        "add_student": {
+          "en": "Add student",
+          "ar": "إضافة طالب"
+        },
+        "new_booking": {
+          "en": "New booking",
+          "ar": "حجز جديد"
+        },
+        "error": {
+          "en": "Failed to load dashboard data.",
+          "ar": "تعذر تحميل بيانات اللوحة."
+        },
+        "students_total": {
+          "en": "Total students",
+          "ar": "إجمالي الطلاب"
+        },
+        "bookings_total": {
+          "en": "Total bookings",
+          "ar": "إجمالي الحجوزات"
+        },
+        "pending_payments": {
+          "en": "Pending payments",
+          "ar": "مدفوعات معلقة"
+        },
+        "pending_bookings": {
+          "en": "Pending bookings",
+          "ar": "حجوزات معلقة"
+        },
+        "awaiting_action": {
+          "en": "Awaiting action",
+          "ar": "بانتظار الإجراء"
+        },
+        "assigned": {
+          "en": "Assigned",
+          "ar": "معين"
+        },
+        "all_statuses": {
+          "en": "All statuses",
+          "ar": "كل الحالات"
+        },
+        "confirmed": {
+          "en": "Confirmed",
+          "ar": "مؤكد"
+        },
+        "active": {
+          "en": "Active",
+          "ar": "نشط"
+        },
+        "your_students": {
+          "en": "Your students",
+          "ar": "طلابك"
+        },
+        "latest": {
+          "en": "Latest students",
+          "ar": "أحدث الطلاب"
+        },
+        "total": {
+          "en": "total",
+          "ar": "الإجمالي"
+        },
+        "no_email": {
+          "en": "No email",
+          "ar": "لا يوجد بريد"
+        },
+        "no_students": {
+          "en": "No students yet.",
+          "ar": "لا يوجد طلاب بعد."
+        },
+        "profile": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "your_details": {
+          "en": "Your details",
+          "ar": "بياناتك"
+        },
+        "name": {
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        }
+      },
+      "profile": {
+        "title": {
+          "en": "Profile",
+          "ar": "الملف الشخصي"
+        },
+        "subtitle": {
+          "en": "Manage your account information.",
+          "ar": "إدارة معلومات حسابك."
+        },
+        "error": {
+          "en": "Failed to load profile.",
+          "ar": "تعذر تحميل الملف الشخصي."
+        },
+        "name": {
+          "en": "Name",
+          "ar": "الاسم"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "phone": {
+          "en": "Phone",
+          "ar": "الهاتف"
+        },
+        "password": {
+          "en": "Password",
+          "ar": "كلمة المرور"
+        },
+        "birth_date": {
+          "en": "Birth date",
+          "ar": "تاريخ الميلاد"
+        },
+        "gender": {
+          "en": "Gender",
+          "ar": "الجنس"
+        },
+        "country": {
+          "en": "Country",
+          "ar": "الدولة"
+        },
+        "city": {
+          "en": "City",
+          "ar": "المدينة"
+        },
+        "address": {
+          "en": "Address",
+          "ar": "العنوان"
+        },
+        "postal_code": {
+          "en": "Postal code",
+          "ar": "الرمز البريدي"
+        },
+        "national_id": {
+          "en": "National ID",
+          "ar": "الهوية الوطنية"
+        },
+        "alt_phone": {
+          "en": "Alternative phone",
+          "ar": "هاتف بديل"
+        },
+        "success": {
+          "en": "Profile updated successfully",
+          "ar": "تم تحديث الملف الشخصي بنجاح"
+        },
+        "gender_placeholder": {
+          "en": "Select gender",
+          "ar": "اختر الجنس"
+        },
+        "male": {
+          "en": "Male",
+          "ar": "ذكر"
+        },
+        "female": {
+          "en": "Female",
+          "ar": "أنثى"
+        },
+        "save": {
+          "en": "Save changes",
+          "ar": "حفظ التغييرات"
+        },
+        "address_placeholder": {
+          "en": "Enter your address",
+          "ar": "أدخل عنوانك"
+        },
+        "agent_details": {
+          "en": "Agent details",
+          "ar": "بيانات الوكيل"
+        },
+        "bank_account_name": {
+          "en": "Account holder name",
+          "ar": "اسم صاحب الحساب"
+        },
+        "bank_account_number": {
+          "en": "Account number",
+          "ar": "رقم الحساب"
+        },
+        "bank_details": {
+          "en": "Bank details for payouts",
+          "ar": "بيانات الحساب البنكي للمدفوعات"
+        },
+        "bank_iban": {
+          "en": "IBAN",
+          "ar": "رقم الآيبان"
+        },
+        "bank_name": {
+          "en": "Bank name",
+          "ar": "اسم البنك"
+        },
+        "bank_swift_code": {
+          "en": "SWIFT / BIC",
+          "ar": "رمز SWIFT"
+        },
+        "birth_date_placeholder": {
+          "en": "Select date of birth",
+          "ar": "اختر تاريخ الميلاد"
+        },
+        "city_placeholder": {
+          "en": "Enter your city",
+          "ar": "أدخل مدينتك"
+        },
+        "commission": {
+          "en": "Commission",
+          "ar": "نسبة العمولة"
+        },
+        "commission_balance": {
+          "en": "Commission balance",
+          "ar": "رصيد العمولة"
+        },
+        "company": {
+          "en": "Company",
+          "ar": "الشركة"
+        },
+        "current_password_invalid": {
+          "en": "Current password is incorrect.",
+          "ar": "كلمة المرور الحالية غير صحيحة"
+        },
+        "manage_students": {
+          "en": "Manage students",
+          "ar": "إدارة الطلاب"
+        },
+        "national_id_placeholder": {
+          "en": "Enter your ID number",
+          "ar": "أدخل رقم هويتك"
+        },
+        "nationality": {
+          "en": "Nationality",
+          "ar": "الجنسية"
+        },
+        "nationality_placeholder": {
+          "en": "Select nationality",
+          "ar": "اختر الجنسية"
+        },
+        "password_updated": {
+          "en": "Password updated successfully",
+          "ar": "تم تحديث كلمة المرور بنجاح"
+        },
+        "payout_error": {
+          "en": "Unable to submit payout request",
+          "ar": "تعذر إرسال طلب السحب"
+        },
+        "payout_hint": {
+          "en": "Add your bank details below before requesting a payout.",
+          "ar": "أضف بيانات حسابك البنكي قبل طلب السحب."
+        },
+        "payout_success": {
+          "en": "Payout request submitted successfully.",
+          "ar": "تم إرسال طلب السحب بنجاح."
+        },
+        "phone_updated": {
+          "en": "Mobile number updated successfully",
+          "ar": "تم تحديث رقم الجوال بنجاح"
+        },
+        "postal_code_placeholder": {
+          "en": "Enter postal code",
+          "ar": "أدخل الرمز البريدي"
+        },
+        "referral_code": {
+          "en": "Referral code",
+          "ar": "كود الإحالة"
+        },
+        "referral_link": {
+          "en": "Referral link",
+          "ar": "رابط الإحالة"
+        },
+        "referrals": {
+          "en": "Referrals",
+          "ar": "الإحالات"
+        },
+        "request_payout": {
+          "en": "Request payout",
+          "ar": "طلب سحب"
+        }
+      },
+      "students": {
+        "eyebrow": {
+          "en": "Students",
+          "ar": "الطلاب"
+        },
+        "title": {
+          "en": "Manage your student list",
+          "ar": "إدارة قائمة الطلاب"
+        },
+        "add": {
+          "en": "Add new student",
+          "ar": "إضافة طالب جديد"
+        },
+        "error": {
+          "en": "Failed to load students.",
+          "ar": "تعذر تحميل الطلاب."
+        },
+        "search": {
+          "en": "Search by name or email",
+          "ar": "ابحث بالاسم أو البريد"
+        },
+        "page": {
+          "en": "Page",
+          "ar": "صفحة"
+        },
+        "prev": {
+          "en": "Prev",
+          "ar": "السابق"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "no_email": {
+          "en": "No email",
+          "ar": "لا يوجد بريد"
+        },
+        "empty": {
+          "en": "No students match your search.",
+          "ar": "لا يوجد طلاب مطابقون للبحث."
+        },
+        "modal_title": {
+          "en": "Add new student",
+          "ar": "إضافة طالب جديد"
+        },
+        "close": {
+          "en": "Close",
+          "ar": "إغلاق"
+        },
+        "name": {
+          "en": "Student name",
+          "ar": "اسم الطالب"
+        },
+        "email": {
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "phone": {
+          "en": "Phone",
+          "ar": "الهاتف"
+        },
+        "birth_date": {
+          "en": "Date of birth",
+          "ar": "تاريخ الميلاد"
+        },
+        "country": {
+          "en": "Nationality (country)",
+          "ar": "الجنسية"
+        },
+        "error_required": {
+          "en": "Name, email, and source are required.",
+          "ar": "الاسم والبريد ومصدر الطالب مطلوبة."
+        },
+        "error_add": {
+          "en": "Failed to add student.",
+          "ar": "تعذر إضافة الطالب."
+        },
+        "saving": {
+          "en": "Saving...",
+          "ar": "جاري الحفظ..."
+        },
+        "save": {
+          "en": "Save student",
+          "ar": "حفظ الطالب"
+        },
+        "tab_mine": {
+          "en": "My students",
+          "ar": "طلابي"
+        },
+        "tab_platform": {
+          "en": "Platform students",
+          "ar": "طلاب المنصة"
+        },
+        "tab_sources": {
+          "en": "Other sources",
+          "ar": "مصادر أخرى"
+        },
+        "tab_mine_desc": {
+          "en": "Students you created or were assigned to you. You can edit their profile and manage all their bookings.",
+          "ar": "الطلاب الذين أنشأتهم أو تم تعيينهم لك. يمكنك تعديل ملفهم وإدارة جميع حجوزاتهم."
+        },
+        "tab_platform_desc": {
+          "en": "Students who registered on the platform themselves. You can create bookings and manage bookings assigned to you.",
+          "ar": "الطلاب الذين سجّلوا أنفسهم على المنصة. يمكنك إنشاء حجوزات وإدارة الحجوزات المعينة لك."
+        },
+        "tab_sources_desc": {
+          "en": "Students from partner or referral sources such as agents, student referrals, or named partners.",
+          "ar": "طلاب من مصادر شركاء أو إحالات مثل الوكلاء أو إحالات الطلاب أو شركاء بأسماء محددة."
+        },
+        "empty_mine": {
+          "en": "No students in your list yet. Add a new student to get started.",
+          "ar": "لا يوجد طلاب في قائمتك بعد. أضف طالباً جديداً للبدء."
+        },
+        "empty_platform": {
+          "en": "No platform students found.",
+          "ar": "لا يوجد طلاب من المنصة."
+        },
+        "empty_sources": {
+          "en": "No partner-source students found.",
+          "ar": "لا يوجد طلاب من مصادر الشركاء."
+        },
+        "empty_sources_filtered": {
+          "en": "No students found for this agent.",
+          "ar": "لا يوجد طلاب لهذا الوكيل."
+        },
+        "filter_agent": {
+          "en": "Filter by agent",
+          "ar": "تصفية حسب الوكيل"
+        },
+        "filter_agent_all": {
+          "en": "All agents / sources",
+          "ar": "كل الوكلاء / المصادر"
+        },
+        "filter_agent_placeholder": {
+          "en": "Select agent",
+          "ar": "اختر الوكيل"
+        },
+        "source": {
+          "en": "Student source",
+          "ar": "مصدر الطالب"
+        },
+        "source_placeholder": {
+          "en": "Select source",
+          "ar": "اختر المصدر"
+        },
+        "no_source": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "nationality": {
+          "en": "Nationality",
+          "ar": "الجنسية"
+        },
+        "nationality_placeholder": {
+          "en": "Select nationality",
+          "ar": "اختر الجنسية"
+        },
+        "birth_date_placeholder": {
+          "en": "Select date of birth",
+          "ar": "اختر تاريخ الميلاد"
+        },
+        "booking_for": {
+          "en": "Booking profile for this student",
+          "ar": "ملف الحجز لهذا الطالب"
+        },
+        "view_student": {
+          "en": "View & manage",
+          "ar": "عرض وإدارة"
+        },
+        "add_booking": {
+          "en": "Add booking for this student",
+          "ar": "إضافة حجز لهذا الطالب"
+        },
+        "bookings_count_label": {
+          "en": "{count} bookings",
+          "ar": "{count} حجوزات"
+        },
+        "missing_dob_hint": {
+          "en": "Add date of birth to auto-select age during booking.",
+          "ar": "أضف تاريخ الميلاد لاختيار العمر تلقائياً أثناء الحجز."
+        },
+        "no_phone": {
+          "en": "No phone",
+          "ar": "لا يوجد هاتف"
+        },
+        "no_nationality": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "no_dob": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "age": {
+          "en": "Age",
+          "ar": "العمر"
+        },
+        "age_years": {
+          "en": "{age} years",
+          "ar": "{age} سنة"
+        },
+        "no_age": {
+          "en": "Not set",
+          "ar": "غير محدد"
+        },
+        "back_to_list": {
+          "en": "Back to students",
+          "ar": "العودة إلى الطلاب"
+        },
+        "bookings_count": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "edit_student": {
+          "en": "Edit student",
+          "ar": "Edit student"
+        },
+        "error_detail": {
+          "en": "Unable to load student.",
+          "ar": "تعذر تحميل الطالب."
+        },
+        "error_update": {
+          "en": "Failed to update student.",
+          "ar": "Failed to update student."
+        },
+        "manage_booking": {
+          "en": "Manage booking",
+          "ar": "Manage booking"
+        },
+        "no_bookings": {
+          "en": "No bookings yet for this student.",
+          "ar": "لا توجد حجوزات لهذا الطالب بعد."
+        },
+        "read_only_booking": {
+          "en": "View only",
+          "ar": "View only"
+        },
+        "save_changes": {
+          "en": "Save changes",
+          "ar": "Save changes"
+        },
+        "student_bookings": {
+          "en": "Student bookings",
+          "ar": "حجوزات الطالب"
+        }
+      },
+      "bookings": {
+        "eyebrow": {
+          "en": "Bookings",
+          "ar": "الحجوزات"
+        },
+        "title": {
+          "en": "Student bookings",
+          "ar": "حجوزات الطلاب"
+        },
+        "subtitle": {
+          "en": "View and manage bookings assigned to you.",
+          "ar": "عرض وإدارة الحجوزات المعينة لك."
+        },
+        "institutes_title": {
+          "en": "Language institutes",
+          "ar": "معاهد اللغات"
+        },
+        "institutes_desc": {
+          "en": "Book in-person language courses for your students.",
+          "ar": "احجز دورات لغة حضورية لطلابك."
+        },
+        "online_title": {
+          "en": "Online courses",
+          "ar": "الدورات الأونلاين"
+        },
+        "online_desc": {
+          "en": "Book flexible online English courses for your students.",
+          "ar": "احجز دورات إنجليزية مرنة أونلاين لطلابك."
+        },
+        "search": {
+          "en": "Search by reference or email",
+          "ar": "ابحث بالمرجع أو البريد"
+        },
+        "all_statuses": {
+          "en": "All statuses",
+          "ar": "كل الحالات"
+        },
+        "all_types": {
+          "en": "All types",
+          "ar": "كل الأنواع"
+        },
+        "type_language": {
+          "en": "Language course",
+          "ar": "دورة لغة"
+        },
+        "type_online": {
+          "en": "Online course",
+          "ar": "دورة أونلاين"
+        },
+        "status_pending": {
+          "en": "Pending",
+          "ar": "قيد الانتظار"
+        },
+        "status_confirmed": {
+          "en": "Confirmed",
+          "ar": "مؤكد"
+        },
+        "status_paid": {
+          "en": "Paid",
+          "ar": "مدفوع"
+        },
+        "status_completed": {
+          "en": "Completed",
+          "ar": "مكتمل"
+        },
+        "status_cancelled": {
+          "en": "Cancelled",
+          "ar": "ملغى"
+        },
+        "online_course": {
+          "en": "Online course",
+          "ar": "دورة أونلاين"
+        },
+        "error": {
+          "en": "Failed to load bookings.",
+          "ar": "تعذر تحميل الحجوزات."
+        },
+        "empty": {
+          "en": "No bookings found.",
+          "ar": "لا توجد حجوزات."
+        },
+        "page": {
+          "en": "Page",
+          "ar": "صفحة"
+        },
+        "prev": {
+          "en": "Prev",
+          "ar": "السابق"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "all_bookings": {
+          "en": "All bookings",
+          "ar": "All bookings"
+        },
+        "back": {
+          "en": "Back",
+          "ar": "رجوع"
+        },
+        "choose_status": {
+          "en": "Choose new status",
+          "ar": "Choose new status"
+        },
+        "documents": {
+          "en": "Documents & PDFs",
+          "ar": "المستندات وملفات PDF"
+        },
+        "downloading": {
+          "en": "Downloading...",
+          "ar": "جاري التحميل..."
+        },
+        "error_detail": {
+          "en": "Unable to load booking.",
+          "ar": "تعذر تحميل الحجز."
+        },
+        "manage": {
+          "en": "Manage",
+          "ar": "Manage"
+        },
+        "payment_bank": {
+          "en": "Bank transfer",
+          "ar": "Bank transfer"
+        },
+        "payment_card": {
+          "en": "Card",
+          "ar": "Card"
+        },
+        "payment_cash": {
+          "en": "Cash",
+          "ar": "Cash"
+        },
+        "payment_reference": {
+          "en": "Payment reference / transaction ID",
+          "ar": "Payment reference / transaction ID"
+        },
+        "pdf_error": {
+          "en": "Failed to download PDF.",
+          "ar": "تعذر تحميل PDF."
+        },
+        "pricing_breakdown": {
+          "en": "Pricing breakdown",
+          "ar": "تفاصيل التسعير"
+        },
+        "save_status": {
+          "en": "Save status",
+          "ar": "Save status"
+        },
+        "saving": {
+          "en": "Saving...",
+          "ar": "Saving..."
+        },
+        "school": {
+          "en": "School",
+          "ar": "المعهد"
+        },
+        "status_error": {
+          "en": "Failed to update status.",
+          "ar": "Failed to update status."
+        },
+        "status_history": {
+          "en": "Status history",
+          "ar": "سجل الحالة"
+        },
+        "status_note": {
+          "en": "Optional note for status history",
+          "ar": "Optional note for status history"
+        },
+        "status_updated": {
+          "en": "Booking status updated.",
+          "ar": "Booking status updated."
+        },
+        "status_workflow_hint": {
+          "en": "Select any status below to update this booking.",
+          "ar": "Select any status below to update this booking."
+        },
+        "system": {
+          "en": "System",
+          "ar": "النظام"
+        },
+        "total": {
+          "en": "Total",
+          "ar": "الإجمالي"
+        },
+        "type": {
+          "en": "Type",
+          "ar": "النوع"
+        },
+        "update_status": {
+          "en": "Update booking status",
+          "ar": "Update booking status"
+        },
+        "weeks": {
+          "en": "Weeks",
+          "ar": "الأسابيع"
+        }
+      },
+      "quotations": {
+        "eyebrow": {
+          "en": "Quotations",
+          "ar": "عروض الأسعار"
+        },
+        "title": {
+          "en": "Quotations",
+          "ar": "عروض الأسعار"
+        },
+        "subtitle": {
+          "en": "Manage draft and sent quotations for your students.",
+          "ar": "إدارة عروض الأسعار المسودة والمرسلة لطلابك."
+        },
+        "search": {
+          "en": "Search by reference or student",
+          "ar": "ابحث بالمرجع أو الطالب"
+        },
+        "all_statuses": {
+          "en": "All statuses",
+          "ar": "كل الحالات"
+        },
+        "status_draft": {
+          "en": "Draft",
+          "ar": "مسودة"
+        },
+        "status_sent": {
+          "en": "Sent",
+          "ar": "مرسل"
+        },
+        "status_accepted": {
+          "en": "Accepted",
+          "ar": "مقبول"
+        },
+        "status_converted": {
+          "en": "Converted",
+          "ar": "محول"
+        },
+        "valid_until": {
+          "en": "Valid until",
+          "ar": "صالح حتى"
+        },
+        "send": {
+          "en": "Mark sent",
+          "ar": "تعيين كمرسل"
+        },
+        "convert": {
+          "en": "Convert",
+          "ar": "تحويل"
+        },
+        "error": {
+          "en": "Failed to load quotations.",
+          "ar": "تعذر تحميل عروض الأسعار."
+        },
+        "action_error": {
+          "en": "Action failed.",
+          "ar": "فشل الإجراء."
+        },
+        "empty": {
+          "en": "No quotations found.",
+          "ar": "لا توجد عروض أسعار."
+        },
+        "page": {
+          "en": "Page",
+          "ar": "صفحة"
+        },
+        "prev": {
+          "en": "Prev",
+          "ar": "السابق"
+        },
+        "next": {
+          "en": "Next",
+          "ar": "التالي"
+        }
+      }
+    },
+    "language_institutes": {
+      "hero": {
+        "heading": {
+          "en": "Discover the best language institutes\naround the world",
+          "ar": "اكتشف أفضل معاهد اللغة\nحول العالم"
+        },
+        "subheading": {
+          "en": "A curated selection of the best accredited language institutes.",
+          "ar": "مجموعة مختارة من أفضل معاهد اللغة المعتمدة."
+        },
+        "labels": {
+          "destination": {
+            "en": "Enter your preferred destination",
+            "ar": "ادخل وجهتك المفضلة"
+          },
+          "destination_placeholder": {
+            "en": "Enter country, city, or institute",
+            "ar": "ادخل الدولة أو المدينة أو المعهد"
+          },
+          "course": {
+            "en": "Course type",
+            "ar": "نوع الدورة"
+          },
+          "course_placeholder": {
+            "en": "Choose course type",
+            "ar": "اختر نوع الدورة"
+          },
+          "duration": {
+            "en": "Number of weeks",
+            "ar": "عدد الأسابيع"
+          },
+          "duration_placeholder": {
+            "en": "Choose number of weeks",
+            "ar": "اختر عدد الأسابيع"
+          },
+          "start": {
+            "en": "Start date",
+            "ar": "تاريخ البداية"
+          },
+          "start_placeholder": {
+            "en": "Choose start date",
+            "ar": "اختر تاريخ البداية"
+          }
+        }
+      },
+      "results": {
+        "count_label": {
+          "en": "institutes available based on your choice",
+          "ar": "معهد متاح بناءً على اختياراتك"
+        },
+        "step_label": {
+          "en": "Step 1: Choose the right institute for you",
+          "ar": "الخطوة 1: اختر المعهد المناسب لك من المعاهد المتاحة"
+        },
+        "no_filter_match": {
+          "en": "No institutes match your filters",
+          "ar": "لا توجد معاهد تطابق الفلاتر"
+        },
+        "no_filter_match_hint": {
+          "en": "Try adjusting the filters or sort options",
+          "ar": "جرب تعديل خيارات الفلترة أو الترتيب"
+        },
+        "no_course_filter_match": {
+          "en": "No courses match your filters",
+          "ar": "لا توجد دورات تطابق الفلاتر"
+        },
+        "no_course_filter_match_hint": {
+          "en": "Try adjusting the sidebar or sort options",
+          "ar": "جرب تعديل خيارات الفلترة أو الترتيب"
+        }
+      },
+      "mobile": {
+        "search_placeholder": {
+          "en": "Enter your preferred destination..",
+          "ar": "ادخل وجهتك المفضلة .."
+        },
+        "results_title": {
+          "en": "English Language Institutes",
+          "ar": "معاهد اللغة الانجليزية"
+        },
+        "sort_sheet_title": {
+          "en": "Show results by",
+          "ar": "عرض النتائج حسب"
+        },
+        "sort_price": {
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "sort_location": {
+          "en": "Location",
+          "ar": "موقع"
+        },
+        "sort_features": {
+          "en": "Features",
+          "ar": "الخصائص"
+        },
+        "card": {
+          "top_rated": {
+            "en": "Top rated",
+            "ar": "أعلى تقييم"
+          },
+          "view_details": {
+            "en": "View details",
+            "ar": "عرض التفاصيل"
+          },
+          "best_price_guarantee": {
+            "en": "Best price guarantee",
+            "ar": "ضمان أفضل الأسعار"
+          },
+          "best_price_hint_title": {
+            "en": "What does best price guarantee mean?",
+            "ar": "ماذا يعني ضمان أفضل الأسعار؟"
+          },
+          "best_price_hint_body": {
+            "en": "We are committed to offering the best available prices for courses and institutes on our platform. If you find the same course at the same institute for a lower price on another site, we will review it and offer you the best price possible.",
+            "ar": "نلتزم بتقديم أفضل الأسعار المتاحة للدورات والمعاهد المعروضة على منصتنا. في حال وجدت نفس الدورة لدى نفس المعهد بسعر أقل على موقع آخر، سنقوم بمراجعته وتقديم أفضل سعر ممكن لك."
+          },
+          "no_charge_note": {
+            "en": "You won't be charged yet",
+            "ar": "لن يتم خصم اي مبلغ منك بعد"
+          },
+          "per_week": {
+            "en": "/ week",
+            "ar": "/ للاسبوع"
+          }
+        }
+      },
+      "sidebar": {
+        "accommodation": {
+          "title": {
+            "en": "Accommodation",
+            "ar": "السكن"
+          },
+          "all": {
+            "en": "All",
+            "ar": "الكل"
+          },
+          "with_accommodation": {
+            "en": "With accommodation",
+            "ar": "مع سكن"
+          },
+          "without_accommodation": {
+            "en": "Without accommodation",
+            "ar": "بدون سكن"
+          }
+        },
+        "pickup": {
+          "title": {
+            "en": "Airport Pickup",
+            "ar": "الاستقبال من المطار"
+          },
+          "all": {
+            "en": "All",
+            "ar": "الكل"
+          },
+          "with_pickup": {
+            "en": "With pickup",
+            "ar": "مع استقبال"
+          },
+          "without_pickup": {
+            "en": "Without pickup",
+            "ar": "بدون استقبال"
+          }
+        },
+        "insurance": {
+          "title": {
+            "en": "Insurance",
+            "ar": "التأمين"
+          },
+          "all": {
+            "en": "All",
+            "ar": "الكل"
+          },
+          "with_insurance": {
+            "en": "With insurance",
+            "ar": "مع تأمين"
+          },
+          "without_insurance": {
+            "en": "Without insurance",
+            "ar": "بدون تأمين"
+          }
+        }
+      },
+      "filters": {
+        "agents_load_error": {
+          "en": "Could not load agents. Refresh the page.",
+          "ar": "تعذر تحميل الوكلاء. حدّث الصفحة."
+        },
+        "no_agents": {
+          "en": "No agents found",
+          "ar": "لا يوجد وكلاء"
+        }
+      }
+    },
+    "summer_programs": {
+      "blocked": {
+        "heading": {
+          "en": "Coming Soon",
+          "ar": "قريباً"
+        },
+        "subheading": {
+          "en": "Summer programs are not available yet. We are working on this section and will launch it soon.",
+          "ar": "البرامج الصيفية غير متاحة حالياً. نعمل على هذا القسم وسيتم إطلاقه قريباً."
+        },
+        "back_home": {
+          "en": "Back to Home",
+          "ar": "العودة إلى الرئيسية"
+        }
+      },
+      "hero": {
+        "heading": {
+          "en": "Unforgettable Summer Camps for Teens",
+          "ar": "مخيمات صيفية لا تُنسى للمراهقين"
+        },
+        "subheading": {
+          "en": "Explore the world, learn English, and make lifelong friends.",
+          "ar": "استكشف العالم وتعلم الإنجليزية وكون صداقات مدى الحياة."
+        }
+      },
+      "results": {
+        "count_label": {
+          "en": "camps available based on your choice",
+          "ar": "مخيمات متاحة بناءً على اختيارك"
+        },
+        "step_label": {
+          "en": "Step 1: Choose the perfect summer camp",
+          "ar": "الخطوة 1: اختر المخيم الصيفي المثالي"
+        },
+        "empty": {
+          "en": "No summer programs available yet.",
+          "ar": "لا توجد برامج صيفية متاحة حالياً."
+        }
+      }
+    },
+    "online_courses": {
+      "hero": {
+        "heading": {
+          "en": "Master English Online from Anywhere",
+          "ar": "أتقن الإنجليزية عبر الإنترنت من أي مكان"
+        },
+        "subheading": {
+          "en": "Flexible, accredited online courses designed for your success.",
+          "ar": "دورات مرنة ومعتمدة مصممة لنجاحك."
+        }
+      },
+      "results": {
+        "count_label": {
+          "en": "courses available based on your choice",
+          "ar": "دورات متاحة بناءً على اختيارك"
+        },
+        "step_label": {
+          "en": "Step 1: Choose the right online course for you",
+          "ar": "الخطوة 1: اختر الدورة المناسبة عبر الإنترنت"
+        },
+        "empty": {
+          "en": "No online courses available yet.",
+          "ar": "لا توجد دورات أونلاين حالياً."
+        }
+      }
+    },
+    "coursesat": {
+      "shared": {
+        "brand": {
+          "en": "CourseEnglish",
+          "ar": "CourseEnglish"
+        },
+        "coming_soon": {
+          "en": "CourseEnglish.com — compare and book English courses worldwide.",
+          "ar": "CourseEnglish.com — قارن واحجز دورات الإنجليزية حول العالم."
+        }
+      },
+      "mobile": {
+        "open_menu": {
+          "en": "Open menu",
+          "ar": "فتح القائمة"
+        },
+        "close_menu": {
+          "en": "Close menu",
+          "ar": "إغلاق القائمة"
+        },
+        "contact_whatsapp": {
+          "en": "Contact via WhatsApp",
+          "ar": "التواصل عبر واتساب"
+        },
+        "discount_icon": {
+          "en": "discount icon",
+          "ar": "أيقونة الخصم"
+        },
+        "footer": {
+          "tagline": {
+            "en": "Join our ideal team in exploring study opportunities abroad! Get tailored guidance, accredited institutions, detailed course options, and exclusive offers - all designed to enrich your educational journey.",
+            "ar": "انضم إلى فريقنا المثالي في استكشاف فرص الدراسة في الخارج! احصل على إرشادات مخصصة، مؤسسات معتمدة، خيارات دورات تفصيلية، وعروض حصرية - كل ذلك مصمم لإثراء رحلتك التعليمية"
+          },
+          "company_title": {
+            "en": "About Course English",
+            "ar": "عن كورس انجليزي"
+          },
+          "services_title": {
+            "en": "Services",
+            "ar": "الخدمات"
+          },
+          "home": {
+            "en": "Home",
+            "ar": "الرئيسية"
+          },
+          "about": {
+            "en": "About Us",
+            "ar": "من نحن"
+          },
+          "contact": {
+            "en": "Contact Us",
+            "ar": "اتصل بنا"
+          },
+          "team": {
+            "en": "Team",
+            "ar": "فريق العمل"
+          },
+          "terms": {
+            "en": "Terms & Conditions",
+            "ar": "الشروط والاحكام"
+          },
+          "privacy": {
+            "en": "Privacy Policy",
+            "ar": "سياسة الخصوصية"
+          },
+          "language_institutes": {
+            "en": "English Language Schools",
+            "ar": "مدارس اللغة الانجليزية"
+          },
+          "summer_programs": {
+            "en": "Summer Program",
+            "ar": "البرنامج الصيفي"
+          },
+          "university_admissions": {
+            "en": "University Admissions",
+            "ar": "القبول الجامعي"
+          },
+          "blog": {
+            "en": "Blog",
+            "ar": "المدونة"
+          },
+          "newsletter_title": {
+            "en": "Subscribe to the Newsletter",
+            "ar": "اشترك في النشرة البريدية"
+          },
+          "email_placeholder": {
+            "en": "Email address",
+            "ar": "البريد الالكتروني"
+          },
+          "subscribe": {
+            "en": "Subscribe",
+            "ar": "اشتراك"
+          },
+          "rights": {
+            "en": "All rights reserved © 2026 Course English",
+            "ar": "الحقوق محفوظة © 2026 كورس إنجليزي"
+          }
+        }
+      },
+      "desktop": {
+        "footer": {
+          "tagline": {
+            "en": "Join our ideal team in exploring study opportunities abroad! Get tailored guidance, accredited institutions, detailed course options, housing, and exclusive offers - all designed to enrich your educational journey.",
+            "ar": "انضم إلى فريقنا المثالي في استكشاف فرص الدراسة في الخارج! احصل على إرشادات مخصصة، مؤسسات معتمدة، خيارات دورات تفصيلية، سكن، وعروض حصرية - كل ذلك مصمم لإثراء رحلتك التعليمية"
+          },
+          "company_title": {
+            "en": "About Course English",
+            "ar": "عن كورس انجليزي"
+          },
+          "services_title": {
+            "en": "Services",
+            "ar": "الخدمات"
+          },
+          "newsletter_title": {
+            "en": "Subscribe to the Newsletter",
+            "ar": "اشترك في النشرة البريدية"
+          },
+          "email_placeholder": {
+            "en": "Email address",
+            "ar": "البريد الالكتروني"
+          },
+          "subscribe": {
+            "en": "Subscribe",
+            "ar": "اشتراك"
+          },
+          "home": {
+            "en": "Home",
+            "ar": "الرئيسية"
+          },
+          "about": {
+            "en": "About Us",
+            "ar": "من نحن"
+          },
+          "contact": {
+            "en": "Contact Us",
+            "ar": "اتصل بنا"
+          },
+          "team": {
+            "en": "Team",
+            "ar": "فريق العمل"
+          },
+          "terms": {
+            "en": "Terms & Conditions",
+            "ar": "الشروط والاحكام"
+          },
+          "privacy": {
+            "en": "Privacy Policy",
+            "ar": "سياسة الخصوصية"
+          },
+          "language_institutes": {
+            "en": "English Language Schools",
+            "ar": "مدارس اللغة الانجليزية"
+          },
+          "summer_programs": {
+            "en": "Summer Program",
+            "ar": "البرنامج الصيفي"
+          },
+          "university_admissions": {
+            "en": "University Admissions",
+            "ar": "القبول الجامعي"
+          },
+          "blog": {
+            "en": "Blog",
+            "ar": "المدونة"
+          },
+          "rights": {
+            "en": "All rights reserved © 2026 Course English",
+            "ar": "الحقوق محفوظة © 2026 كورس إنجليزي"
+          }
+        }
+      }
+    },
+    "offers": {
+      "hero": {
+        "heading": {
+          "en": "Exclusive offers on English courses",
+          "ar": "عروض حصرية على دورات الإنجليزية"
+        },
+        "subheading": {
+          "en": "Only discounted courses, sorted from highest to lowest discount.",
+          "ar": "دورات مخفضة فقط، مرتبة من أعلى خصم إلى أقل خصم."
+        }
+      },
+      "mobile": {
+        "results_title": {
+          "en": "Exclusive Offers",
+          "ar": "عروض حصرية"
+        },
+        "sort_discount": {
+          "en": "Highest discount",
+          "ar": "أعلى خصم"
+        }
+      },
+      "results": {
+        "count_label": {
+          "en": "discounted courses available based on your choice",
+          "ar": "دورة مخفضة متاحة بناءً على اختياراتك"
+        },
+        "no_course_filter_match": {
+          "en": "No discounted courses match your filters",
+          "ar": "لا توجد دورات مخفضة تطابق الفلاتر"
+        },
+        "no_course_filter_match_hint": {
+          "en": "Try adjusting the sidebar or sort options",
+          "ar": "جرب تعديل خيارات الفلترة أو الترتيب"
+        },
+        "no_filter_match": {
+          "en": "No discounted courses match your filters",
+          "ar": "لا توجد دورات مخفضة تطابق الفلاتر"
+        },
+        "no_filter_match_hint": {
+          "en": "Try adjusting the filters or sort options",
+          "ar": "جرب تعديل خيارات الفلترة أو الترتيب"
+        },
+        "step_label": {
+          "en": "Step 1: Choose the best offer for you",
+          "ar": "الخطوة 1: اختر أفضل عرض لك"
+        }
+      }
+    }
+  }
+}

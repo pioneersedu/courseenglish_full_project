@@ -1,0 +1,184 @@
+[
+  {
+    "name_en": "Anglo Continental",
+    "name_ar": "معهد أنجلو كونتيننتال",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://www.anglo-continental.com/wp-content/themes/anglo/assets/img/anglo-logo@2x.png"
+  },
+  {
+    "name_en": "Atlas Language School",
+    "name_ar": "معهد أطلس لانجويج",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://globallinkstudies.com/wp-content/uploads/Atlas-Language-School.webp"
+  },
+  {
+    "name_en": "NCG - New College Group",
+    "name_ar": "معهد نيو كوليج قروب",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://newcollegegroup.com/wp-content/uploads/2022/04/cropped-ncg-logo.png"
+  },
+  {
+    "name_en": "Future Learning Language School",
+    "name_ar": "معهد فيوتشر ليرنينق للغات",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://futurelearning.ie/wp-content/uploads/2023/06/FL_Logo23.svg"
+  },
+  {
+    "name_en": "CES - Centre of English Studies",
+    "name_ar": "معهد سي إي إس",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://ces-schools.com/themes/custom/misti/logo.svg"
+  },
+  {
+    "name_en": "Southbourne School of English",
+    "name_ar": "معهد ساوثبورن للغة الإنجليزية",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://www.staffordhouse.com/wp-content/uploads/2026/04/logo_from-1-scaled.png"
+  },
+  {
+    "name_en": "Stafford House",
+    "name_ar": "معهد ستافورد هاوس",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://www.secenter.com.tw/upload/20250305111523f1hn71.png"
+  },
+  {
+    "name_en": "The Essential English Centre",
+    "name_ar": "معهد إيسينشيال إنجلش",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://www.quality-english.com/wp-content/uploads/2025/07/The-Essential-English-Centre.png"
+  },
+  {
+    "name_en": "Studio Cambridge",
+    "name_ar": "معهد ستوديو كامبريدج",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://www.studiocambridge.co.uk/wp-content/uploads/2023/10/Studio-Cambridge-CMYK-Logo-1536x768.jpg"
+  },
+  {
+    "name_en": "BCC - Bournemouth City College",
+    "name_ar": "معهد بورنموث سيتي كوليج",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://bournemouthcitycollege.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2025/12/bcc-01.png.webp"
+  },
+  {
+    "name_en": "Islington Centre for English",
+    "name_ar": "معهد إزلنجتون للغة الإنجليزية",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://ukstudyenglish.com/wp-content/uploads/2015/11/BDD921E4-AB84-4EAF-9A7C-E8AD11B1995B-768x662.webp"
+  },
+  {
+    "name_en": "LILA* Language School",
+    "name_ar": "معهد ليلا للغات",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcPLDo3OAJSLGgIFqV8AX9zg_u1Y1OMFj1nXhb9UR8bQ&s=10"
+  },
+  {
+    "name_en": "Concorde International",
+    "name_ar": "معهد كونكورد إنترناشونال",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://www.concorde-int.com/wp-content/themes/concorde-international/img/logos/concorde-logo.svg"
+  },
+  {
+    "name_en": "English in York - EIY",
+    "name_ar": "معهد إنجلش إن يورك",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe4u6LIfogDQZAvc-faV5cS0NXqfd_FdhuiVhySCg-eQ&s=10"
+  },
+  {
+    "name_en": "Inlingua",
+    "name_ar": "معهد إنلينجوا",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzFSecRaIfUUX_K1w5tLAvyQxGk5QTMlCU8w&s"
+  },
+  {
+    "name_en": "Kings Hall College",
+    "name_ar": "كينجز هول كوليدج",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://kingshallcollege.co.uk/uc_files/image/resize/1200/630/app_files/new_project_3jpg_17325351833274283344183.jpg?vsig=c8fd6d4e23d34d95c0534c78a9851e18"
+  },
+  {
+    "name_en": "Regent English Language Training",
+    "name_ar": "معهد ريجنت",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNNHEAciZAmNw-e7Ne5Mlw-Fp_GramlAD-gQ&s"
+  },
+  {
+    "name_en": "Bayswater",
+    "name_ar": "معهد بايزووتر",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://isebrighton.com/wp-content/uploads/2023/05/bayswater-logo-colour.jpg"
+  },
+  {
+    "name_en": "BEET Language Centre",
+    "name_ar": "مركز بيت للغات",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqtmYkyKEhifxVuU4ArxNVTDMLA73E4lgysg&s"
+  },
+  {
+    "name_en": "The London School of English",
+    "name_ar": "معهد لندن للغة الإنجليزية",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://www.londonschool.com/media/menu_logos/LSE_Logo_full_colour_transparent.png"
+  },
+  {
+    "name_en": "Lewis School of English",
+    "name_ar": "معهد لويس",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://lewis-school.co.uk/wp-content/uploads/2022/04/lewis-school-logo-identity.jpg"
+  },
+  {
+    "name_en": "Bright School of English",
+    "name_ar": "معهد برايت للغة الإنجليزية",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://www.brightenglishschool.com/template/images/logo.png"
+  },
+  {
+    "name_en": "Central Language School",
+    "name_ar": "معهد سنترال للغات",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://www.centrallanguageschool.com/wp-content/uploads/2025/03/cls-logo-colour.svg"
+  },
+  {
+    "name_en": "Eurospeak Language School",
+    "name_ar": "معهد يوروسبيك لتعليم اللغات",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://eurospeak.ac.uk/wp-content/uploads/2024/06/logo_black-removebg-preview.png"
+  },
+  {
+    "name_en": "LSI",
+    "name_ar": "معهد إل إس آي",
+    "has_online": "no",
+    "status": "active",
+    "logo_hq_link": "https://www.lsi.edu/assets/logos/language_studies_international_logo.svg"
+  },
+  {
+    "name_en": "UK College of English",
+    "name_ar": "معهد يو كيه للغة الإنجليزية",
+    "has_online": "no",
+    "status": "inactive",
+    "logo_hq_link": "https://ukenglish.org.uk/frontend/images/logo.png"
+  }
+]

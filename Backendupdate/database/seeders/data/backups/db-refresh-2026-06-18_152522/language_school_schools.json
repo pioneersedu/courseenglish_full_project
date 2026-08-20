@@ -1,0 +1,32 @@
+[
+  {
+    "name_en": "Anglo Continental",
+    "name_ar": "معهد أنجلو كونتيننتال",
+    "has_online": "yes",
+    "logo_hq_link": "https://www.anglo-continental.com/wp-content/themes/anglo/assets/img/anglo-logo@2x.png"
+  },
+  {
+    "name_en": "Atlas Language School",
+    "name_ar": "معهد أطلس لانجويج",
+    "has_online": "no",
+    "logo_hq_link": "https://globallinkstudies.com/wp-content/uploads/Atlas-Language-School.webp"
+  },
+  {
+    "name_en": "Bright School Of English",
+    "name_ar": "معهد برايت للغة الإنجليزية",
+    "has_online": "no",
+    "logo_hq_link": "https://www.brightenglishschool.com/template/images/logo.png"
+  },
+  {
+    "name_en": "Central Language School",
+    "name_ar": "معهد سنترال للغات",
+    "has_online": "no",
+    "logo_hq_link": "https://www.centrallanguageschool.com/wp-content/uploads/2025/03/cls-logo-colour.svg"
+  },
+  {
+    "name_en": "Eurospeak Language School",
+    "name_ar": "معهد يوروسبيك لتعليم اللغات",
+    "has_online": "no",
+    "logo_hq_link": "https://eurospeak.ac.uk/wp-content/uploads/2024/06/logo_black-removebg-preview.png"
+  }
+]

@@ -1,0 +1,58 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.zed/
+*.swp
+*.swo
+
+# Credentials & secrets (never commit)
+.env
+.env.*
+!.env.example
+.deploy.env
+*.pem
+*.key
+id_rsa
+id_rsa.*
+auth.json
+credentials.json
+**/secrets/**
+**/*password*.local
+**/*secret*.local
+
+# Deploy / SSH local helpers
+.deploy-ssh/
+*.log
+
+# Dependencies & build outputs (reinstall/rebuild on clone)
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/dist/
+**/vendor/
+**/public/hot
+**/public/storage
+**/bootstrap/cache/*.php
+!**/bootstrap/cache/.gitignore
+
+# Laravel storage runtime
+**/storage/logs/*
+!**/storage/logs/.gitignore
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+**/database/*.sqlite
+**/database/*.sqlite-journal
+
+# PHP / Node tooling
+.phpunit.result.cache
+.phpunit.cache
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.vercel/

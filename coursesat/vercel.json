@@ -1,0 +1,15 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm install",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://system.courseenglish.com/api/:path*"
+    },
+    {
+      "source": "/storage/:path*",
+      "destination": "https://system.courseenglish.com/storage/:path*"
+    }
+  ]
+}

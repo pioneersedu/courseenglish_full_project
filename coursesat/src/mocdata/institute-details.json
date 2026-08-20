@@ -1,0 +1,128 @@
+{
+  "school": {
+    "id": 1,
+    "name": "LSI Education",
+    "ar_name": "إل إس آي إديوكيشن",
+    "city": "London",
+    "city_ar": "لندن",
+    "country": "UK",
+    "country_ar": "المملكة المتحدة",
+    "location": "UK, London",
+    "rating": 4.6,
+    "reviews": 12,
+    "image": "https://images.pexels.com/photos/313782/pexels-photo-313782.jpeg",
+    "logo": "/ces.png",
+    "flag": "https://flagcdn.com/w40/gb.png",
+    "description": "LSI Education is located in London, the capital of the United Kingdom, with branches in countries like the UK, USA, Canada, New Zealand, and Australia. Students benefit from a supportive learning environment, qualified teachers, interactive activities encouraging language use, and organized trips to famous tourist destinations in London. The institute is dedicated to providing an outstanding educational experience that blends rigorous academic instruction with complete cultural immersion, helping students develop their language skills quickly and confidently. Thanks to its central location in the heart of London, students can easily access historical and cultural landmarks and traditional cafes, enriching their daily experience and making the journey of learning English an unforgettable adventure. Enjoy learning a language in one of the world's most vibrant cities.",
+    "ar_description": "يقع معهد إل إس آي إديوكيشن في مدينة لندن، عاصمة المملكة المتحدة. وله فروع في دول مثل المملكة المتحدة، الولايات المتحدة، كندا، نيوزيلندا وأستراليا، وغيرها. يستفيد الطلاب من بيئة تعليمية داعمة، مع مدرسين مؤهلين، وأنشطة تفاعلية تشجع على استخدام اللغة، ورحلات منظمة إلى وجهات سياحية شهيرة في لندن. يحرص المعهد على تقديم تجربة تعليمية متميزة تمزج بين التعليم الأكاديمي الرصين والانغماس الثقافي الكامل، مما يساعد الطلاب على تطوير مهاراتهم اللغوية بسرعة وثقة. بفضل موقعه المركزي في قلب لندن، يسهل على الطلاب الوصول إلى المعالم التاريخية والثقافية والمقاهي العريقة، مما يثري تجربتهم اليومية ويجعل من رحلة تعلم اللغة الإنجليزية مغامرة لا تُنسى. استمتع بتعلم اللغة في واحدة من أكثر مدن العالم حيوية.",
+    "gallery": [
+      "https://images.pexels.com/photos/1758531/pexels-photo-1758531.jpeg",
+      "https://images.pexels.com/photos/8359223/pexels-photo-8359223.jpeg"
+    ],
+    "accreditations": [
+      { "id": 1, "name": "English UK", "ar_name": "إنجليش يو كيه", "logo": "/assets/acredations/englisuk.png" },
+      { "id": 2, "name": "British Council", "ar_name": "المجلس الثقافي البريطاني", "logo": "/assets/acredations/britishcouncil.png" }
+    ]
+  },
+  "courses": [
+    {
+      "id": 1,
+      "name": "General English",
+      "ar_name": "لغة إنجليزية عامة",
+      "tag": "Best Offer",
+      "tag_ar": "أفضل عرض",
+      "hours": 15,
+      "level": "A1",
+      "ar_level": "A1",
+      "lessons": 20,
+      "min_age": 16,
+      "price": 250,
+      "price_sar": 1200
+    },
+    {
+      "id": 2,
+      "name": "Intensive English",
+      "ar_name": "لغة إنجليزية مكثفة",
+      "hours": 30,
+      "level": "All Levels",
+      "ar_level": "جميع المستويات",
+      "lessons": 30,
+      "min_age": 16,
+      "price": 320,
+      "price_sar": 1500
+    }
+  ],
+  "accommodations": [
+    {
+      "id": 1,
+      "title": "Homestay",
+      "ar_title": "إقامة مع عائلة",
+      "tag": "Best Offer",
+      "tag_ar": "أفضل عرض",
+      "features": "Single Room, Shared Bathroom, Halfboard",
+      "ar_features": "غرفة فردية, حمام مشترك, نصف اقامة",
+      "fee_per_week": 400,
+      "fee_per_week_sar": 2000
+    },
+    {
+      "id": 2,
+      "title": "Intensive English Course",
+      "ar_title": "دورة لغة إنجليزية مكثفة",
+      "tag": "Best Offer",
+      "tag_ar": "أفضل عرض",
+      "features": "Single Room, Shared Bathroom, Halfboard",
+      "ar_features": "غرفة فردية, حمام مشترك, نصف اقامة",
+      "fee_per_week": 400,
+      "fee_per_week_sar": 2000
+    }
+  ],
+  "pickups": [
+    {
+      "id": 1,
+      "route": "Manchester International Airport",
+      "ar_route": "مطار مانشستر الدولي",
+      "price": 400,
+      "price_sar": 2527
+    },
+    {
+      "id": 2,
+      "route": "Manchester International Airport",
+      "ar_route": "مطار مانشستر الدولي",
+      "price": 400,
+      "price_sar": 2527
+    }
+  ],
+  "insurances": [
+    {
+      "id": 1,
+      "name": "Visa",
+      "ar_name": "التأشيرة",
+      "price": 400,
+      "price_sar": 2527,
+      "original_price_sar": 2000
+    },
+    {
+      "id": 2,
+      "name": "Insurance",
+      "ar_name": "التامين",
+      "price": 400,
+      "price_sar": 2527,
+      "original_price_sar": 2000
+    }
+  ],
+  "supplements": [
+    {
+      "id": 1,
+      "name": "Course Materials",
+      "ar_name": "مواد الدورة",
+      "amount": 50,
+      "price_sar": 240
+    }
+  ],
+  "registration_fee": {
+    "amount": 80,
+    "price_sar": 380
+  },
+  "discounts": [],
+  "pioneers_discounts": [20]
+}

@@ -1,0 +1,39 @@
+school_name	branch	country	course_type	course_name_from_school	hrs_week	Lsn_week	min_level	min_age	material_books_fee	regestration_admin_fee	Name_of_mandatory_additional_fee	additional_fee	promotion_%	promo_from	promo_to	w_cat1	fees1	w_cat2	fees2	w_cat3	fees3	w_cat4	fees4	w_cat5	fees5
+Anglo Continental	Bournemouth	UK	General English	G.20	15	20	A1	16	0	0	0	0	15	01/01/2026	31/12/2026	1	390.00	3	300.00	20	269.00	21	260.00		
+Anglo Continental	Bournemouth	UK	Intensive English	G.30	22.5	30	A1	16	0	0	0	0	15	01/01/2026	31/12/2026	1	510.00	3	420.00	20	369.00	21	360.00		
+Anglo Continental	Bournemouth	UK	IELTS Exam Preparation	X.30	22.5	30	A2	16	0	0	0	0	15	01/01/2026	31/12/2026	1	530.00	3	475.00	8	447.50	12	438.33	13	420.00
+Anglo Continental	Bournemouth	UK	Academic English	A.30	22.5	30	A1	16	0	0	0	0				1	393.75	21	375.00						
+Atlas Language School	Dublin	IE	General English	GE20	16	20	A1	16	40	75	0	0				1	300.00	9	270.00	17	240.00				
+Atlas Language School	Dublin	IE	Intensive English	GE26	23	30	A1	16	40	75	0	0				1	365.00	9	335.00	17	305.00				
+Atlas Language School	Dublin	IE	IELTS Exam Preparation	GE20 + IELTS Exam Prep	16	20	A2	16	40	75	0	0				1	325.00	9	290.00	17	260.00				
+Atlas Language School	Liverpool	UK	General English	General English Fluency GE20	15	20	A1	16	40	50	0	0				1	200.00	9	190.00	17	180.00				
+Atlas Language School	Liverpool	UK	Intensive English	General English Fluency + Conversation GE26	21	30	A1	16	40	50	0	0				1	265.00	9	255.00	17	275.00				
+Atlas Language School	Liverpool	UK	IELTS Exam Preparation	GE20 + IELTS Exam Prep	21	30	A2	16	40	50	0	0				1	265.00	9	255.00	17	275.00				
+Atlas Language School	Malta	MT	General English	General English Fluency GE20	15	20	A1	16	40	75	0	0				1	200.00	9	180.00	17	160.00				
+Atlas Language School	Malta	MT	Intensive English	General English Fluency + Conversation GE26	23	30	A1	16	40	75	0	0				1	260.00	9	240.00	17	220.00				
+Atlas Language School	Malta	MT	IELTS Exam Preparation	GE20 + IELTS Exam Prep	23	30	A2	16	40	75	0	0				1	260.00	9	240.00	17	220.00				
+Bright School Of English	Bournemouth	UK	General English	General English 15 hours	15	20	A1	16	0	0	0	0	20	16/09/2025	31/12/2026	1	275.00	13	270.00	16	260.00				
+Bright School Of English	Bournemouth	UK	Intensive English	General English 20 hours	20	25	A1	16	0	0	0	0	20	16/09/2025	31/12/2026	1	345.00	13	340.00	16	330.00				
+Bright School Of English	Bournemouth	UK	IELTS Exam Preparation	General English + IELTS	20	25	B2	16	0	0	0	0	20	16/09/2025	31/12/2026	1	380.00	13	370.00	16	360.00				
+Central Language School	Cambridge	UK	General English	General English	15	20	A1	18	0	0	0	0				1	230.00	4	218.50	10	207.00	16	195.50	24	184.00
+Central Language School	Cambridge	UK	Intensive English	Intensive English	21	25	A1	18	0	0	0	0				1	295.00	4	275.50	10	261.00	16	246.50	24	232.00
+Eurospeak Language School	Southampton	UK	General English	General English Course	15	15	A1	18	40	60	0	0				1	150.00	5	140.00	11	130.00				
+Eurospeak Language School	Southampton	UK	Semi-Intensive English	Semi-Intensive English	19	19	A1	18	40	60	0	0				1	190.00	5	178.00	11	165.00				
+Eurospeak Language School	Southampton	UK	Intensive English	Intensive English	21	21	A1	18	40	60	0	0				1	210.00	5	196.00	11	182.00				
+Eurospeak Language School	Southampton	UK	Super-Intensive English	Super-Intensive English	23	23	A1	18	40	60	0	0				1	229.00	5	213.00	11	198.00				
+Eurospeak Language School	Southampton	UK	Super-Intensive English	Super-Intensive English	25	25	A1	18	40	60	0	0				1	250.00	5	233.00	11	217.00				
+Eurospeak Language School	Southampton	UK	IELTS Exam Preparation	IELTS Preparation	15	15	B1	18	40	60	0	0				1	150.00	5	140.00	11	130.00				
+Eurospeak Language School	Southampton	UK	IELTS Exam Preparation	Semi-Intensive IELTS Preparation	19	19	B1	18	40	60	0	0				1	190.00	5	178.00	11	165.00				
+Eurospeak Language School	Southampton	UK	IELTS Exam Preparation	Intensive IELTS Preparation	21	21	B1	18	40	60	0	0				1	210.00	5	196.00	11	182.00				
+Eurospeak Language School	Southampton	UK	IELTS Exam Preparation	Super-Intensive IELTS Preparation	23	23	B1	18	40	60	0	0				1	229.00	5	213.00	11	198.00				
+Eurospeak Language School	Southampton	UK	IELTS Exam Preparation	Super-Intensive IELTS Preparation	25	25	B1	18	40	60	0	0				1	250.00	5	233.00	11	217.00				
+Eurospeak Language School	Reading	UK	General English	General English Course	15	15	A1	18	40	60	0	0				1	150.00	5	140.00	11	130.00				
+Eurospeak Language School	Reading	UK	Semi-Intensive English	Semi-Intensive English	19	19	A1	18	40	60	0	0				1	190.00	5	178.00	11	165.00				
+Eurospeak Language School	Reading	UK	Intensive English	Intensive English	21	21	A1	18	40	60	0	0				1	210.00	5	196.00	11	182.00				
+Eurospeak Language School	Reading	UK	Super-Intensive English	Super-Intensive English	23	23	A1	18	40	60	0	0				1	229.00	5	213.00	11	198.00				
+Eurospeak Language School	Reading	UK	Super-Intensive English	Super-Intensive English	25	25	A1	18	40	60	0	0				1	250.00	5	233.00	11	217.00				
+Eurospeak Language School	Reading	UK	IELTS Exam Preparation	IELTS Preparation	15	15	B1	18	40	60	0	0				1	150.00	5	140.00	11	130.00				
+Eurospeak Language School	Reading	UK	IELTS Exam Preparation	Semi-Intensive IELTS Preparation	19	19	B1	18	40	60	0	0				1	190.00	5	178.00	11	165.00				
+Eurospeak Language School	Reading	UK	IELTS Exam Preparation	Intensive IELTS Preparation	21	21	B1	18	40	60	0	0				1	210.00	5	196.00	11	182.00				
+Eurospeak Language School	Reading	UK	IELTS Exam Preparation	Super-Intensive IELTS Preparation	23	23	B1	18	40	60	0	0				1	229.00	5	213.00	11	198.00				
+Eurospeak Language School	Reading	UK	IELTS Exam Preparation	Super-Intensive IELTS Preparation	25	25	B1	18	40	60	0	0				1	250.00	5	233.00	11	217.00				

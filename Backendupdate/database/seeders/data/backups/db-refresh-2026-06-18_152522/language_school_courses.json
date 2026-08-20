@@ -1,0 +1,1194 @@
+[
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "General English",
+    "course_name_from_school": "G.20",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 20,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": {
+      "promotion_percentage": 15.0,
+      "promo_from": "01/01/2026",
+      "promo_to": "31/12/2026"
+    },
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 390.0
+      },
+      {
+        "week_category": 3,
+        "weekly_fee": 300.0
+      },
+      {
+        "week_category": 20,
+        "weekly_fee": 269.0
+      },
+      {
+        "week_category": 21,
+        "weekly_fee": 260.0
+      }
+    ]
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "Intensive English",
+    "course_name_from_school": "G.30",
+    "hours_per_week": 22.5,
+    "lessons_per_week": 30,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": {
+      "promotion_percentage": 15.0,
+      "promo_from": "01/01/2026",
+      "promo_to": "31/12/2026"
+    },
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 510.0
+      },
+      {
+        "week_category": 3,
+        "weekly_fee": 420.0
+      },
+      {
+        "week_category": 20,
+        "weekly_fee": 369.0
+      },
+      {
+        "week_category": 21,
+        "weekly_fee": 360.0
+      }
+    ]
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "X.30",
+    "hours_per_week": 22.5,
+    "lessons_per_week": 30,
+    "min_level": "A2",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": {
+      "promotion_percentage": 15.0,
+      "promo_from": "01/01/2026",
+      "promo_to": "31/12/2026"
+    },
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 530.0
+      },
+      {
+        "week_category": 3,
+        "weekly_fee": 475.0
+      },
+      {
+        "week_category": 8,
+        "weekly_fee": 447.5
+      },
+      {
+        "week_category": 12,
+        "weekly_fee": 438.33
+      },
+      {
+        "week_category": 13,
+        "weekly_fee": 420.0
+      }
+    ]
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "Academic English",
+    "course_name_from_school": "A.30",
+    "hours_per_week": 22.5,
+    "lessons_per_week": 30,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 393.75
+      },
+      {
+        "week_category": 21,
+        "weekly_fee": 375.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Dublin",
+    "country": "IE",
+    "course_type": "General English",
+    "course_name_from_school": "GE20",
+    "hours_per_week": 16.0,
+    "lessons_per_week": 20,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 75.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 300.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 270.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 240.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Dublin",
+    "country": "IE",
+    "course_type": "Intensive English",
+    "course_name_from_school": "GE26",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 30,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 75.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 365.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 335.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 305.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Dublin",
+    "country": "IE",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "GE20 + IELTS Exam Prep",
+    "hours_per_week": 16.0,
+    "lessons_per_week": 20,
+    "min_level": "A2",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 75.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 325.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 290.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 260.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Liverpool",
+    "country": "UK",
+    "course_type": "General English",
+    "course_name_from_school": "General English Fluency GE20",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 20,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 50.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 200.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 190.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 180.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Liverpool",
+    "country": "UK",
+    "course_type": "Intensive English",
+    "course_name_from_school": "General English Fluency + Conversation GE26",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 30,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 50.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 265.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 255.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 275.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Liverpool",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "GE20 + IELTS Exam Prep",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 30,
+    "min_level": "A2",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 50.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 265.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 255.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 275.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Malta",
+    "country": "MT",
+    "course_type": "General English",
+    "course_name_from_school": "General English Fluency GE20",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 20,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 75.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 200.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 180.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 160.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Malta",
+    "country": "MT",
+    "course_type": "Intensive English",
+    "course_name_from_school": "General English Fluency + Conversation GE26",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 30,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 75.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 260.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 240.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 220.0
+      }
+    ]
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Malta",
+    "country": "MT",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "GE20 + IELTS Exam Prep",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 30,
+    "min_level": "A2",
+    "min_age": 16,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 75.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 260.0
+      },
+      {
+        "week_category": 9,
+        "weekly_fee": 240.0
+      },
+      {
+        "week_category": 17,
+        "weekly_fee": 220.0
+      }
+    ]
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "General English",
+    "course_name_from_school": "General English 15 hours",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 20,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": {
+      "promotion_percentage": 20.0,
+      "promo_from": "16/09/2025",
+      "promo_to": "31/12/2026"
+    },
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 275.0
+      },
+      {
+        "week_category": 13,
+        "weekly_fee": 270.0
+      },
+      {
+        "week_category": 16,
+        "weekly_fee": 260.0
+      }
+    ]
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "Intensive English",
+    "course_name_from_school": "General English 20 hours",
+    "hours_per_week": 20.0,
+    "lessons_per_week": 25,
+    "min_level": "A1",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": {
+      "promotion_percentage": 20.0,
+      "promo_from": "16/09/2025",
+      "promo_to": "31/12/2026"
+    },
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 345.0
+      },
+      {
+        "week_category": 13,
+        "weekly_fee": 340.0
+      },
+      {
+        "week_category": 16,
+        "weekly_fee": 330.0
+      }
+    ]
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "General English + IELTS",
+    "hours_per_week": 20.0,
+    "lessons_per_week": 25,
+    "min_level": "B2",
+    "min_age": 16,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": {
+      "promotion_percentage": 20.0,
+      "promo_from": "16/09/2025",
+      "promo_to": "31/12/2026"
+    },
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 380.0
+      },
+      {
+        "week_category": 13,
+        "weekly_fee": 370.0
+      },
+      {
+        "week_category": 16,
+        "weekly_fee": 360.0
+      }
+    ]
+  },
+  {
+    "school_en": "Central Language School",
+    "city": "Cambridge",
+    "country": "UK",
+    "course_type": "General English",
+    "course_name_from_school": "General English",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 20,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 230.0
+      },
+      {
+        "week_category": 4,
+        "weekly_fee": 218.5
+      },
+      {
+        "week_category": 10,
+        "weekly_fee": 207.0
+      },
+      {
+        "week_category": 16,
+        "weekly_fee": 195.5
+      },
+      {
+        "week_category": 24,
+        "weekly_fee": 184.0
+      }
+    ]
+  },
+  {
+    "school_en": "Central Language School",
+    "city": "Cambridge",
+    "country": "UK",
+    "course_type": "Intensive English",
+    "course_name_from_school": "Intensive English",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 25,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 0,
+    "registration_admin_fee": 0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 295.0
+      },
+      {
+        "week_category": 4,
+        "weekly_fee": 275.5
+      },
+      {
+        "week_category": 10,
+        "weekly_fee": 261.0
+      },
+      {
+        "week_category": 16,
+        "weekly_fee": 246.5
+      },
+      {
+        "week_category": 24,
+        "weekly_fee": 232.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "General English",
+    "course_name_from_school": "General English Course",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 15,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 150.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 140.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 130.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "Semi-Intensive English",
+    "course_name_from_school": "Semi-Intensive English",
+    "hours_per_week": 19.0,
+    "lessons_per_week": 19,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 190.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 178.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 165.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "Intensive English",
+    "course_name_from_school": "Intensive English",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 21,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 210.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 196.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 182.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "Super-Intensive English",
+    "course_name_from_school": "Super-Intensive English",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 23,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 229.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 213.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 198.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "Super-Intensive English",
+    "course_name_from_school": "Super-Intensive English",
+    "hours_per_week": 25.0,
+    "lessons_per_week": 25,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 250.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 233.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 217.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "IELTS Preparation",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 15,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 150.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 140.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 130.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Semi-Intensive IELTS Preparation",
+    "hours_per_week": 19.0,
+    "lessons_per_week": 19,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 190.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 178.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 165.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Intensive IELTS Preparation",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 21,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 210.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 196.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 182.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Super-Intensive IELTS Preparation",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 23,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 229.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 213.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 198.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Super-Intensive IELTS Preparation",
+    "hours_per_week": 25.0,
+    "lessons_per_week": 25,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 250.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 233.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 217.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "General English",
+    "course_name_from_school": "General English Course",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 15,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 150.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 140.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 130.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "Semi-Intensive English",
+    "course_name_from_school": "Semi-Intensive English",
+    "hours_per_week": 19.0,
+    "lessons_per_week": 19,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 190.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 178.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 165.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "Intensive English",
+    "course_name_from_school": "Intensive English",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 21,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 210.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 196.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 182.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "Super-Intensive English",
+    "course_name_from_school": "Super-Intensive English",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 23,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 229.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 213.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 198.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "Super-Intensive English",
+    "course_name_from_school": "Super-Intensive English",
+    "hours_per_week": 25.0,
+    "lessons_per_week": 25,
+    "min_level": "A1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 250.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 233.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 217.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "IELTS Preparation",
+    "hours_per_week": 15.0,
+    "lessons_per_week": 15,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 150.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 140.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 130.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Semi-Intensive IELTS Preparation",
+    "hours_per_week": 19.0,
+    "lessons_per_week": 19,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 190.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 178.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 165.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Intensive IELTS Preparation",
+    "hours_per_week": 21.0,
+    "lessons_per_week": 21,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 210.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 196.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 182.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Super-Intensive IELTS Preparation",
+    "hours_per_week": 23.0,
+    "lessons_per_week": 23,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 229.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 213.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 198.0
+      }
+    ]
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "course_type": "IELTS Exam Preparation",
+    "course_name_from_school": "Super-Intensive IELTS Preparation",
+    "hours_per_week": 25.0,
+    "lessons_per_week": 25,
+    "min_level": "B1",
+    "min_age": 18,
+    "material_books_fee": 40.0,
+    "registration_admin_fee": 60.0,
+    "mandatory_additional_fee_name": "0",
+    "mandatory_additional_fee": 0,
+    "promotion": null,
+    "tiers": [
+      {
+        "week_category": 1,
+        "weekly_fee": 250.0
+      },
+      {
+        "week_category": 5,
+        "weekly_fee": 233.0
+      },
+      {
+        "week_category": 11,
+        "weekly_fee": 217.0
+      }
+    ]
+  }
+]

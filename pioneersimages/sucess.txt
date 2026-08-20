@@ -1,0 +1,400 @@
+Anglo Continental-->logo: processed logo 631x174 PNG -> school_images/Anglo Continental/logo.webp
+Anglo Continental-->Bournemouth--outside: processed crop 850x311 JPEG -> school_images/Anglo Continental/Bournemouth/outside.webp
+Anglo Continental-->Bournemouth--any-1: processed crop 100x100 JPEG -> school_images/Anglo Continental/Bournemouth/any-1.webp
+Anglo Continental-->Bournemouth--any-2: processed crop 720x480 JPEG -> school_images/Anglo Continental/Bournemouth/any-2.webp
+Anglo Continental-->Bournemouth--any-3: processed crop 850x567 JPEG -> school_images/Anglo Continental/Bournemouth/any-3.webp
+Anglo Continental-->Bournemouth--city: processed crop 1600x1066 JPEG -> city_images/Bournemouth.webp
+Atlas Language School-->logo: processed logo 400x200 WEBP -> school_images/ATLAS Language School/logo.webp
+Atlas Language School-->Dublin--outside: processed crop 680x448 WEBP -> school_images/ATLAS Language School/Dublin/outside.webp
+Atlas Language School-->Dublin--any-1: processed crop 1920x1078 JPEG -> school_images/ATLAS Language School/Dublin/any-1.webp
+Atlas Language School-->Dublin--any-2: processed crop 1468x646 PNG -> school_images/ATLAS Language School/Dublin/any-2.webp
+Atlas Language School-->Dublin--any-3: processed crop 1360x908 WEBP -> school_images/ATLAS Language School/Dublin/any-3.webp
+Atlas Language School-->Dublin--city: processed crop 994x559 JPEG -> city_images/Dublin.webp
+Atlas Language School-->Liverpool--outside: processed crop 1360x1020 WEBP -> school_images/ATLAS Language School/Liverpool/outside.webp
+Atlas Language School-->Liverpool--any-1: processed crop 1800x1198 JPEG -> school_images/ATLAS Language School/Liverpool/any-1.webp
+Atlas Language School-->Liverpool--any-2: processed crop 1800x1198 JPEG -> school_images/ATLAS Language School/Liverpool/any-2.webp
+Atlas Language School-->Liverpool--any-3: processed crop 1800x1198 JPEG -> school_images/ATLAS Language School/Liverpool/any-3.webp
+Atlas Language School-->Liverpool--city: processed crop 1000x528 JPEG -> city_images/Liverpool.webp
+Atlas Language School-->Malta--outside: processed crop 680x453 WEBP -> school_images/ATLAS Language School/Malta/outside.webp
+Atlas Language School-->Malta--any-1: processed crop 1360x908 WEBP -> school_images/ATLAS Language School/Malta/any-1.webp
+Atlas Language School-->Malta--any-2: processed crop 768x768 WEBP -> school_images/ATLAS Language School/Malta/any-2.webp
+Atlas Language School-->Malta--any-3: processed crop 768x768 WEBP -> school_images/ATLAS Language School/Malta/any-3.webp
+Atlas Language School-->Malta--city: processed crop 800x533 WEBP -> city_images/Malta.webp
+NCG - New College Group-->logo: processed logo 512x512 PNG -> school_images/NCG - New College Group/logo.webp
+NCG - New College Group-->Liverpool--outside: processed crop 259x194 JPEG -> school_images/NCG - New College Group/Liverpool/outside.webp
+NCG - New College Group-->Liverpool--any-1: processed crop 640x423 JPEG -> school_images/NCG - New College Group/Liverpool/any-1.webp
+NCG - New College Group-->Liverpool--any-2: processed crop 1360x904 WEBP -> school_images/NCG - New College Group/Liverpool/any-2.webp
+NCG - New College Group-->Liverpool--any-3: processed crop 1360x1020 WEBP -> school_images/NCG - New College Group/Liverpool/any-3.webp
+NCG - New College Group-->Manchester--outside: processed crop 1223x1020 WEBP -> school_images/NCG - New College Group/Manchester/outside.webp
+NCG - New College Group-->Manchester--any-1: processed crop 1360x904 WEBP -> school_images/NCG - New College Group/Manchester/any-1.webp
+NCG - New College Group-->Manchester--any-2: processed crop 1360x904 WEBP -> school_images/NCG - New College Group/Manchester/any-2.webp
+NCG - New College Group-->Manchester--any-3: processed crop 1024x681 WEBP -> school_images/NCG - New College Group/Manchester/any-3.webp
+NCG - New College Group-->Manchester--city: processed crop 612x408 JPEG -> city_images/Manchester.webp
+Future Learning Language School-->Dublin--outside: processed crop 636x426 WEBP -> school_images/Future Learning Language School/Dublin/outside.webp
+Future Learning Language School-->Dublin--any-1: processed crop 2560x1772 WEBP -> school_images/Future Learning Language School/Dublin/any-1.webp
+Future Learning Language School-->Dublin--any-2: processed crop 1000x800 WEBP -> school_images/Future Learning Language School/Dublin/any-2.webp
+Future Learning Language School-->Dublin--any-3: processed crop 1360x765 WEBP -> school_images/Future Learning Language School/Dublin/any-3.webp
+Future Learning Language School-->Athlone--outside: processed crop 1359x1020 WEBP -> school_images/Future Learning Language School/Athlone/outside.webp
+Future Learning Language School-->Athlone--any-1: processed crop 1360x1020 WEBP -> school_images/Future Learning Language School/Athlone/any-1.webp
+Future Learning Language School-->Athlone--any-2: processed crop 851x315 PNG -> school_images/Future Learning Language School/Athlone/any-2.webp
+Future Learning Language School-->Athlone--any-3: processed crop 2194x790 PNG -> school_images/Future Learning Language School/Athlone/any-3.webp
+Future Learning Language School-->Athlone--city: processed crop 1366x768 JPEG -> city_images/Athlone.webp
+CES - Centre of English Studies-->logo: processed logo 153x133 SVG -> school_images/CES - Centre of English Studies/logo.webp
+CES - Centre of English Studies-->Dublin--outside: processed crop 800x600 WEBP -> school_images/CES - Centre of English Studies/Dublin/outside.webp
+CES - Centre of English Studies-->Dublin--any-1: processed crop 1000x1500 JPEG -> school_images/CES - Centre of English Studies/Dublin/any-1.webp
+CES - Centre of English Studies-->Dublin--any-2: processed crop 1500x1004 JPEG -> school_images/CES - Centre of English Studies/Dublin/any-2.webp
+CES - Centre of English Studies-->Dublin--any-3: processed crop 1200x800 JPEG -> school_images/CES - Centre of English Studies/Dublin/any-3.webp
+CES - Centre of English Studies-->Cork--outside: processed crop 765x1020 WEBP -> school_images/CES - Centre of English Studies/Cork/outside.webp
+CES - Centre of English Studies-->Cork--any-1: processed crop 1200x800 JPEG -> school_images/CES - Centre of English Studies/Cork/any-1.webp
+CES - Centre of English Studies-->Cork--any-2: processed crop 900x506 JPEG -> school_images/CES - Centre of English Studies/Cork/any-2.webp
+CES - Centre of English Studies-->Cork--any-3: processed crop 1920x1440 JPEG -> school_images/CES - Centre of English Studies/Cork/any-3.webp
+CES - Centre of English Studies-->Cork--city: processed crop 1417x1414 AVIF -> city_images/Cork.webp
+CES - Centre of English Studies-->Toronto--outside: processed crop 1200x800 JPEG -> school_images/CES - Centre of English Studies/Toronto/outside.webp
+CES - Centre of English Studies-->Toronto--any-1: processed crop 1200x800 JPEG -> school_images/CES - Centre of English Studies/Toronto/any-1.webp
+CES - Centre of English Studies-->Toronto--any-2: processed crop 765x1020 WEBP -> school_images/CES - Centre of English Studies/Toronto/any-2.webp
+CES - Centre of English Studies-->Toronto--any-3: processed crop 1360x1020 WEBP -> school_images/CES - Centre of English Studies/Toronto/any-3.webp
+CES - Centre of English Studies-->Toronto--city: processed crop 1200x800 JPEG -> city_images/Toronto.webp
+CES - Centre of English Studies-->Vancouver--outside: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Vancouver/outside.webp
+CES - Centre of English Studies-->Vancouver--any-1: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Vancouver/any-1.webp
+CES - Centre of English Studies-->Vancouver--any-2: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Vancouver/any-2.webp
+CES - Centre of English Studies-->Vancouver--any-3: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Vancouver/any-3.webp
+CES - Centre of English Studies-->Vancouver--city: processed crop 3840x2160 WEBP -> city_images/Vancouver.webp
+CES - Centre of English Studies-->London--outside: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/London/outside.webp
+CES - Centre of English Studies-->London--any-1: processed crop 825x585 JPEG -> school_images/CES - Centre of English Studies/London/any-1.webp
+CES - Centre of English Studies-->London--any-2: processed crop 1360x1020 WEBP -> school_images/CES - Centre of English Studies/London/any-2.webp
+CES - Centre of English Studies-->London--any-3: processed crop 825x585 JPEG -> school_images/CES - Centre of English Studies/London/any-3.webp
+CES - Centre of English Studies-->London--city: processed crop 800x450 WEBP -> city_images/London.webp
+CES - Centre of English Studies-->Edinburgh--outside: processed crop 1200x871 JPEG -> school_images/CES - Centre of English Studies/Edinburgh/outside.webp
+CES - Centre of English Studies-->Edinburgh--any-1: processed crop 700x525 JPEG -> school_images/CES - Centre of English Studies/Edinburgh/any-1.webp
+CES - Centre of English Studies-->Edinburgh--any-2: processed crop 700x467 JPEG -> school_images/CES - Centre of English Studies/Edinburgh/any-2.webp
+CES - Centre of English Studies-->Edinburgh--any-3: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Edinburgh/any-3.webp
+CES - Centre of English Studies-->Edinburgh--city: processed crop 669x446 JPEG -> city_images/Edinburgh.webp
+CES - Centre of English Studies-->Oxford--outside: processed crop 1200x1200 WEBP -> school_images/CES - Centre of English Studies/Oxford/outside.webp
+CES - Centre of English Studies-->Oxford--any-1: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Oxford/any-1.webp
+CES - Centre of English Studies-->Oxford--any-2: processed crop 1200x1200 WEBP -> school_images/CES - Centre of English Studies/Oxford/any-2.webp
+CES - Centre of English Studies-->Oxford--any-3: processed crop 768x768 WEBP -> school_images/CES - Centre of English Studies/Oxford/any-3.webp
+CES - Centre of English Studies-->Oxford--city: processed crop 739x415 JPEG -> city_images/Oxford.webp
+CES - Centre of English Studies-->Leeds--outside: processed crop 1200x1200 WEBP -> school_images/CES - Centre of English Studies/Leeds/outside.webp
+CES - Centre of English Studies-->Leeds--any-1: processed crop 768x768 WEBP -> school_images/CES - Centre of English Studies/Leeds/any-1.webp
+CES - Centre of English Studies-->Leeds--any-2: processed crop 768x768 WEBP -> school_images/CES - Centre of English Studies/Leeds/any-2.webp
+CES - Centre of English Studies-->Leeds--any-3: processed crop 768x768 WEBP -> school_images/CES - Centre of English Studies/Leeds/any-3.webp
+CES - Centre of English Studies-->Leeds--city: processed crop 640x480 JPEG -> city_images/Leeds.webp
+CES - Centre of English Studies-->Worthing--outside: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Worthing/outside.webp
+CES - Centre of English Studies-->Worthing--any-1: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Worthing/any-1.webp
+CES - Centre of English Studies-->Worthing--any-2: processed crop 750x350 JPEG -> school_images/CES - Centre of English Studies/Worthing/any-2.webp
+CES - Centre of English Studies-->Worthing--any-3: processed crop 825x585 JPEG -> school_images/CES - Centre of English Studies/Worthing/any-3.webp
+CES - Centre of English Studies-->Worthing--city: processed crop 651x307 JPEG -> city_images/Worthing.webp
+Southbourne School of English-->logo: processed logo 2400x1697 PNG -> school_images/Southbourne School of English/logo.webp
+Southbourne School of English-->Bournemouth--outside: processed crop 1024x570 WEBP -> school_images/Southbourne School of English/Bournemouth/outside.webp
+Southbourne School of English-->Bournemouth--any-1: processed crop 1024x570 WEBP -> school_images/Southbourne School of English/Bournemouth/any-1.webp
+Southbourne School of English-->Bournemouth--any-2: processed crop 2048x1365 JPEG -> school_images/Southbourne School of English/Bournemouth/any-2.webp
+Southbourne School of English-->Bournemouth--any-3: processed crop 1920x1483 JPEG -> school_images/Southbourne School of English/Bournemouth/any-3.webp
+Stafford House-->logo: processed logo 147x50 SVG -> school_images/Stafford House/logo.webp
+Stafford House-->Cambridge--outside: processed crop 800x600 JPEG -> school_images/Stafford House/Cambridge/outside.webp
+Stafford House-->Cambridge--any-1: processed crop 765x1020 WEBP -> school_images/Stafford House/Cambridge/any-1.webp
+Stafford House-->Cambridge--any-2: processed crop 1000x350 PNG -> school_images/Stafford House/Cambridge/any-2.webp
+Stafford House-->Cambridge--any-3: processed crop 825x585 PNG -> school_images/Stafford House/Cambridge/any-3.webp
+Stafford House-->Cambridge--city: processed crop 3840x2160 WEBP -> city_images/Cambridge.webp
+Stafford House-->Canterbury--outside: processed crop 800x600 JPEG -> school_images/Stafford House/Canterbury/outside.webp
+Stafford House-->Canterbury--any-1: processed crop 768x768 WEBP -> school_images/Stafford House/Canterbury/any-1.webp
+Stafford House-->Canterbury--any-2: processed crop 765x1020 WEBP -> school_images/Stafford House/Canterbury/any-2.webp
+Stafford House-->Canterbury--any-3: processed crop 1434x806 JPEG -> school_images/Stafford House/Canterbury/any-3.webp
+Stafford House-->Canterbury--city: processed crop 1200x675 JPEG -> city_images/Canterbury.webp
+Stafford House-->London--outside: processed crop 546x366 JPEG -> school_images/Stafford House/London/outside.webp
+Stafford House-->London--any-1: processed crop 500x375 JPEG -> school_images/Stafford House/London/any-1.webp
+Stafford House-->London--any-2: processed crop 1360x1020 WEBP -> school_images/Stafford House/London/any-2.webp
+The Essential English Centre-->logo: processed logo 306x150 PNG -> school_images/The Essential English Centre/logo.webp
+The Essential English Centre-->Manchester--outside: processed crop 960x540 WEBP -> school_images/The Essential English Centre/Manchester/outside.webp
+The Essential English Centre-->Manchester--any-1: processed crop 966x644 JPEG -> school_images/The Essential English Centre/Manchester/any-1.webp
+The Essential English Centre-->Manchester--any-2: processed crop 768x768 WEBP -> school_images/The Essential English Centre/Manchester/any-2.webp
+The Essential English Centre-->Manchester--any-3: processed crop 658x600 WEBP -> school_images/The Essential English Centre/Manchester/any-3.webp
+Suzanne Sparrow Language School-->logo: processed logo 248x80 JPEG -> school_images/Suzanne Sparrow Language School/logo.webp
+Suzanne Sparrow Language School-->Plymouth--outside: processed crop 510x515 JPEG -> school_images/Suzanne Sparrow Language School/Plymouth/outside.webp
+Suzanne Sparrow Language School-->Plymouth--any-1: processed crop 720x593 PNG -> school_images/Suzanne Sparrow Language School/Plymouth/any-1.webp
+Suzanne Sparrow Language School-->Plymouth--any-2: processed crop 800x533 JPEG -> school_images/Suzanne Sparrow Language School/Plymouth/any-2.webp
+Suzanne Sparrow Language School-->Plymouth--any-3: processed crop 300x400 WEBP -> school_images/Suzanne Sparrow Language School/Plymouth/any-3.webp
+Suzanne Sparrow Language School-->Plymouth--city: processed crop 800x450 WEBP -> city_images/Plymouth.webp
+Studio Cambridge-->logo: processed logo 1536x768 JPEG -> school_images/Studio Cambridge/logo.webp
+Studio Cambridge-->Cambridge--outside: processed crop 768x1024 JPEG -> school_images/Studio Cambridge/Cambridge/outside.webp
+Studio Cambridge-->Cambridge--any-1: processed crop 1024x768 JPEG -> school_images/Studio Cambridge/Cambridge/any-1.webp
+Studio Cambridge-->Cambridge--any-2: processed crop 768x1024 JPEG -> school_images/Studio Cambridge/Cambridge/any-2.webp
+Studio Cambridge-->Cambridge--any-3: processed crop 1024x683 JPEG -> school_images/Studio Cambridge/Cambridge/any-3.webp
+BCC - Bournemouth City College-->logo: processed logo 484x200 WEBP -> school_images/BCC - Bournemouth City College/logo.webp
+BCC - Bournemouth City College-->Bournmouth--outside: processed crop 700x768 WEBP -> school_images/BCC - Bournemouth City College/Bournmouth/outside.webp
+BCC - Bournemouth City College-->Bournmouth--any-1: processed crop 765x1020 WEBP -> school_images/BCC - Bournemouth City College/Bournmouth/any-1.webp
+BCC - Bournemouth City College-->Bournmouth--any-2: processed crop 765x1020 WEBP -> school_images/BCC - Bournemouth City College/Bournmouth/any-2.webp
+BCC - Bournemouth City College-->Bournmouth--any-3: processed crop 400x400 JPEG -> school_images/BCC - Bournemouth City College/Bournmouth/any-3.webp
+BCC - Bournemouth City College-->Bournmouth--city: processed crop 1351x900 AVIF -> city_images/Bournmouth.webp
+Islington Centre for English-->logo: processed logo 800x690 WEBP -> school_images/Islington Centre for English/logo.webp
+Islington Centre for English-->London--outside: processed crop 1024x683 WEBP -> school_images/Islington Centre for English/London/outside.webp
+Islington Centre for English-->London--any-1: processed crop 750x350 JPEG -> school_images/Islington Centre for English/London/any-1.webp
+Islington Centre for English-->London--any-2: processed crop 750x350 JPEG -> school_images/Islington Centre for English/London/any-2.webp
+Islington Centre for English-->London--any-3: processed crop 750x350 JPEG -> school_images/Islington Centre for English/London/any-3.webp
+Basil Paterson Edinburgh-->logo: processed logo 440x200 PNG -> school_images/Basil Paterson Edinburgh/logo.webp
+Basil Paterson Edinburgh-->Edinburgh--outside: processed crop 640x426 JPEG -> school_images/Basil Paterson Edinburgh/Edinburgh/outside.webp
+Basil Paterson Edinburgh-->Edinburgh--any-1: processed crop 630x480 JPEG -> school_images/Basil Paterson Edinburgh/Edinburgh/any-1.webp
+Basil Paterson Edinburgh-->Edinburgh--any-2: processed crop 320x480 JPEG -> school_images/Basil Paterson Edinburgh/Edinburgh/any-2.webp
+Basil Paterson Edinburgh-->Edinburgh--any-3: processed crop 320x480 JPEG -> school_images/Basil Paterson Edinburgh/Edinburgh/any-3.webp
+LILA- Language School-->logo: processed logo 447x447 JPEG -> school_images/LILA- Language School/logo.webp
+LILA- Language School-->Liverpool--any-1: processed crop 2000x1333 JPEG -> school_images/LILA- Language School/Liverpool/any-1.webp
+LILA- Language School-->Liverpool--any-2: processed crop 2000x1334 JPEG -> school_images/LILA- Language School/Liverpool/any-2.webp
+LILA- Language School-->Liverpool--any-3: processed crop 2000x1503 JPEG -> school_images/LILA- Language School/Liverpool/any-3.webp
+Concorde International-->Canterbury--outside: processed crop 2048x1536 JPEG -> school_images/Concorde International/Canterbury/outside.webp
+Concorde International-->Canterbury--any-1: processed crop 2048x1536 JPEG -> school_images/Concorde International/Canterbury/any-1.webp
+Concorde International-->Canterbury--any-2: processed crop 2048x1536 JPEG -> school_images/Concorde International/Canterbury/any-2.webp
+Concorde International-->Canterbury--any-3: processed crop 2048x1536 JPEG -> school_images/Concorde International/Canterbury/any-3.webp
+Berlitz-->logo: processed logo 480x182 PNG -> school_images/Berlitz/logo.webp
+Berlitz-->London--outside: processed crop 820x1020 WEBP -> school_images/Berlitz/London/outside.webp
+Berlitz-->London--any-1: processed crop 680x1020 WEBP -> school_images/Berlitz/London/any-1.webp
+Berlitz-->London--any-2: processed crop 1360x1020 WEBP -> school_images/Berlitz/London/any-2.webp
+Berlitz-->London--any-3: processed crop 765x1020 WEBP -> school_images/Berlitz/London/any-3.webp
+Berlitz-->Manchester--outside: processed crop 1360x855 WEBP -> school_images/Berlitz/Manchester/outside.webp
+Berlitz-->Manchester--any-1: processed crop 765x1020 WEBP -> school_images/Berlitz/Manchester/any-1.webp
+Berlitz-->Manchester--any-2: processed crop 574x1020 WEBP -> school_images/Berlitz/Manchester/any-2.webp
+Berlitz-->Manchester--any-3: processed crop 765x1020 WEBP -> school_images/Berlitz/Manchester/any-3.webp
+Brighton Language College International-->logo: processed logo 300x68 PNG -> school_images/Brighton Language College International/logo.webp
+Brighton Language College International-->Brighton--outside: processed crop 818x1030 WEBP -> school_images/Brighton Language College International/Brighton/outside.webp
+Brighton Language College International-->Brighton--any-1: processed crop 816x1020 WEBP -> school_images/Brighton Language College International/Brighton/any-1.webp
+Brighton Language College International-->Brighton--any-2: processed crop 1360x907 WEBP -> school_images/Brighton Language College International/Brighton/any-2.webp
+Brighton Language College International-->Brighton--any-3: processed crop 765x1020 WEBP -> school_images/Brighton Language College International/Brighton/any-3.webp
+Brighton Language College International-->Brighton--city: processed crop 3840x2160 WEBP -> city_images/Brighton.webp
+English in York - EIY-->logo: processed logo 658x465 PNG -> school_images/English in York - EIY/logo.webp
+English in York - EIY-->York--outside: processed crop 1000x770 JPEG -> school_images/English in York - EIY/York/outside.webp
+English in York - EIY-->York--any-1: processed crop 1280x720 JPEG -> school_images/English in York - EIY/York/any-1.webp
+English in York - EIY-->York--any-2: processed crop 960x1280 JPEG -> school_images/English in York - EIY/York/any-2.webp
+English in York - EIY-->York--any-3: processed crop 1360x955 WEBP -> school_images/English in York - EIY/York/any-3.webp
+English in York - EIY-->York--city: processed crop 3840x2160 JPEG -> city_images/York.webp
+The Burlington School of English-->logo: processed logo 589x339 PNG -> school_images/The Burlington School of English/logo.webp
+The Burlington School of English-->London--any-3: processed crop 1200x712 JPEG -> school_images/The Burlington School of English/London/any-3.webp
+St Giles International-->logo: processed logo 400x107 WEBP -> school_images/St Giles International/logo.webp
+St Giles International-->Brighton--outside: processed crop 1360x907 WEBP -> school_images/St Giles International/Brighton/outside.webp
+St Giles International-->Brighton--any-1: processed crop 1360x907 WEBP -> school_images/St Giles International/Brighton/any-1.webp
+St Giles International-->Brighton--any-2: processed crop 1360x907 WEBP -> school_images/St Giles International/Brighton/any-2.webp
+St Giles International-->Brighton--any-3: processed crop 1360x1006 WEBP -> school_images/St Giles International/Brighton/any-3.webp
+St Giles International-->Cambridge--outside: processed crop 1360x907 WEBP -> school_images/St Giles International/Cambridge/outside.webp
+St Giles International-->Cambridge--any-1: processed crop 1534x1025 PNG -> school_images/St Giles International/Cambridge/any-1.webp
+St Giles International-->Cambridge--any-2: processed crop 1535x1024 PNG -> school_images/St Giles International/Cambridge/any-2.webp
+St Giles International-->Cambridge--any-3: processed crop 1360x909 WEBP -> school_images/St Giles International/Cambridge/any-3.webp
+Inlingua-->logo: processed logo 323x90 JPEG -> school_images/Inlingua/logo.webp
+Inlingua-->Cheltenham--outside: processed crop 900x506 JPEG -> school_images/Inlingua/Cheltenham/outside.webp
+Inlingua-->Cheltenham--any-1: processed crop 275x183 JPEG -> school_images/Inlingua/Cheltenham/any-1.webp
+Inlingua-->Cheltenham--any-2: processed crop 750x350 JPEG -> school_images/Inlingua/Cheltenham/any-2.webp
+Inlingua-->Cheltenham--any-3: processed crop 1024x683 JPEG -> school_images/Inlingua/Cheltenham/any-3.webp
+Inlingua-->Cheltenham--city: processed crop 1920x1371 JPEG -> city_images/Cheltenham.webp
+Kings Hall College-->logo: processed logo 205x57 PNG -> school_images/Kings Hall College/logo.webp
+Kings Hall College-->Manchester--outside: processed crop 1024x768 JPEG -> school_images/Kings Hall College/Manchester/outside.webp
+Kings Hall College-->Manchester--any-1: processed crop 1024x731 PNG -> school_images/Kings Hall College/Manchester/any-1.webp
+Kings Hall College-->Manchester--any-2: processed crop 630x630 JPEG -> school_images/Kings Hall College/Manchester/any-2.webp
+Kings Hall College-->Manchester--any-3: processed crop 900x600 AVIF -> school_images/Kings Hall College/Manchester/any-3.webp
+Regent English Language Training-->logo: processed logo 225x225 PNG -> school_images/Regent English Language Training/logo.webp
+Regent English Language Training-->London--outside: processed crop 1360x838 WEBP -> school_images/Regent English Language Training/London/outside.webp
+Regent English Language Training-->London--any-1: processed crop 1360x907 WEBP -> school_images/Regent English Language Training/London/any-1.webp
+Regent English Language Training-->London--any-2: processed crop 1360x907 WEBP -> school_images/Regent English Language Training/London/any-2.webp
+Regent English Language Training-->London--any-3: processed crop 1360x907 WEBP -> school_images/Regent English Language Training/London/any-3.webp
+Bayswater-->logo: processed logo 482x104 PNG -> school_images/Bayswater/logo.webp
+Bayswater-->London--outside: processed crop 1000x800 WEBP -> school_images/Bayswater/London/outside.webp
+Bayswater-->London--any-1: processed crop 1012x758 JPEG -> school_images/Bayswater/London/any-1.webp
+Bayswater-->London--any-2: processed crop 720x1080 JPEG -> school_images/Bayswater/London/any-2.webp
+Bayswater-->London--any-3: processed crop 600x800 JPEG -> school_images/Bayswater/London/any-3.webp
+Bayswater-->Liverpool--outside: processed crop 750x350 JPEG -> school_images/Bayswater/Liverpool/outside.webp
+Bayswater-->Liverpool--any-1: processed crop 1795x2394 PNG -> school_images/Bayswater/Liverpool/any-1.webp
+Bayswater-->Liverpool--any-2: processed crop 720x1080 JPEG -> school_images/Bayswater/Liverpool/any-2.webp
+Bayswater-->Liverpool--any-3: processed crop 600x800 JPEG -> school_images/Bayswater/Liverpool/any-3.webp
+Bayswater-->Brighton--outside: processed crop 5000x7500 JPEG -> school_images/Bayswater/Brighton/outside.webp
+Bayswater-->Brighton--any-1: processed crop 1441x2560 JPEG -> school_images/Bayswater/Brighton/any-1.webp
+Bayswater-->Brighton--any-2: processed crop 800x873 WEBP -> school_images/Bayswater/Brighton/any-2.webp
+Bayswater-->Brighton--any-3: processed crop 1224x713 JPEG -> school_images/Bayswater/Brighton/any-3.webp
+Bayswater-->Bournemouth--outside: processed crop 2448x3264 JPEG -> school_images/Bayswater/Bournemouth/outside.webp
+Bayswater-->Bournemouth--any-1: processed crop 800x1067 JPEG -> school_images/Bayswater/Bournemouth/any-1.webp
+Bayswater-->Bournemouth--any-2: processed crop 1000x667 WEBP -> school_images/Bayswater/Bournemouth/any-2.webp
+Bayswater-->Bournemouth--any-3: processed crop 1012x758 JPEG -> school_images/Bayswater/Bournemouth/any-3.webp
+Bayswater-->Leeds--outside: processed crop 1200x800 JPEG -> school_images/Bayswater/Leeds/outside.webp
+Bayswater-->Leeds--any-1: processed crop 2560x1712 JPEG -> school_images/Bayswater/Leeds/any-1.webp
+Bayswater-->Leeds--any-2: processed crop 768x512 JPEG -> school_images/Bayswater/Leeds/any-2.webp
+Bayswater-->Leeds--any-3: processed crop 3642x2337 JPEG -> school_images/Bayswater/Leeds/any-3.webp
+Bayswater-->Vancouver--outside: processed crop 1511x1486 JPEG -> school_images/Bayswater/Vancouver/outside.webp
+Bayswater-->Vancouver--any-1: processed crop 558x549 JPEG -> school_images/Bayswater/Vancouver/any-1.webp
+Bayswater-->Vancouver--any-2: processed crop 858x666 PNG -> school_images/Bayswater/Vancouver/any-2.webp
+Bayswater-->Vancouver--any-3: processed crop 335x597 JPEG -> school_images/Bayswater/Vancouver/any-3.webp
+Bayswater-->Toronto--outside: processed crop 825x585 JPEG -> school_images/Bayswater/Toronto/outside.webp
+Bayswater-->Toronto--any-1: processed crop 1000x749 WEBP -> school_images/Bayswater/Toronto/any-1.webp
+Bayswater-->Toronto--any-2: processed crop 3072x4080 JPEG -> school_images/Bayswater/Toronto/any-2.webp
+Bayswater-->Toronto--any-3: processed crop 800x559 WEBP -> school_images/Bayswater/Toronto/any-3.webp
+Bayswater-->Calgary--outside: processed crop 768x512 JPEG -> school_images/Bayswater/Calgary/outside.webp
+Bayswater-->Calgary--any-1: processed crop 768x512 JPEG -> school_images/Bayswater/Calgary/any-1.webp
+Bayswater-->Calgary--any-2: processed crop 640x426 JPEG -> school_images/Bayswater/Calgary/any-2.webp
+Bayswater-->Calgary--any-3: processed crop 1000x667 WEBP -> school_images/Bayswater/Calgary/any-3.webp
+Bayswater-->Calgary--city: processed crop 700x933 WEBP -> city_images/Calgary.webp
+Bayswater-->Cape Town--outside: processed crop 768x972 WEBP -> school_images/Bayswater/Cape Town/outside.webp
+Bayswater-->Cape Town--any-1: processed crop 3613x2409 JPEG -> school_images/Bayswater/Cape Town/any-1.webp
+Bayswater-->Cape Town--any-2: processed crop 5513x3675 JPEG -> school_images/Bayswater/Cape Town/any-2.webp
+Bayswater-->Cape Town--any-3: processed crop 900x600 WEBP -> school_images/Bayswater/Cape Town/any-3.webp
+Bayswater-->Cape Town--city: processed crop 2000x1333 WEBP -> city_images/Cape Town.webp
+Bayswater-->Limassol--outside: processed crop 1536x2040 JPEG -> school_images/Bayswater/Limassol/outside.webp
+Bayswater-->Limassol--any-1: processed crop 2048x1536 JPEG -> school_images/Bayswater/Limassol/any-1.webp
+Bayswater-->Limassol--any-2: processed crop 810x1080 JPEG -> school_images/Bayswater/Limassol/any-2.webp
+Bayswater-->Limassol--any-3: processed crop 720x1080 JPEG -> school_images/Bayswater/Limassol/any-3.webp
+Bayswater-->Limassol--city: processed crop 700x467 WEBP -> city_images/Limassol.webp
+BEET Language Centre-->logo: processed logo 350x144 PNG -> school_images/BEET Language Centre/logo.webp
+BEET Language Centre-->Bournemouth--outside: processed crop 1200x744 JPEG -> school_images/BEET Language Centre/Bournemouth/outside.webp
+BEET Language Centre-->Bournemouth--any-1: processed crop 681x293 JPEG -> school_images/BEET Language Centre/Bournemouth/any-1.webp
+BEET Language Centre-->Bournemouth--any-2: processed crop 600x400 JPEG -> school_images/BEET Language Centre/Bournemouth/any-2.webp
+BEET Language Centre-->Bournemouth--any-3: processed crop 911x1200 JPEG -> school_images/BEET Language Centre/Bournemouth/any-3.webp
+The International School of English - ISE-->logo: processed logo 225x225 PNG -> school_images/The International School of English - ISE/logo.webp
+The International School of English - ISE-->Dublin--outside: processed crop 1000x1778 WEBP -> school_images/The International School of English - ISE/Dublin/outside.webp
+The International School of English - ISE-->Dublin--any-1: processed crop 640x480 AVIF -> school_images/The International School of English - ISE/Dublin/any-1.webp
+The International School of English - ISE-->Dublin--any-2: processed crop 960x640 JPEG -> school_images/The International School of English - ISE/Dublin/any-2.webp
+The International School of English - ISE-->Dublin--any-3: processed crop 1000x1778 WEBP -> school_images/The International School of English - ISE/Dublin/any-3.webp
+The International School of English - ISE-->Waterford--outside: processed crop 480x639 JPEG -> school_images/The International School of English - ISE/Waterford/outside.webp
+The International School of English - ISE-->Waterford--any-1: processed crop 600x400 JPEG -> school_images/The International School of English - ISE/Waterford/any-1.webp
+The International School of English - ISE-->Waterford--any-2: processed crop 960x640 JPEG -> school_images/The International School of English - ISE/Waterford/any-2.webp
+The International School of English - ISE-->Waterford--any-3: processed crop 1000x700 JPEG -> school_images/The International School of English - ISE/Waterford/any-3.webp
+The International School of English - ISE-->Waterford--city: processed crop 1900x1267 JPEG -> city_images/Waterford.webp
+The London School of English-->logo: processed logo 3162x3162 WEBP -> school_images/The London School of English/logo.webp
+The London School of English-->London--outside: processed crop 1000x610 JPEG -> school_images/The London School of English/London/outside.webp
+The London School of English-->London--any-1: processed crop 1500x1000 JPEG -> school_images/The London School of English/London/any-1.webp
+The London School of English-->London--any-2: processed crop 900x506 JPEG -> school_images/The London School of English/London/any-2.webp
+The London School of English-->London--any-3: processed crop 800x1067 JPEG -> school_images/The London School of English/London/any-3.webp
+Anglotec Academy-->logo: processed logo 400x200 PNG -> school_images/Anglotec Academy/logo.webp
+Anglotec Academy-->Scarborough--outside: processed crop 1400x636 JPEG -> school_images/Anglotec Academy/Scarborough/outside.webp
+Anglotec Academy-->Scarborough--any-1: processed crop 507x574 JPEG -> school_images/Anglotec Academy/Scarborough/any-1.webp
+Anglotec Academy-->Scarborough--any-2: processed crop 506x499 JPEG -> school_images/Anglotec Academy/Scarborough/any-2.webp
+Anglotec Academy-->Scarborough--any-3: processed crop 889x667 JPEG -> school_images/Anglotec Academy/Scarborough/any-3.webp
+Anglotec Academy-->Scarborough--city: processed crop 2000x1332 JPEG -> city_images/Scarborough.webp
+BSC Education-->logo: processed logo 800x480 JPEG -> school_images/BSC Education/logo.webp
+BSC Education-->London--outside: processed crop 800x530 PNG -> school_images/BSC Education/London/outside.webp
+BSC Education-->London--any-1: processed crop 2130x1140 PNG -> school_images/BSC Education/London/any-1.webp
+BSC Education-->London--any-2: processed crop 2048x1366 JPEG -> school_images/BSC Education/London/any-2.webp
+BSC Education-->Brighton--outside: processed crop 547x365 JPEG -> school_images/BSC Education/Brighton/outside.webp
+BSC Education-->Brighton--any-1: processed crop 2592x1944 JPEG -> school_images/BSC Education/Brighton/any-1.webp
+BSC Education-->Brighton--any-2: processed crop 1200x800 JPEG -> school_images/BSC Education/Brighton/any-2.webp
+BSC Education-->Manchester--outside: processed crop 1275x992 WEBP -> school_images/BSC Education/Manchester/outside.webp
+BSC Education-->Manchester--any-1: processed crop 1360x794 WEBP -> school_images/BSC Education/Manchester/any-1.webp
+BSC Education-->Manchester--any-2: processed crop 1360x764 WEBP -> school_images/BSC Education/Manchester/any-2.webp
+BSC Education-->Manchester--any-3: processed crop 1360x764 WEBP -> school_images/BSC Education/Manchester/any-3.webp
+BSC Education-->York--outside: processed crop 1360x1020 WEBP -> school_images/BSC Education/York/outside.webp
+BSC Education-->York--any-1: processed crop 1360x1010 WEBP -> school_images/BSC Education/York/any-1.webp
+BSC Education-->York--any-2: processed crop 1200x800 JPEG -> school_images/BSC Education/York/any-2.webp
+BSC Education-->Edinburgh--outside: processed crop 750x750 WEBP -> school_images/BSC Education/Edinburgh/outside.webp
+BSC Education-->Edinburgh--any-1: processed crop 765x1020 WEBP -> school_images/BSC Education/Edinburgh/any-1.webp
+BSC Education-->Edinburgh--any-2: processed crop 750x750 WEBP -> school_images/BSC Education/Edinburgh/any-2.webp
+BSC Education-->Edinburgh--any-3: processed crop 750x750 WEBP -> school_images/BSC Education/Edinburgh/any-3.webp
+BSC Education-->Malta--outside: processed crop 1360x965 WEBP -> school_images/BSC Education/Malta/outside.webp
+BSC Education-->Malta--any-1: processed crop 815x591 WEBP -> school_images/BSC Education/Malta/any-1.webp
+BSC Education-->Malta--any-2: processed crop 1360x1020 WEBP -> school_images/BSC Education/Malta/any-2.webp
+BSC Education-->Malta--any-3: processed crop 1360x1020 WEBP -> school_images/BSC Education/Malta/any-3.webp
+Twin English Centre-->logo: processed logo 270x170 JPEG -> school_images/Twin English Centre/logo.webp
+Twin English Centre-->London--outside: processed crop 3840x3200 AVIF -> school_images/Twin English Centre/London/outside.webp
+Twin English Centre-->London--any-1: processed crop 600x397 JPEG -> school_images/Twin English Centre/London/any-1.webp
+Twin English Centre-->London--any-3: processed crop 686x386 JPEG -> school_images/Twin English Centre/London/any-3.webp
+Twin English Centre-->Eastbourne--outside: processed crop 1613x1080 JPEG -> school_images/Twin English Centre/Eastbourne/outside.webp
+Twin English Centre-->Eastbourne--any-2: processed crop 2592x3456 AVIF -> school_images/Twin English Centre/Eastbourne/any-2.webp
+Twin English Centre-->Eastbourne--any-3: processed crop 2592x3456 AVIF -> school_images/Twin English Centre/Eastbourne/any-3.webp
+Twin English Centre-->Dublin--outside: processed crop 1200x800 JPEG -> school_images/Twin English Centre/Dublin/outside.webp
+Twin English Centre-->Dublin--any-1: processed crop 1440x1080 JPEG -> school_images/Twin English Centre/Dublin/any-1.webp
+Twin English Centre-->Dublin--any-2: processed crop 2560x1706 WEBP -> school_images/Twin English Centre/Dublin/any-2.webp
+Twin English Centre-->Dublin--any-3: processed crop 1200x800 JPEG -> school_images/Twin English Centre/Dublin/any-3.webp
+Lewis School of English-->logo: processed logo 315x109 PNG -> school_images/Lewis School of English/logo.webp
+Lewis School of English-->Southampton--outside: processed crop 1360x661 WEBP -> school_images/Lewis School of English/Southampton/outside.webp
+Lewis School of English-->Southampton--any-1: processed crop 1440x1080 JPEG -> school_images/Lewis School of English/Southampton/any-1.webp
+Lewis School of English-->Southampton--any-2: processed crop 1024x683 JPEG -> school_images/Lewis School of English/Southampton/any-2.webp
+Lewis School of English-->Southampton--any-3: processed crop 1360x661 WEBP -> school_images/Lewis School of English/Southampton/any-3.webp
+Lewis School of English-->Southampton--city: processed crop 1200x628 PNG -> city_images/Southampton.webp
+Bright School of English-->logo: processed logo 2400x900 PNG -> school_images/Bright School of English/logo.webp
+Bright School of English-->Bournemouth--outside: processed crop 800x600 PNG -> school_images/Bright School of English/Bournemouth/outside.webp
+Bright School of English-->Bournemouth--any-1: processed crop 1375x1344 PNG -> school_images/Bright School of English/Bournemouth/any-1.webp
+Bright School of English-->Bournemouth--any-2: processed crop 800x600 PNG -> school_images/Bright School of English/Bournemouth/any-2.webp
+Bright School of English-->Bournemouth--any-3: processed crop 800x600 PNG -> school_images/Bright School of English/Bournemouth/any-3.webp
+Central Language School-->logo: processed logo 640x277 SVG -> school_images/Central Language School/logo.webp
+Central Language School-->Cambridge--outside: processed crop 1548x866 JPEG -> school_images/Central Language School/Cambridge/outside.webp
+Central Language School-->Cambridge--any-1: processed crop 1440x810 JPEG -> school_images/Central Language School/Cambridge/any-1.webp
+Central Language School-->Cambridge--any-2: processed crop 1440x1086 JPEG -> school_images/Central Language School/Cambridge/any-2.webp
+Central Language School-->Cambridge--any-3: processed crop 1360x765 WEBP -> school_images/Central Language School/Cambridge/any-3.webp
+Eurospeak Language School-->logo: processed logo 343x158 PNG -> school_images/Eurospeak Language School/logo.webp
+Eurospeak Language School-->Southampton--outside: processed crop 960x720 JPEG -> school_images/Eurospeak Language School/Southampton/outside.webp
+Eurospeak Language School-->Southampton--any-1: processed crop 680x510 WEBP -> school_images/Eurospeak Language School/Southampton/any-1.webp
+Eurospeak Language School-->Southampton--any-2: processed crop 1360x1020 WEBP -> school_images/Eurospeak Language School/Southampton/any-2.webp
+Eurospeak Language School-->Southampton--any-3: processed crop 680x510 WEBP -> school_images/Eurospeak Language School/Southampton/any-3.webp
+Eurospeak Language School-->Reading--outside: processed crop 800x597 JPEG -> school_images/Eurospeak Language School/Reading/outside.webp
+Eurospeak Language School-->Reading--any-1: processed crop 1024x768 JPEG -> school_images/Eurospeak Language School/Reading/any-1.webp
+Eurospeak Language School-->Reading--any-2: processed crop 680x382 WEBP -> school_images/Eurospeak Language School/Reading/any-2.webp
+Eurospeak Language School-->Reading--any-3: processed crop 2390x1792 PNG -> school_images/Eurospeak Language School/Reading/any-3.webp
+Eurospeak Language School-->Reading--city: processed crop 1200x630 AVIF -> city_images/Reading.webp
+LSI-->logo: processed logo 498x113 SVG -> school_images/LSI/logo.webp
+LSI-->London--outside: processed crop 1360x830 WEBP -> school_images/LSI/London/outside.webp
+LSI-->London--any-1: processed crop 1360x907 WEBP -> school_images/LSI/London/any-1.webp
+LSI-->London--any-2: processed crop 1360x907 WEBP -> school_images/LSI/London/any-2.webp
+LSI-->London--any-3: processed crop 1360x909 WEBP -> school_images/LSI/London/any-3.webp
+LSI-->Brighton--outside: processed crop 1392x745 JPEG -> school_images/LSI/Brighton/outside.webp
+LSI-->Brighton--any-1: processed crop 800x533 JPEG -> school_images/LSI/Brighton/any-1.webp
+LSI-->Brighton--any-2: processed crop 750x350 JPEG -> school_images/LSI/Brighton/any-2.webp
+LSI-->Brighton--any-3: processed crop 640x480 WEBP -> school_images/LSI/Brighton/any-3.webp
+LSI-->Cambridge--outside: processed crop 1360x907 WEBP -> school_images/LSI/Cambridge/outside.webp
+LSI-->Cambridge--any-1: processed crop 1360x907 WEBP -> school_images/LSI/Cambridge/any-1.webp
+LSI-->Cambridge--any-2: processed crop 556x556 WEBP -> school_images/LSI/Cambridge/any-2.webp
+LSI-->Cambridge--any-3: processed crop 1600x1066 JPEG -> school_images/LSI/Cambridge/any-3.webp
+LSI-->New York--outside: processed crop 1360x967 WEBP -> school_images/LSI/New York/outside.webp
+LSI-->New York--any-1: processed crop 800x600 JPEG -> school_images/LSI/New York/any-1.webp
+LSI-->New York--any-2: processed crop 1360x908 WEBP -> school_images/LSI/New York/any-2.webp
+LSI-->New York--any-3: processed crop 1360x907 WEBP -> school_images/LSI/New York/any-3.webp
+LSI-->New York--city: processed crop 1600x1067 WEBP -> city_images/New York.webp
+LSI-->San Francisco Berkeley--outside: processed crop 1360x907 WEBP -> school_images/LSI/San Francisco Berkeley/outside.webp
+LSI-->San Francisco Berkeley--any-1: processed crop 1360x907 WEBP -> school_images/LSI/San Francisco Berkeley/any-1.webp
+LSI-->San Francisco Berkeley--any-2: processed crop 1360x927 WEBP -> school_images/LSI/San Francisco Berkeley/any-2.webp
+LSI-->San Francisco Berkeley--any-3: processed crop 640x426 JPEG -> school_images/LSI/San Francisco Berkeley/any-3.webp
+LSI-->San Francisco Berkeley--city: processed crop 1280x640 WEBP -> city_images/San Francisco Berkeley.webp
+LSI-->Boston--outside: processed crop 860x645 JPEG -> school_images/LSI/Boston/outside.webp
+LSI-->Boston--any-1: processed crop 640x480 JPEG -> school_images/LSI/Boston/any-1.webp
+LSI-->Boston--any-2: processed crop 750x350 JPEG -> school_images/LSI/Boston/any-2.webp
+LSI-->Boston--any-3: processed crop 512x256 JPEG -> school_images/LSI/Boston/any-3.webp
+LSI-->Boston--city: processed crop 1700x1071 JPEG -> city_images/Boston.webp
+LSI-->San Diego--outside: processed crop 1360x1020 WEBP -> school_images/LSI/San Diego/outside.webp
+LSI-->San Diego--any-1: processed crop 1360x906 WEBP -> school_images/LSI/San Diego/any-1.webp
+LSI-->San Diego--any-2: processed crop 750x537 JPEG -> school_images/LSI/San Diego/any-2.webp
+LSI-->San Diego--any-3: processed crop 420x315 JPEG -> school_images/LSI/San Diego/any-3.webp
+LSI-->San Diego--city: processed crop 1920x1440 JPEG -> city_images/San Diego.webp
+LSI-->Vancouver--outside: processed crop 1360x907 WEBP -> school_images/LSI/Vancouver/outside.webp
+LSI-->Vancouver--any-1: processed crop 1024x683 WEBP -> school_images/LSI/Vancouver/any-1.webp
+LSI-->Vancouver--any-2: processed crop 1360x907 WEBP -> school_images/LSI/Vancouver/any-2.webp
+LSI-->Vancouver--any-3: processed crop 1360x907 WEBP -> school_images/LSI/Vancouver/any-3.webp
+LSI-->Toronto--outside: processed crop 1360x1020 WEBP -> school_images/LSI/Toronto/outside.webp
+LSI-->Toronto--any-1: processed crop 1360x908 WEBP -> school_images/LSI/Toronto/any-1.webp
+LSI-->Toronto--any-2: processed crop 1360x908 WEBP -> school_images/LSI/Toronto/any-2.webp
+LSI-->Toronto--any-3: processed crop 1360x908 WEBP -> school_images/LSI/Toronto/any-3.webp
+LSI-->Auckland--outside: processed crop 1360x1020 WEBP -> school_images/LSI/Auckland/outside.webp
+LSI-->Auckland--any-1: processed crop 1360x908 WEBP -> school_images/LSI/Auckland/any-1.webp
+LSI-->Auckland--any-2: processed crop 1000x667 JPEG -> school_images/LSI/Auckland/any-2.webp
+LSI-->Auckland--any-3: processed crop 1360x906 WEBP -> school_images/LSI/Auckland/any-3.webp
+LSI-->Auckland--city: processed crop 1920x1281 JPEG -> city_images/Auckland.webp
+LSI-->Brisbane--outside: processed crop 1360x680 WEBP -> school_images/LSI/Brisbane/outside.webp
+LSI-->Brisbane--any-1: processed crop 1360x907 WEBP -> school_images/LSI/Brisbane/any-1.webp
+LSI-->Brisbane--any-2: processed crop 1360x907 WEBP -> school_images/LSI/Brisbane/any-2.webp
+LSI-->Brisbane--any-3: processed crop 1360x907 WEBP -> school_images/LSI/Brisbane/any-3.webp
+LSI-->Brisbane--city: processed crop 1440x960 WEBP -> city_images/Brisbane.webp
+CELT-->logo: processed logo 150x150 PNG -> school_images/CELT/logo.webp
+CELT-->Cardiff--outside: processed crop 1313x1020 WEBP -> school_images/CELT/Cardiff/outside.webp
+CELT-->Cardiff--any-1: processed crop 1360x907 WEBP -> school_images/CELT/Cardiff/any-1.webp
+CELT-->Cardiff--any-2: processed crop 600x399 JPEG -> school_images/CELT/Cardiff/any-2.webp
+CELT-->Cardiff--any-3: processed crop 600x470 JPEG -> school_images/CELT/Cardiff/any-3.webp
+CELT-->Cardiff--city: processed crop 750x562 JPEG -> city_images/Cardiff.webp
+Britannia English Academy-->logo: processed logo 167x167 PNG -> school_images/Britannia English Academy/logo.webp
+Britannia English Academy-->Manchester--outside: processed crop 2058x1046 PNG -> school_images/Britannia English Academy/Manchester/outside.webp
+Britannia English Academy-->Manchester--any-1: processed crop 1360x907 WEBP -> school_images/Britannia English Academy/Manchester/any-1.webp
+Britannia English Academy-->Manchester--any-2: processed crop 1020x1020 WEBP -> school_images/Britannia English Academy/Manchester/any-2.webp
+Britannia English Academy-->Manchester--any-3: processed crop 1360x1020 WEBP -> school_images/Britannia English Academy/Manchester/any-3.webp
+ES World London campus-->logo: processed logo 651x330 WEBP -> school_images/ES World London campus/logo.webp
+ES World London campus-->London--outside: processed crop 800x600 WEBP -> school_images/ES World London campus/London/outside.webp
+ES World London campus-->London--any-1: processed crop 720x1272 JPEG -> school_images/ES World London campus/London/any-1.webp
+ES World London campus-->London--any-2: processed crop 800x600 JPEG -> school_images/ES World London campus/London/any-2.webp
+ES World London campus-->London--any-3: processed crop 1024x664 JPEG -> school_images/ES World London campus/London/any-3.webp
+UK College of English-->logo: processed logo 2279x941 PNG -> school_images/UK College of English/logo.webp
+UK College of English-->Liverpool--outside: processed crop 1169x896 PNG -> school_images/UK College of English/Liverpool/outside.webp
+UK College of English-->Liverpool--any-1: processed crop 1360x1020 WEBP -> school_images/UK College of English/Liverpool/any-1.webp
+UK College of English-->Liverpool--any-2: processed crop 1360x907 WEBP -> school_images/UK College of English/Liverpool/any-2.webp
+UK College of English-->Liverpool--any-3: processed crop 1360x1020 WEBP -> school_images/UK College of English/Liverpool/any-3.webp
+Glasgow School of English-->logo: processed logo 448x171 JPEG -> school_images/Glasgow School of English/logo.webp
+Glasgow School of English-->Glasgow--outside: processed crop 2042x1202 PNG -> school_images/Glasgow School of English/Glasgow/outside.webp
+Glasgow School of English-->Glasgow--any-2: processed crop 1360x765 WEBP -> school_images/Glasgow School of English/Glasgow/any-2.webp
+Glasgow School of English-->Glasgow--any-3: processed crop 1360x1020 WEBP -> school_images/Glasgow School of English/Glasgow/any-3.webp
+Glasgow School of English-->Glasgow--city: processed crop 1368x628 JPEG -> city_images/Glasgow.webp
+Lexis School of English-->logo: processed logo 520x240 PNG -> school_images/Lexis School of English/logo.webp

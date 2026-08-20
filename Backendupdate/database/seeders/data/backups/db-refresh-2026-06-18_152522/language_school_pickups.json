@@ -1,0 +1,163 @@
+[
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Heathrow Airport",
+    "fee": 80.0
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Gatwick Airport",
+    "fee": 260.0
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Stansted Airport",
+    "fee": 340.0
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Luton Airport",
+    "fee": 365.0
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "Southampton Airport",
+    "fee": 145.0
+  },
+  {
+    "school_en": "Anglo Continental",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "Bournemouth Airport",
+    "fee": 70.0
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Dublin",
+    "country": "IE",
+    "pickup_location": "Airport transfer",
+    "fee": 100.0
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Liverpool",
+    "country": "UK",
+    "pickup_location": "Liverpool Airport",
+    "fee": 60.0
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Liverpool",
+    "country": "UK",
+    "pickup_location": "Manchester Airport",
+    "fee": 95.0
+  },
+  {
+    "school_en": "Atlas Language School",
+    "city": "Malta",
+    "country": "MT",
+    "pickup_location": "Airport transfer",
+    "fee": 40.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Heathrow Airport",
+    "fee": 260.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Gatwick Airport",
+    "fee": 270.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Stansted Airport",
+    "fee": 320.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "Bournemouth Airport",
+    "fee": 40.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "Southampton Airport",
+    "fee": 70.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "London Luton Airport",
+    "fee": 290.0
+  },
+  {
+    "school_en": "Bright School Of English",
+    "city": "Bournemouth",
+    "country": "UK",
+    "pickup_location": "Central London Airport",
+    "fee": 280.0
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "pickup_location": "Heathrow Airport",
+    "fee": 200.0
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "pickup_location": "Gatwick Airport",
+    "fee": 200.0
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Southampton",
+    "country": "UK",
+    "pickup_location": "Southampton Airport",
+    "fee": 85.0
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "pickup_location": "Heathrow Airport",
+    "fee": 100.0
+  },
+  {
+    "school_en": "Eurospeak Language School",
+    "city": "Reading",
+    "country": "UK",
+    "pickup_location": "Gatwick Airport",
+    "fee": 150.0
+  },
+  {
+    "school_en": "Central Language School",
+    "city": "Cambridge",
+    "country": "UK",
+    "pickup_location": "Heathrow Airport",
+    "fee": 270.0
+  }
+]

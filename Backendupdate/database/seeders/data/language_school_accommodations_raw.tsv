@@ -1,0 +1,28 @@
+school_name	branch	country	acc_type	name_of_acc	bedroom	bathroom	meal	fee_week	admin_fees	security_deposit	min_age	under_18_supp_fee	summer_supp_fee	summer_start_date	summer_end_date	winter_supp_fee	winter_start_date	winter_end_date	name_other_supp	other_supp_fees	other_start_date	other_end_date
+Anglo Continental	Bournemouth	UK	Homestay	Homestay	Single	Shared	HB	205	80	0	16	30	75	20/06/2026	08/08/2026							
+Anglo Continental	Bournemouth	UK	Homestay	Homestay	Twin	Shared	HB	205	80	0	16	0	75	20/06/2026	08/08/2026							
+Anglo Continental	Bournemouth	UK	Homestay	Homestay	Single	Private	HB	260	80	0	18	30	75	20/06/2026	08/08/2026							
+Anglo Continental	Bournemouth	UK	Homestay	Homestay	Single	Shared	SC	190	80	0	18	0	75	20/06/2026	08/08/2026							
+Anglo Continental	Bournemouth	UK	Residence	Skyline Residence	Single	Private	SC	200	190	0	18	0										
+Anglo Continental	Bournemouth	UK	Residence	Oxford Point Residence	Single	Private	SC	225	190	0	18	0										
+Atlas Language School	Dublin	IE	Homestay	Homestay	Single	Shared	HB	295	75	0	16	0	40	13/06/2026	05/09/2026	50	19/12/2026	02/01/2027				
+Atlas Language School	Dublin	IE	Homestay	Homestay	Single	Shared	SC	270	75	0	16	0	40	13/06/2026	06/09/2026	50	19/12/2026	02/01/2027				
+Atlas Language School	Dublin	IE	Residence	Atlas Rathmines	Single	Private	HB	395	75	0	16	0										
+Atlas Language School	Dublin	IE	Residence	Atlas Rathmines	Twin	Private	HB	395	75	0	16	0										
+Atlas Language School	Liverpool	UK	Homestay	Homestay	Single	Shared	HB	210	35	0	16	0	30	06/06/2026	06/09/2026	40	19/12/2026	02/01/2027				
+Atlas Language School	Liverpool	UK	Homestay	Homestay	Single	Shared	FB	230	35	0	16	0	30	06/06/2026	06/09/2026	40	19/12/2026	02/01/2027				
+Atlas Language School	Liverpool	UK	Residence	Moorfield Residence	Single	Private	SC	195	35	0	16	0	30	06/06/2026	06/09/2026							
+Atlas Language School	Liverpool	UK	Residence	Moorfield Residence Premium	Single	Private	SC	205	35	0	16	0	30	06/06/2026	06/09/2026							
+Atlas Language School	Malta	MT	Homestay	Homestay	Single	Shared	HB	350	75	100	16	30	50	13/06/2026	06/09/2026	50	20/12/2026	02/01/2027				
+Atlas Language School	Malta	MT	Furnished Apartment	Apartment	Single	Shared	SC	390	75	100	18	30	50	13/06/2026	06/09/2026							
+Atlas Language School	Malta	MT	Furnished Apartment	Apartment	Single	Private	SC	490	75	100	18	30	50	13/06/2026	06/09/2026							
+Atlas Language School	Malta	MT	Furnished Apartment	Apartment	Twin	Shared	SC	220	75	100	18	30	50	13/06/2026	06/09/2026							
+Atlas Language School	Malta	MT	Furnished Apartment	Apartment	Twin	Private	SC	290	75	100	18	30	50	13/06/2026	06/09/2026							
+Bright School Of English	Bournemouth	UK	Homestay	Homestay Single Room	Single	Shared	HB	210	0	0	16	0	60	01/06/2026	31/08/2026							
+Bright School Of English	Bournemouth	UK	Homestay	Homestay Twin Room	Twin	Shared	HB	200	0	0	16	0	30	01/06/2026	31/08/2026							
+Bright School Of English	Bournemouth	UK	Residence	Residence Single Room	Single	Private	SC	250	0	150	18	0							Academic year	100	06/09/2026	31/12/2026
+Central Language School	Cambridge	UK	Homestay	Homestay	Single	Shared	HB	215	60	0	18											
+Central Language School	Cambridge	UK	Homestay	Homestay	Single	Shared	SC	160	60	0	18											
+Eurospeak Language School	Southampton	UK	Homestay	Homestay Accommodation	Single	Shared	HB	205	60	0	18	0										
+Eurospeak Language School	Reading	UK	Homestay	Homestay Accommodation	Single	Shared	HB	300	60	0	18	0										
+Eurospeak Language School	Reading	UK	Homestay	Homestay Accommodation	Twin	Shared	HB	280	60	0	18	0										

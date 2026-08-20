@@ -1,0 +1,46 @@
+Anglo Continental-->Bournemouth--successful: outside.webp, any-1.webp, any-3.webp
+ATLAS Language School-->Dublin--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+ATLAS Language School-->Liverpool--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+ATLAS Language School-->Malta--successful: outside.webp, any-1.webp, any-3.webp
+Bayswater-->Bournemouth--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Brighton--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Calgary--successful: outside.webp, any-1.webp, any-2.webp
+Bayswater-->Cape Town--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Leeds--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Limassol--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Liverpool--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->London--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Pairs--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Toronto--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bayswater-->Vancouver--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bournemouth City College-->Bournmouth--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Bright School Of English-->Bournemouth--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Eurospeak Language School-->Reading--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Eurospeak Language School-->Southampton--successful: outside.webp, any-1.webp, any-3.webp
+Future Learning Language School-->Athlone--successful: any-1.webp, any-2.webp, any-3.webp
+Future Learning Language School-->Dublin--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Inlingua-->Cheltenham--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Kings Hall College-->Manchester--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Lewis School of English-->Southampton--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->Auckland--successful: outside.webp, any-2.webp, any-3.webp
+LSI-->Berkeley--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->Boston--successful: outside.webp, any-1.webp, any-2.webp
+LSI-->Brighton--successful: any-1.webp, any-2.webp, any-3.webp
+LSI-->Brisbane--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->Cambridge--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->London--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->New York--successful: any-1.webp, any-2.webp, any-3.webp
+LSI-->Paris--successful: outside.webp, any-2.webp, any-3.webp
+LSI-->San Diego--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->Toronto--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->Vancouver--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+LSI-->Zurich--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+NCG New College Group-->Liverpool--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+NCG New College Group-->Manchester--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Regent-->London--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Southbourne School of English-->Bournemouth--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Stafford House-->Canterbury--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Studio Cambridge-->Cambridge--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+Suzanne Sparrow Plymouth Language School-->Plymouth--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
+The International School of English-->Dublin--successful: any-1.webp, any-2.webp, any-3.webp
+The International School of English-->Waterford--successful: outside.webp, any-1.webp, any-2.webp, any-3.webp
